@@ -203,7 +203,13 @@ main.page.uu-section h1{font-family:"Fraunces",Georgia,"Times New Roman",serif;f
 /* ---------- Audiobooks landing (Phase 3, Stage E) ----------
    The /audiobooks/ index presents its cards in the section
    vocabulary above; its Listen buttons size to the card. */
-.uu-section .card a{text-decoration:none;color:inherit}
+/* Buy buttons inside cards are designed elements, not card
+   links: the :not() exclusion keeps this inherit rule (0,2,1)
+   from stripping .uu-buybtn colors — it outranked
+   .uu-buybtn.primary (0,2,0) and rendered the primary button's
+   text in the section ink #252B32 on its navy ground,
+   dark-on-dark (owner-reported 2026-11-28, /es/libros/). */
+.uu-section .card a:not(.uu-buybtn){text-decoration:none;color:inherit}
 .uu-section .card .btn{display:block;text-align:center;padding:.62rem .8rem;
   font-size:.93rem;margin-top:.65rem}
 .uu-section .card .soon{margin-top:.55rem}
