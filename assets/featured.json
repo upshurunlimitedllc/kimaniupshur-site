@@ -1,10 +1,7 @@
 {
-  "version": 6,
+  "version": 7,
   "note": "Published from the Featured Picks Manager",
   "featured": [
-    {
-      "u": "/books/salvation-made-simple/"
-    },
     {
       "u": "/books/overcoming-addiction-made-simple/"
     },
@@ -12,10 +9,16 @@
       "u": "/books/marriage-made-simple/"
     },
     {
-      "u": "/books/ai-safety-made-simple/"
+      "u": "/books/sports-medicine-and-psychology-made-simple/"
     },
     {
-      "u": "/books/the-fruit-of-the-spirit-made-simple-collection/"
+      "u": "/books/helping-kids-heal-made-simple/"
+    },
+    {
+      "u": "/books/every-child-can-learn/"
+    },
+    {
+      "u": "/books/brynles-big-goal/"
     }
   ]
 }
