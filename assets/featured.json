@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "note": "Published from the Featured Picks Manager",
   "featured": [
     {
@@ -19,6 +19,9 @@
     },
     {
       "u": "/books/brynles-big-goal/"
+    },
+    {
+      "u": "/books/when-your-daughter-pushes-you-away/"
     }
   ]
 }
