@@ -110,6 +110,12 @@ footer .fine p,footer .fine a{color:#9AA5B3}
 
 /* redesign fix 2026-10-23: ghost buttons inside dark cards */
 .cat .btn.ghost{color:#D4AF63;border-color:#D4AF63}
+
+/* featured card buy buttons 2026-11-28: Featured cards carry each
+   book's own buy buttons under the card (owner order). Scoped to
+   #featured so no other shelf is affected. */
+#featured .uu-scard .uu-buybtns{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.55rem}
+#featured .uu-scard .uu-buybtn{padding:.42rem .6rem;font-size:.8rem;line-height:1.25}
 </style>
 <link rel="stylesheet" href="/assets/design.css">
 <link rel="stylesheet" href="/assets/storefront.css">
@@ -403,7 +409,11 @@ if(!e.target.closest('.searchbox')){box.style.display='none';}});</script>
      are editorial selections. FEATURED_PRICES carries those cards'
      price text from the homepage's verified copy of record —
      re-verify a price when its title changes; a "price" field on a
-     featured.json entry overrides it for that card. */
+     featured.json entry overrides it for that card.
+     FEATURED_BUTTONS carries the Featured cards' buy buttons — the
+     exact retailer buttons from each book's own page (owner order
+     2026-11-28); re-verify a card's buttons against its book page
+     when its lineup entry changes. */
   var FEATURED_JSON_URL = "/assets/featured.json";
   var FEATURED_FALLBACK = [
     "/books/salvation-made-simple/",
@@ -418,6 +428,37 @@ if(!e.target.closest('.searchbox')){box.style.display='none';}});</script>
     "/books/halcyon-protocol/": "Ebook $9.99 \u00b7 Audiobook $9.99",
     "/books/revelation-made-simple/": "Ebook $4.99",
     "/books/the-fruit-of-the-spirit-made-simple-collection/": "Ebook $39.99 \u00b7 Audiobook $9.99"
+  };
+  var FEATURED_BUTTONS = {
+    "/books/overcoming-addiction-made-simple/": [
+      {t: "Google Play", u: "https://play.google.com/store/books/details?id=66sTEgAAQBAJ", c: "primary"},
+      {t: "Listen on Google Play Books", u: "https://play.google.com/store/audiobooks/details?id=AQAAAEAmDGJMVM"},
+      {t: "Buy on Payhip", u: "https://payhip.com/b/d0krU"}
+    ],
+    "/books/marriage-made-simple/": [
+      {t: "Amazon", u: "https://www.amazon.com/dp/B0GQD64GBS?tag=upshurunlimit-20", c: "primary amz", r: "nofollow sponsored noopener"},
+      {t: "Apple Books", u: "https://books.apple.com/us/book/marriage-made-simple/id6760583471?uo=4"},
+      {t: "Buy on Google Play", u: "https://play.google.com/store/books/details?id=pOfIEQAAQBAJ"},
+      {t: "Buy on Payhip", u: "https://payhip.com/b/9AKsI"},
+      {t: "Listen on Google Play Books", u: "https://play.google.com/store/audiobooks/details?id=AQAAAEDGBEBElM"}
+    ],
+    "/books/sports-medicine-and-psychology-made-simple/": [
+      {t: "Gumroad", u: "https://upshurunlimitedllc.gumroad.com/l/fajafn"},
+      {t: "Payhip", u: "https://payhip.com/b/MIedy"},
+      {t: "Buy on Google Play", u: "https://play.google.com/store/books/details?id=Jfw0EgAAQBAJ"}
+    ],
+    "/books/helping-kids-heal-made-simple/": [
+      {t: "Amazon", u: "https://www.amazon.com/dp/B0GZDS9HFV?tag=upshurunlimit-20", c: "primary amz", r: "nofollow sponsored noopener"}
+    ],
+    "/books/every-child-can-learn/": [
+      {t: "Gumroad", u: "https://upshurunlimitedllc.gumroad.com/l/nwbuyi"},
+      {t: "Payhip", u: "https://payhip.com/b/dzYrS"},
+      {t: "Buy on Google Play", u: "https://play.google.com/store/books/details?id=Pf40EgAAQBAJ"}
+    ],
+    "/books/brynles-big-goal/": [
+      {t: "Gumroad", u: "https://upshurunlimitedllc.gumroad.com/l/hkrez"},
+      {t: "Payhip", u: "https://payhip.com/b/pEyYV"}
+    ]
   };
   var CHUNK = 18;
   /* Read at init() time: the dataset assets are deferred scripts and
@@ -435,6 +476,13 @@ if(!e.target.closest('.searchbox')){box.style.display='none';}});</script>
     if (AUDIOP[b.u]) return '<p class="uu-price">Audiobook ' + AUDIOP[b.u] + "</p>";
     return "";
   }
+  function buyHTML(b, feat){
+    if (!feat || !FEATURED_BUTTONS[b.u]) return "";
+    return '<div class="uu-buybtns uu-card-buy">' + FEATURED_BUTTONS[b.u].map(function(x){
+      return '<a class="uu-buybtn' + (x.c ? " " + x.c : "") + '" href="' + esc(x.u) +
+        '" rel="' + (x.r || "nofollow noopener") + '">' + esc(x.t) + "</a>";
+    }).join("") + "</div>";
+  }
   function card(b, feat, seriesName, shelfLabel){
     return '<article class="uu-scard">' +
       (b.free ? '<span class="uu-badge uu-badge-free">Free \u2014 complete edition</span>' : ((AUDIOP[b.u] && !PRICES[b.u]) ? '<span class="uu-badge uu-badge-audio">Audiobook Available</span>' : "")) +
@@ -443,7 +491,7 @@ if(!e.target.closest('.searchbox')){box.style.display='none';}});</script>
       '" loading="lazy" width="480" height="768">' +
       "<h3>" + esc(b.t) + '</h3><p class="uu-byline">by ' + esc(b.a) + "</p>" +
       (shelfLabel ? '<p class="uu-byline">' + esc(shelfLabel) + "</p>" : (seriesName && b.n ? '<p class="uu-byline">' + esc(seriesName) + " \u00b7 " + esc(b.n) + "</p>" : "")) +
-      priceHTML(b, feat) + "</a></article>";
+      priceHTML(b, feat) + "</a>" + buyHTML(b, feat) + "</article>";
   }
   function setup(track, items, feat, seriesName, shelfLabel){
     if (!track || !items.length) return;
