@@ -500,7 +500,7 @@ if(!e.target.closest('.searchbox')){box.style.display='none';}});</script>
   }
   function card(b, feat, seriesName, shelfLabel){
     return '<article class="uu-scard">' +
-      (b.free ? '<span class="uu-badge uu-badge-free">Free \u2014 complete edition</span>' : ((AUDIOP[b.u] && !PRICES[b.u]) ? '<span class="uu-badge uu-badge-audio">Audiobook Available</span>' : "")) +
+      (b.free ? '<span class="uu-badge uu-badge-free">Free \u2014 complete edition</span>' : ((AUDIOP[b.u] && !PRICES[b.u] && b.u !== "/books/every-child-can-learn/") ? '<span class="uu-badge uu-badge-audio">Audiobook Available</span>' : "")) +
       '<a href="' + esc(b.u) + '" aria-label="' + esc(b.t) + " by " + esc(b.a) + '">' +
       '<img src="' + esc(b.c) + '" alt="' + esc(b.t) + " book cover by " + esc(b.a) +
       '" loading="lazy" width="480" height="768">' +
