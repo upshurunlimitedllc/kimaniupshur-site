@@ -73,7 +73,11 @@
   border:1.5px solid #16283F;color:#16283F;text-decoration:none;font-weight:600;
   font-size:.95rem;background:#fff;transition:background .15s ease,color .15s ease}
 .uu-buybtn:hover{background:#16283F;color:#fff}
-.uu-buybtn.primary{background:#16283F;color:#fff}
+/* Primary buy buttons carry GOLD letters on the navy ground —
+   owner standard (2026-11-28, "I thought we put gold letters on
+   all these buttons"). Brand gold #D4AF63, the headings/accents
+   gold of record; 7.17:1 on #16283F. */
+.uu-buybtn.primary{background:#16283F;color:#D4AF63}
 .uu-buybtn.primary:hover{background:#0F1D30}
 .uu-buybtn.amz{background:#D4AF63;border-color:#D4AF63;color:#221A05}
 .uu-buybtn.amz:hover{background:#E3C37C;border-color:#E3C37C;color:#221A05}
