@@ -444,3 +444,19 @@ footer .fine p,footer .fine a{color:#9AA5B3}
   .uu-store .uu-scard img{width:100%}
   .uu-store #featured .uu-scard{flex-basis:calc((100% - 1rem)/2)}
 }
+
+/* ---------- Buy-button standard — structural guarantee ----------
+   Owner executive order 2026-11-30 (/es/libros/): the primary buy
+   button's gold-on-navy must not depend on winning a specificity
+   race against card/section ink rules — the 2026-11-28 dark-on-dark
+   failure, cured then by the :not() exclusion above, is made
+   structurally impossible here: these restatements outrank the
+   whole inherit-rule class, inside section cards and book-page
+   buyboxes alike. Values are the design.css standard of record,
+   unchanged: primary = gold #D4AF63 letters on navy #16283F
+   (7.17:1); secondary = navy #16283F letters on white. */
+.uu-section .card a.uu-buybtn:not(.primary):not(.amz){color:#16283F;background:#fff}
+.uu-section .card a.uu-buybtn.primary,
+.uu-bookpage .uu-buybox a.uu-buybtn.primary{background:#16283F;color:#D4AF63}
+.uu-section .card a.uu-buybtn.primary:hover,
+.uu-bookpage .uu-buybox a.uu-buybtn.primary:hover{background:#0F1D30;color:#D4AF63}
