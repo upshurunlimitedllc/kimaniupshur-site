@@ -7572,8 +7572,8 @@
    "section": "books",
    "cover": "/books/made-simple-advanced-thinking/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
-   "purchasable": true,
+   "purchase_links": 0,
+   "purchasable": false,
    "coming_soon": false,
    "category_links": [],
    "collection": "all"
