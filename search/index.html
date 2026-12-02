@@ -55,7 +55,7 @@
     return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
   function card(b){
     var ep = (window.UU_PRICES || {})[b.u], ap = (window.UU_AUDIO_PRICES || {})[b.u];
-    var badge = b.free ? '<span class="soon">Free \u2014 complete edition</span>' : ((ap && !ep) ? '<span class="soon">Audiobook Available</span>' : "");
+    var badge = b.na ? '<span class="soon">No purchase link currently available</span>' : (b.free ? '<span class="soon">Free \u2014 complete edition</span>' : ((ap && !ep) ? '<span class="soon">Audiobook Available</span>' : ""));
     var price = "";
     if (!b.free) {
       if (ep && ap) price = '<p class="uu-price">Ebook ' + ep + " \u00b7 Audiobook " + ap + "</p>";
@@ -73,7 +73,7 @@
     if (audience && b.aud !== audience) return false;
     if (format && b.fmt.indexOf(format) === -1) return false;
     if (price === "free" && !b.free) return false;
-    if (price === "paid" && b.free) return false;
+    if (price === "paid" && (b.free || b.na)) return false;
     if (!query) return true;
     var hay = [b.t, b.s || "", b.a, b.cat].concat(b.sec, b.sub).join(" ").toLowerCase();
     return query.split(/\s+/).every(function(w){ return hay.indexOf(w) !== -1; });
