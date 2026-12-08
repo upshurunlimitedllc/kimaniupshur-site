@@ -263,8 +263,9 @@ function renderCands(){
       var cname=c.name||("Criterion "+(i+1));
       h+='<div class="scorerow"><div class="clabel">'+esc(cname)+'</div><div class="scale" role="radiogroup" aria-label="'+esc(cname+" for "+cand.name)+'">';
       SCALE.forEach(function(s){
-        var sel=cand.scores[c.id]===s[0]?" sel":"";
-        h+='<label class="'+sel.trim()+'"><input type="radio" name="sc_'+ci+'_'+c.id+'" value="'+s[0]+'"><b>'+s[0]+'</b>'+esc(s[1])+'</label>';
+        var sv=Number(cand.scores[c.id]);
+        var sel=sv===s[0]?" sel":"";
+        h+='<label class="'+sel.trim()+'"><input type="radio" name="sc_'+ci+'_'+c.id+'" value="'+s[0]+'"'+(sv===s[0]?" checked":"")+'><b>'+s[0]+'</b>'+esc(s[1])+'</label>';
       });
       h+='</div><div class="anchors"><b>What good looks like:</b> '+SCALE.map(function(s){return "<b>"+s[0]+"</b> — "+esc(s[2]);}).join(" · ")+'</div></div>';
     });
@@ -400,10 +401,26 @@ function restore(){
           cand.scores=remapped;
         });
       }
+      // Normalize persisted scores: keep only numeric values 1..5 keyed by an
+      // existing criterion id. A save holding non-numeric values (e.g. strings)
+      // was counted by Decide (truthiness) but never painted in Step 2 (strict
+      // ===), an intermittent, profile-history-dependent failure. Coerce/drop
+      // here and heal the stored copy below so the divergence cannot persist.
+      var critIds={};state.criteria.forEach(function(c){critIds[c.id]=true;});
+      var healed=false;
+      state.candidates.forEach(function(cand){
+        var clean={};
+        Object.keys(cand.scores||{}).forEach(function(k){
+          var v=Number(cand.scores[k]);
+          if(critIds[k]&&v>=1&&v<=5&&Math.floor(v)===v)clean[k]=v;
+          if(clean[k]!==cand.scores[k])healed=true;
+        });
+        cand.scores=clean;
+      });
       var maxId=state.criteria.reduce(function(a,c){return Math.max(a,c.id||0);},0);
       state.nextCritId=Math.max(Number(s.nextCritId)||0,maxId+1);
       renderCrit();renderCands();
-      if(legacy)save();
+      if(legacy||healed)save();
       if(s.bias)s.bias.forEach(function(v,i){var b=$("bias"+(i+1));if(b)b.checked=!!v;});
       return;}
   }catch(e){}
