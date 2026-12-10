@@ -220,7 +220,7 @@ function renderQ(){
     });
     box.appendChild(b);});
   document.getElementById("qback").disabled=(S.qi===0);
-  document.getElementById("qback").style.opacity=(S.qi===0)?"0.4":"1";
+  document.getElementById("qback").style.opacity=(S.qi===0)?"0.75":"1";
 }
 function prefScores(){var c={V:0,A:0,R:0,K:0};
   for(var i=0;i<SCEN.length;i++){var a=S.answers["q"+i];if(a!==undefined&&a!==null){c[SCEN[i].o[a][1]]++;}}
