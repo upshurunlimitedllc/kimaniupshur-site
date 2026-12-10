@@ -56,8 +56,8 @@
 /* ---------- A-Z ---------- */
 .bs-az{display:flex;flex-wrap:wrap;gap:2px;justify-content:center;max-width:1020px;margin:8px auto 0;padding:0 10px}
 .bs-az button{
-  font:inherit;font-size:.86rem;min-width:34px;min-height:38px;padding:4px 0;background:none;border:0;
-  color:var(--ink-dim);cursor:pointer;border-radius:6px;
+  font:inherit;font-size:1rem;font-weight:600;min-width:38px;min-height:42px;padding:4px 0;background:none;border:0;
+  color:var(--ink);cursor:pointer;border-radius:6px;
 }
 .bs-az button:hover,.bs-az button:focus{color:var(--gold);outline:1px solid var(--gold-dim)}
 .bs-az button.cur{color:#141005;background:var(--gold);font-weight:700}
@@ -95,7 +95,13 @@
   color:var(--gold);background:rgba(23,20,16,.82);border:1px solid var(--line);border-radius:10px;cursor:pointer;
 }
 .bs-arrow:hover{border-color:var(--gold)}
-.bs-arrow:disabled{opacity:.28;cursor:default}
+/* A-Z letters brightened + enlarged and the disabled prev arrow
+   given a visible state (owner order 2026-12-10, fleet button
+   audit): letters were small ink-dim at .86rem; the disabled
+   chevron was gold at opacity .28 (~1.7:1 on the near-black
+   ground). Letters now carry full ink at 1rem/600; the disabled
+   arrow carries an explicit muted gold at full opacity. */
+.bs-arrow:disabled{opacity:1;color:#9a8547;border-color:#4a3f24;cursor:default}
 #prevBtn{left:6px}#nextBtn{right:6px}
 .bs-caption{text-align:center;padding:2px 14px 8px;position:relative;z-index:45}
 #capTitle{
