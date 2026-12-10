@@ -1,10 +1,10 @@
 {
  "generated_from": "published title pages on disk (books/, kids/, teens/)",
  "counts": {
-  "unique_published_titles": 1677,
+  "unique_published_titles": 1678,
   "redirect_stubs_excluded": 15,
-  "carousel_entries": 1628,
-  "carousel_with_covers": 1625,
+  "carousel_entries": 1629,
+  "carousel_with_covers": 1626,
   "missing_covers": [
    "/books/bread-baking-made-simple/",
    "/books/info-filtering-made-simple/",
@@ -2576,12 +2576,12 @@
    "section": "books",
    "cover": "/books/comparative-advantage/cover.jpg",
    "has_cover": true,
-   "purchase_links": 0,
-   "purchasable": false,
-   "coming_soon": true,
+   "purchase_links": 1,
+   "purchasable": true,
+   "coming_soon": false,
    "category_links": [
-    "personal-growth",
-    "personal-growth"
+    "critical-thinking-decision-making",
+    "critical-thinking-decision-making"
    ],
    "collection": "personal-growth"
   },
@@ -2722,12 +2722,12 @@
    "section": "books",
    "cover": "/books/confirmation-bias/cover.jpg",
    "has_cover": true,
-   "purchase_links": 0,
-   "purchasable": false,
-   "coming_soon": true,
+   "purchase_links": 1,
+   "purchasable": true,
+   "coming_soon": false,
    "category_links": [
-    "personal-growth",
-    "personal-growth"
+    "critical-thinking-decision-making",
+    "critical-thinking-decision-making"
    ],
    "collection": "personal-growth"
   },
@@ -3046,6 +3046,22 @@
     "business-leadership"
    ],
    "collection": "business-leadership"
+  },
+  {
+   "slug": "creative-destruction",
+   "title": "Creative Destruction",
+   "url": "/books/creative-destruction/",
+   "section": "books",
+   "cover": "/books/creative-destruction/cover.jpg",
+   "has_cover": true,
+   "purchase_links": 1,
+   "purchasable": true,
+   "coming_soon": false,
+   "category_links": [
+    "critical-thinking-decision-making",
+    "critical-thinking-decision-making"
+   ],
+   "collection": "all"
   },
   {
    "slug": "credit-card-made-simple",
@@ -4716,12 +4732,12 @@
    "section": "books",
    "cover": "/books/externalities/cover.jpg",
    "has_cover": true,
-   "purchase_links": 0,
-   "purchasable": false,
-   "coming_soon": true,
+   "purchase_links": 1,
+   "purchasable": true,
+   "coming_soon": false,
    "category_links": [
-    "personal-growth",
-    "personal-growth"
+    "critical-thinking-decision-making",
+    "critical-thinking-decision-making"
    ],
    "collection": "personal-growth"
   },
@@ -10526,12 +10542,12 @@
    "section": "books",
    "cover": "/books/price-elasticity/cover.jpg",
    "has_cover": true,
-   "purchase_links": 0,
-   "purchasable": false,
-   "coming_soon": true,
+   "purchase_links": 1,
+   "purchasable": true,
+   "coming_soon": false,
    "category_links": [
-    "personal-growth",
-    "personal-growth"
+    "critical-thinking-decision-making",
+    "critical-thinking-decision-making"
    ],
    "collection": "personal-growth"
   },
@@ -11195,12 +11211,12 @@
    "section": "books",
    "cover": "/books/rent-seeking/cover.jpg",
    "has_cover": true,
-   "purchase_links": 0,
-   "purchasable": false,
-   "coming_soon": true,
+   "purchase_links": 1,
+   "purchasable": true,
+   "coming_soon": false,
    "category_links": [
-    "personal-growth",
-    "personal-growth"
+    "critical-thinking-decision-making",
+    "critical-thinking-decision-making"
    ],
    "collection": "personal-growth"
   },
@@ -12144,12 +12160,12 @@
    "section": "books",
    "cover": "/books/signaling/cover.jpg",
    "has_cover": true,
-   "purchase_links": 0,
-   "purchasable": false,
-   "coming_soon": true,
+   "purchase_links": 1,
+   "purchasable": true,
+   "coming_soon": false,
    "category_links": [
-    "personal-growth",
-    "personal-growth"
+    "critical-thinking-decision-making",
+    "critical-thinking-decision-making"
    ],
    "collection": "personal-growth"
   },
@@ -12208,12 +12224,12 @@
    "section": "books",
    "cover": "/books/simpsons-paradox/cover.jpg",
    "has_cover": true,
-   "purchase_links": 0,
-   "purchasable": false,
-   "coming_soon": true,
+   "purchase_links": 1,
+   "purchasable": true,
+   "coming_soon": false,
    "category_links": [
-    "personal-growth",
-    "personal-growth"
+    "critical-thinking-decision-making",
+    "critical-thinking-decision-making"
    ],
    "collection": "personal-growth"
   },
@@ -12956,12 +12972,12 @@
    "section": "books",
    "cover": "/books/survivorship-bias/cover.jpg",
    "has_cover": true,
-   "purchase_links": 0,
-   "purchasable": false,
-   "coming_soon": true,
+   "purchase_links": 1,
+   "purchasable": true,
+   "coming_soon": false,
    "category_links": [
-    "personal-growth",
-    "personal-growth"
+    "critical-thinking-decision-making",
+    "critical-thinking-decision-making"
    ],
    "collection": "personal-growth"
   },
