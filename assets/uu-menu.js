@@ -138,3 +138,61 @@
     seat();
   }
 })();
+
+/* Storefront click tagging (GM Directive 2026-12-10, item 7: measurable
+   tracking of storefront clicks). Appends UTM parameters to outbound
+   storefront links so the destination stores can attribute their traffic
+   and sales to this website:
+     utm_source=website
+     utm_medium=book-page on title pages (/books|kids|teens/<slug>/),
+       site-page elsewhere
+     utm_campaign=<the page's own slug; "home" for the homepage>
+   This adds NO tracker and collects NO data on this site: the single
+   permitted tracker remains the Cloudflare Web Analytics beacon (owner
+   directive 2026-10-27). Existing query parameters are preserved (the
+   Amazon Associates tag upshurunlimit-20, Apple's uo=4). Links that
+   already carry a utm_source are left untouched. The block is a separate
+   guarded IIFE: a failure here can never affect the menu above. */
+(function () {
+  try {
+    var HOSTS = /(^|\.)(payhip\.com|gumroad\.com|books\.apple\.com|play\.google\.com|amazon\.com)$/;
+    function campaign() {
+      var p = location.pathname.replace(/^\/+|\/+$/g, '');
+      if (!p) return 'home';
+      var parts = p.split('/');
+      var slug = parts.length > 1 ? parts[1] : parts[0];
+      slug = (slug || 'home').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+      return slug || 'home';
+    }
+    function medium() {
+      return /^\/(books|kids|teens)\/[^\/]+\//.test(location.pathname) ? 'book-page' : 'site-page';
+    }
+    function decorate(a) {
+      if (!a || !a.href) return;
+      var u;
+      try { u = new URL(a.href); } catch (e) { return; }
+      if (!HOSTS.test(u.hostname)) return;
+      if (u.searchParams.has('utm_source')) return;
+      u.searchParams.set('utm_source', 'website');
+      u.searchParams.set('utm_medium', medium());
+      u.searchParams.set('utm_campaign', campaign());
+      a.href = u.toString();
+    }
+    function decorateAll() {
+      var links = document.querySelectorAll('a[href]');
+      for (var i = 0; i < links.length; i++) decorate(links[i]);
+    }
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', decorateAll);
+    } else {
+      decorateAll();
+    }
+    /* Capture-phase delegate: also tags links injected after load and
+       covers the click itself, idempotently. */
+    document.addEventListener('click', function (e) {
+      var t = e.target;
+      var a = t && t.closest ? t.closest('a[href]') : null;
+      if (a) decorate(a);
+    }, true);
+  } catch (e) { /* tagging must never break a page */ }
+})();
