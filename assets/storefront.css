@@ -68,7 +68,15 @@
 .uu-shelf-nav button{width:2.6rem;height:2.6rem;border-radius:50%;border:1.5px solid #16283F;
   background:#fff;color:#16283F;font-size:1.15rem;cursor:pointer;line-height:1}
 .uu-shelf-nav button:hover{background:#38618C;color:#fff}
-.uu-shelf-nav button:disabled{opacity:.35;cursor:default;background:#fff;color:#16283F}
+/* Disabled shelf arrows stay VISIBLE (owner order 2026-12-10,
+   fleet button audit): the old opacity:.35 dimming blended the
+   navy glyph to ~2.1:1 on the ivory panels (and ~1.9:1 on the
+   dark Through-Christ shelf) — pale grey on pale cream, barely
+   visible. Disabled now carries explicit muted colors at full
+   opacity: soft slate on the light shelves, muted silver-blue
+   on the dark shelf. */
+.uu-shelf-nav button:disabled{cursor:default;background:#fff;color:#5A6570;
+  border-color:#A7B0BC}
 
 /* ---------- Framework band ---------- */
 .uu-framework{background:#38618C;color:#fff;border-radius:.5rem;
@@ -281,7 +289,8 @@ main.page.uu-section h1{font-family:"Fraunces",Georgia,"Times New Roman",serif;f
 .uu-store #through-christ .uu-badge-free{background:#D4AF63;color:#221A05}
 .uu-store #through-christ .uu-shelf-nav button{background:transparent;border-color:#F2DFAE;color:#F2DFAE}
 .uu-store #through-christ .uu-shelf-nav button:hover{background:#D4AF63;border-color:#D4AF63;color:#221A05}
-.uu-store #through-christ .uu-shelf-nav button:disabled{background:transparent;color:#F2DFAE}
+.uu-store #through-christ .uu-shelf-nav button:disabled{background:transparent;
+  color:#D7E1EE;border-color:rgba(242,223,174,.45)}
 @media (max-width:64rem){
   .uu-store #featured .uu-scard{flex-basis:11rem}
   .uu-store #featured .uu-scard img{width:11rem}
