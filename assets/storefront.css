@@ -208,8 +208,12 @@ main.page.uu-section h1{font-family:"Fraunces",Georgia,"Times New Roman",serif;f
    from stripping .uu-buybtn colors — it outranked
    .uu-buybtn.primary (0,2,0) and rendered the primary button's
    text in the section ink #252B32 on its navy ground,
-   dark-on-dark (owner-reported 2026-11-28, /es/libros/). */
-.uu-section .card a:not(.uu-buybtn){text-decoration:none;color:inherit}
+   dark-on-dark (owner-reported 2026-11-28, /es/libros/).
+   The exclusion also covers .btn: the /audiobooks/ Listen
+   buttons use the older .btn class and were stripped the
+   same way — white .btn text forced to the section ink on
+   its navy ground (owner-reported 2026-12-10, /audiobooks/). */
+.uu-section .card a:not(.uu-buybtn):not(.btn){text-decoration:none;color:inherit}
 .uu-section .card .btn{display:block;text-align:center;padding:.62rem .8rem;
   font-size:.93rem;margin-top:.65rem}
 .uu-section .card .soon{margin-top:.55rem}
