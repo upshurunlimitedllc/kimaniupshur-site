@@ -1,10 +1,10 @@
 {
  "generated_from": "published title pages on disk (books/, kids/, teens/)",
  "counts": {
-  "unique_published_titles": 1666,
+  "unique_published_titles": 1677,
   "redirect_stubs_excluded": 15,
-  "carousel_entries": 1617,
-  "carousel_with_covers": 1614,
+  "carousel_entries": 1628,
+  "carousel_with_covers": 1625,
   "missing_covers": [
    "/books/bread-baking-made-simple/",
    "/books/info-filtering-made-simple/",
@@ -2570,6 +2570,22 @@
    "collection": "faith-doctrine"
   },
   {
+   "slug": "comparative-advantage",
+   "title": "Comparative Advantage",
+   "url": "/books/comparative-advantage/",
+   "section": "books",
+   "cover": "/books/comparative-advantage/cover.jpg",
+   "has_cover": true,
+   "purchase_links": 0,
+   "purchasable": false,
+   "coming_soon": true,
+   "category_links": [
+    "personal-growth",
+    "personal-growth"
+   ],
+   "collection": "personal-growth"
+  },
+  {
    "slug": "comparison-made-simple",
    "title": "Comparison Made Simple",
    "url": "/books/comparison-made-simple/",
@@ -2693,6 +2709,22 @@
    "purchase_links": 4,
    "purchasable": true,
    "coming_soon": false,
+   "category_links": [
+    "personal-growth",
+    "personal-growth"
+   ],
+   "collection": "personal-growth"
+  },
+  {
+   "slug": "confirmation-bias",
+   "title": "Confirmation Bias",
+   "url": "/books/confirmation-bias/",
+   "section": "books",
+   "cover": "/books/confirmation-bias/cover.jpg",
+   "has_cover": true,
+   "purchase_links": 0,
+   "purchasable": false,
+   "coming_soon": true,
    "category_links": [
     "personal-growth",
     "personal-growth"
@@ -4667,6 +4699,22 @@
    "url": "/books/expected-value/",
    "section": "books",
    "cover": "/books/expected-value/cover.jpg",
+   "has_cover": true,
+   "purchase_links": 0,
+   "purchasable": false,
+   "coming_soon": true,
+   "category_links": [
+    "personal-growth",
+    "personal-growth"
+   ],
+   "collection": "personal-growth"
+  },
+  {
+   "slug": "externalities",
+   "title": "Externalities",
+   "url": "/books/externalities/",
+   "section": "books",
+   "cover": "/books/externalities/cover.jpg",
    "has_cover": true,
    "purchase_links": 0,
    "purchasable": false,
@@ -10472,6 +10520,22 @@
    "collection": "christian-living"
   },
   {
+   "slug": "price-elasticity",
+   "title": "Price Elasticity",
+   "url": "/books/price-elasticity/",
+   "section": "books",
+   "cover": "/books/price-elasticity/cover.jpg",
+   "has_cover": true,
+   "purchase_links": 0,
+   "purchasable": false,
+   "coming_soon": true,
+   "category_links": [
+    "personal-growth",
+    "personal-growth"
+   ],
+   "collection": "personal-growth"
+  },
+  {
    "slug": "pride-made-simple",
    "title": "Pride",
    "url": "/books/pride-made-simple/",
@@ -11123,6 +11187,22 @@
     "christian-living"
    ],
    "collection": "christian-living"
+  },
+  {
+   "slug": "rent-seeking",
+   "title": "Rent Seeking",
+   "url": "/books/rent-seeking/",
+   "section": "books",
+   "cover": "/books/rent-seeking/cover.jpg",
+   "has_cover": true,
+   "purchase_links": 0,
+   "purchasable": false,
+   "coming_soon": true,
+   "category_links": [
+    "personal-growth",
+    "personal-growth"
+   ],
+   "collection": "personal-growth"
   },
   {
    "slug": "renting-made-simple",
@@ -12058,6 +12138,22 @@
    "collection": "tech-ai"
   },
   {
+   "slug": "signaling",
+   "title": "Signaling",
+   "url": "/books/signaling/",
+   "section": "books",
+   "cover": "/books/signaling/cover.jpg",
+   "has_cover": true,
+   "purchase_links": 0,
+   "purchasable": false,
+   "coming_soon": true,
+   "category_links": [
+    "personal-growth",
+    "personal-growth"
+   ],
+   "collection": "personal-growth"
+  },
+  {
    "slug": "silence-made-simple",
    "title": "Silence Made Simple",
    "url": "/books/silence-made-simple/",
@@ -12104,6 +12200,22 @@
     "critical-thinking-decision-making"
    ],
    "collection": "christian-living"
+  },
+  {
+   "slug": "simpsons-paradox",
+   "title": "Simpson's Paradox",
+   "url": "/books/simpsons-paradox/",
+   "section": "books",
+   "cover": "/books/simpsons-paradox/cover.jpg",
+   "has_cover": true,
+   "purchase_links": 0,
+   "purchasable": false,
+   "coming_soon": true,
+   "category_links": [
+    "personal-growth",
+    "personal-growth"
+   ],
+   "collection": "personal-growth"
   },
   {
    "slug": "sin-made-simple",
@@ -12836,6 +12948,22 @@
    "coming_soon": false,
    "category_links": [],
    "collection": "all"
+  },
+  {
+   "slug": "survivorship-bias",
+   "title": "Survivorship Bias",
+   "url": "/books/survivorship-bias/",
+   "section": "books",
+   "cover": "/books/survivorship-bias/cover.jpg",
+   "has_cover": true,
+   "purchase_links": 0,
+   "purchasable": false,
+   "coming_soon": true,
+   "category_links": [
+    "personal-growth",
+    "personal-growth"
+   ],
+   "collection": "personal-growth"
   },
   {
    "slug": "switching-costs",
@@ -13630,6 +13758,22 @@
    "collection": "christian-living"
   },
   {
+   "slug": "the-curse-of-knowledge",
+   "title": "The Curse of Knowledge",
+   "url": "/books/the-curse-of-knowledge/",
+   "section": "books",
+   "cover": "/books/the-curse-of-knowledge/cover.jpg",
+   "has_cover": true,
+   "purchase_links": 2,
+   "purchasable": true,
+   "coming_soon": false,
+   "category_links": [
+    "critical-thinking-decision-making",
+    "critical-thinking-decision-making"
+   ],
+   "collection": "all"
+  },
+  {
    "slug": "the-damascus-road-made-simple",
    "title": "The Damascus Road",
    "url": "/books/the-damascus-road-made-simple/",
@@ -13676,6 +13820,22 @@
     "bible-people"
    ],
    "collection": "bible-people"
+  },
+  {
+   "slug": "the-decoy-effect",
+   "title": "The Decoy Effect",
+   "url": "/books/the-decoy-effect/",
+   "section": "books",
+   "cover": "/books/the-decoy-effect/cover.jpg",
+   "has_cover": true,
+   "purchase_links": 2,
+   "purchasable": true,
+   "coming_soon": false,
+   "category_links": [
+    "critical-thinking-decision-making",
+    "critical-thinking-decision-making"
+   ],
+   "collection": "all"
   },
   {
    "slug": "the-decree-of-cyrus-made-simple",
@@ -14260,6 +14420,22 @@
     "bible-people"
    ],
    "collection": "bible-people"
+  },
+  {
+   "slug": "the-halo-effect",
+   "title": "The Halo Effect",
+   "url": "/books/the-halo-effect/",
+   "section": "books",
+   "cover": "/books/the-halo-effect/cover.jpg",
+   "has_cover": true,
+   "purchase_links": 2,
+   "purchasable": true,
+   "coming_soon": false,
+   "category_links": [
+    "critical-thinking-decision-making",
+    "critical-thinking-decision-making"
+   ],
+   "collection": "all"
   },
   {
    "slug": "the-handwriting-on-the-wall-made-simple",
