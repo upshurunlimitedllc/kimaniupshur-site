@@ -1,8 +1,8 @@
 {
  "generated_from": "published title pages on disk (books/, kids/, teens/)",
  "counts": {
-  "unique_published_titles": 1675,
-  "redirect_stubs_excluded": 19,
+  "unique_published_titles": 1674,
+  "redirect_stubs_excluded": 20,
   "carousel_entries": 1626,
   "carousel_with_covers": 1623,
   "missing_covers": [
@@ -7030,19 +7030,6 @@
     "bible-people"
    ],
    "collection": "bible-people"
-  },
-  {
-   "slug": "its-okay-to-fail",
-   "title": "It&#x27;s Okay to Fail: Failure, Grace, and Getting Back Up",
-   "url": "/books/its-okay-to-fail/",
-   "section": "books",
-   "cover": "/books/its-okay-to-fail/cover.jpg",
-   "has_cover": true,
-   "purchase_links": 1,
-   "purchasable": true,
-   "coming_soon": false,
-   "category_links": [],
-   "collection": "all"
   },
   {
    "slug": "jairuss-daughter-made-simple",
@@ -22601,7 +22588,7 @@
    "purchasable": true,
    "coming_soon": false,
    "category_links": [],
-   "collection": "all"
+   "collection": "teens"
   },
   {
    "slug": "just-five-more-minutes",
@@ -24877,6 +24864,11 @@
    "url": "/books/info-friction-made-simple/",
    "canonical": "https://upshurunlimitedllc.com/books/information-friction-made-simple/",
    "file": "books/info-friction-made-simple/index.html"
+  },
+  {
+   "url": "/books/its-okay-to-fail/",
+   "canonical": "https://upshurunlimitedllc.com/teens/its-okay-to-fail/",
+   "file": "books/its-okay-to-fail/index.html"
   },
   {
    "url": "/books/judgement-made-simple/",
