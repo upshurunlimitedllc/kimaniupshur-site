@@ -1,10 +1,10 @@
 {
  "generated_from": "published title pages on disk (books/, kids/, teens/)",
  "counts": {
-  "unique_published_titles": 1673,
-  "redirect_stubs_excluded": 21,
-  "carousel_entries": 1625,
-  "carousel_with_covers": 1622,
+  "unique_published_titles": 1672,
+  "redirect_stubs_excluded": 22,
+  "carousel_entries": 1624,
+  "carousel_with_covers": 1621,
   "missing_covers": [
    "/books/bread-baking-made-simple/",
    "/books/info-filtering-made-simple/",
@@ -11299,22 +11299,6 @@
     "christian-living"
    ],
    "collection": "christian-living"
-  },
-  {
-   "slug": "resume-writing-made-simple-2",
-   "title": "Résumé Writing Made Simple",
-   "url": "/books/resume-writing-made-simple-2/",
-   "section": "books",
-   "cover": "/books/resume-writing-made-simple-2/cover.jpg",
-   "has_cover": true,
-   "purchase_links": 1,
-   "purchasable": true,
-   "coming_soon": false,
-   "category_links": [
-    "business-leadership",
-    "business-leadership"
-   ],
-   "collection": "business-leadership"
   },
   {
    "slug": "resume-writing-made-simple",
@@ -24883,6 +24867,11 @@
    "url": "/books/quitting-made-simple/",
    "canonical": "https://upshurunlimitedllc.com/books/why-you-keep-quitting/",
    "file": "books/quitting-made-simple/index.html"
+  },
+  {
+   "url": "/books/resume-writing-made-simple-2/",
+   "canonical": "https://upshurunlimitedllc.com/books/resume-writing-made-simple/",
+   "file": "books/resume-writing-made-simple-2/index.html"
   },
   {
    "url": "/books/systems-failure-made-simple/",
