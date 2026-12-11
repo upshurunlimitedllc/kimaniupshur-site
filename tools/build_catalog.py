@@ -105,13 +105,14 @@ SHELF_EXCLUDED_SLUGS = {  # not for sale in any format — see docstring rule
     "your-attention-is-being-sold",
     "youre-overthinking-everything",
 }
-# S-01 pull (PR #1782, 2026-12-10; GM directive "Duet routine decision
-# authority and catalog check recovery", 2026-12-10): these pages have no
-# purchase path anywhere checked, so they stay out of the A-Z list (and the
-# search dataset) until a live edition is verified. Their pages, covers and
-# manifest records are preserved. When a title goes on sale, remove its slug
-# here in the same pass that wires its purchase links.
-AZ_PULLED_SLUGS = {  # out of the A-Z list until a live edition is verified
+# Not-yet-available titles (S-01, PR #1782, 2026-12-10): these pages have no
+# purchase path anywhere checked. GM ruling "A-Z catalog inclusion and
+# availability checks" (2026-12-10) keeps them in the A-Z list under the CEO
+# October 30 rule, marked with an accurate "not yet available" status, with
+# no price and no purchase link; they stay out of the search dataset. Their
+# pages, covers and manifest records are preserved. When a title goes on
+# sale, remove its slug here in the same pass that wires its purchase links.
+AZ_PULLED_SLUGS = {  # listed in A-Z as not yet available until a live edition is verified
     "adaptive-behavior-made-simple",
     "adaptive-decision-making-made-simple",
     "adaptive-leadership-made-simple",
@@ -157,6 +158,8 @@ AZ_PULLED_SLUGS = {  # out of the A-Z list until a live edition is verified
 # Separate editions that share a slug and base title with an earlier
 # section's page but are genuinely different books (own text, own cover,
 # own bookshelf card). They are never treated as aliases.
+AZ_UNAVAILABLE_LABEL = (' <span class="az-status" style="font-size:.85em;color:#6B7480">'
+                        '(not yet available)</span>')
 DISTINCT_EDITION_URLS = {
     "/teens/salvation/",  # teen edition, distinct from /kids/salvation/
 }
@@ -460,8 +463,7 @@ def sync_az_index(titles, stubs):
     html = open(p, encoding="utf-8").read()
     old = {u: txt for u, txt in
            re.findall(r'<a href="(/books/[^"]+/)">([^<]+)</a>', html)}
-    adults = [t for t in titles.values() if t["section"] == "books"
-              and t["slug"] not in AZ_PULLED_SLUGS]
+    adults = [t for t in titles.values() if t["section"] == "books"]
     by_letter = {}
     for t in adults:
         letter = next((ch.upper() for ch in t["title"] if ch.isalpha()), "#")
@@ -470,6 +472,8 @@ def sync_az_index(titles, stubs):
     for letter in sorted(by_letter):
         rows = sorted(by_letter[letter], key=lambda t: t["title"].lower())
         anchors = "".join(
+            f'<a href="{t["url"]}">{t["title"]}{AZ_UNAVAILABLE_LABEL}</a>'
+            if t["slug"] in AZ_PULLED_SLUGS else
             f'<a href="{t["url"]}">{old.get(t["url"], t["title"])}</a>' for t in rows)
         parts.append(f'<h2 class="alpha" id="{letter}">{letter}</h2>'
                      f'<div class="booklist">{anchors}</div>')
@@ -515,14 +519,23 @@ def validate(bd, titles, stubs):
         errs.append("index.html has neither an inline BOOKS array nor UU_SEARCH_INDEX wiring")
     az = open(os.path.join(ROOT, "books/index.html"), encoding="utf-8").read()
     az_urls = set(re.findall(r'<a href="(/books/[^"]+/)">', az))
-    want = {t["url"] for t in titles.values() if t["section"] == "books"
-            and t["slug"] not in AZ_PULLED_SLUGS}
-    pulled = {t["url"] for t in titles.values() if t["section"] == "books"
-              and t["slug"] in AZ_PULLED_SLUGS}
+    want = {t["url"] for t in titles.values() if t["section"] == "books"}
+    unavailable = {t["url"] for t in titles.values() if t["section"] == "books"
+                   and t["slug"] in AZ_PULLED_SLUGS}
+    labelled = set(re.findall(r'<a href="(/books/[^"]+/)">[^<]*<span class="az-status"', az))
     if not want <= az_urls:
         errs.append(f"A-Z missing {sorted(want - az_urls)}")
-    if pulled & az_urls:
-        errs.append(f"A-Z lists titles with no purchase path {sorted(pulled & az_urls)}")
+    if unavailable - labelled:
+        errs.append(f"A-Z lists not-yet-available titles without their status {sorted(unavailable - labelled)}")
+    if labelled - unavailable:
+        errs.append(f"A-Z marks available titles as not yet available {sorted(labelled - unavailable)}")
+    for t in titles.values():
+        if t["slug"] in AZ_PULLED_SLUGS and t["section"] == "books" and t["purchase_links"]:
+            errs.append(f"{t['url']} now has purchase links: remove it from AZ_PULLED_SLUGS")
+    prices = open(os.path.join(ROOT, "assets/price-index.js"), encoding="utf-8").read()
+    priced = sorted(u for u in unavailable if f'"{u}"' in prices)
+    if priced:
+        errs.append(f"price index lists prices for not-yet-available titles {priced}")
     if set(stubs) & az_urls:
         errs.append(f"A-Z still links stubs {sorted(set(stubs) & az_urls)}")
     sm = open(os.path.join(ROOT, "sitemap.xml"), encoding="utf-8").read()
