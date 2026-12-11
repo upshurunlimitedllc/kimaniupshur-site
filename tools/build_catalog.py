@@ -40,7 +40,6 @@ Usage:
 """
 import json, os, re, sys
 from html import unescape as html_unescape
-from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SECTIONS = ["books", "kids", "teens"]
@@ -403,6 +402,7 @@ def main():
         if t["has_cover"]:
             src = os.path.join(ROOT, t["cover"].lstrip("/"))
             dst = os.path.join(ROOT, "bookshelf/thumbs", t["slug"] + ".jpg")
+            from PIL import Image  # only a full build writes thumbnails; --check needs no Pillow
             im = Image.open(src).convert("RGB")
             im.resize((440, 704), Image.LANCZOS).save(dst, quality=85, optimize=True)
 
