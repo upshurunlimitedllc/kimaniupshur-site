@@ -1,10 +1,10 @@
 {
  "generated_from": "published title pages on disk (books/, kids/, teens/)",
  "counts": {
-  "unique_published_titles": 1679,
-  "redirect_stubs_excluded": 15,
-  "carousel_entries": 1630,
-  "carousel_with_covers": 1627,
+  "unique_published_titles": 1675,
+  "redirect_stubs_excluded": 19,
+  "carousel_entries": 1626,
+  "carousel_with_covers": 1623,
   "missing_covers": [
    "/books/bread-baking-made-simple/",
    "/books/info-filtering-made-simple/",
@@ -5515,22 +5515,6 @@
    "collection": "bible-people"
   },
   {
-   "slug": "glp-1-injections-made-simple",
-   "title": "GLP-1 Injections Made Simple",
-   "url": "/books/glp-1-injections-made-simple/",
-   "section": "books",
-   "cover": "/books/glp-1-injections-made-simple/cover.jpg",
-   "has_cover": true,
-   "purchase_links": 5,
-   "purchasable": true,
-   "coming_soon": false,
-   "category_links": [
-    "health-wellness",
-    "health-wellness"
-   ],
-   "collection": "health-wellness"
-  },
-  {
    "slug": "glp-1-made-simple",
    "title": "GLP-1 Made Simple",
    "url": "/books/glp-1-made-simple/",
@@ -6575,22 +6559,6 @@
     "christian-living"
    ],
    "collection": "christian-living"
-  },
-  {
-   "slug": "inflammatory-made-simple",
-   "title": "Inflammatory Made Simple",
-   "url": "/books/inflammatory-made-simple/",
-   "section": "books",
-   "cover": "/books/inflammatory-made-simple/cover.jpg",
-   "has_cover": true,
-   "purchase_links": 1,
-   "purchasable": true,
-   "coming_soon": false,
-   "category_links": [
-    "health-wellness",
-    "health-wellness"
-   ],
-   "collection": "health-wellness"
   },
   {
    "slug": "influence-made-simple",
@@ -14851,22 +14819,6 @@
    "collection": "christian-living"
   },
   {
-   "slug": "the-made-simple-thinking-system",
-   "title": "The Made Simple Thinking System",
-   "url": "/books/the-made-simple-thinking-system/",
-   "section": "books",
-   "cover": "/books/the-made-simple-thinking-system/cover.jpg",
-   "has_cover": true,
-   "purchase_links": 1,
-   "purchasable": true,
-   "coming_soon": false,
-   "category_links": [
-    "personal-growth",
-    "personal-growth"
-   ],
-   "collection": "personal-growth"
-  },
-  {
    "slug": "the-magnificat-made-simple",
    "title": "The Magnificat Made Simple",
    "url": "/books/the-magnificat-made-simple/",
@@ -16049,19 +16001,6 @@
    "cover": "/books/the-twelve-tribes-of-israel-the-complete-collection/cover.jpg",
    "has_cover": true,
    "purchase_links": 4,
-   "purchasable": true,
-   "coming_soon": false,
-   "category_links": [],
-   "collection": "all"
-  },
-  {
-   "slug": "the-twelve-tribes-the-complete-box-set",
-   "title": "The Twelve Tribes of Israel: The Complete Series",
-   "url": "/books/the-twelve-tribes-the-complete-box-set/",
-   "section": "books",
-   "cover": "/books/the-twelve-tribes-the-complete-box-set/cover.jpg",
-   "has_cover": true,
-   "purchase_links": 1,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [],
@@ -24920,6 +24859,16 @@
    "file": "books/fear-made-simple/index.html"
   },
   {
+   "url": "/books/glp-1-injections-made-simple/",
+   "canonical": "https://upshurunlimitedllc.com/books/glp-1-weight-loss-injections-made-simple/",
+   "file": "books/glp-1-injections-made-simple/index.html"
+  },
+  {
+   "url": "/books/inflammatory-made-simple/",
+   "canonical": "https://upshurunlimitedllc.com/books/the-inflammatory-reset-made-simple/",
+   "file": "books/inflammatory-made-simple/index.html"
+  },
+  {
    "url": "/books/info-ecology-made-simple/",
    "canonical": "https://upshurunlimitedllc.com/books/information-ecology-made-simple/",
    "file": "books/info-ecology-made-simple/index.html"
@@ -24958,6 +24907,16 @@
    "url": "/books/systems-failure-made-simple/",
    "canonical": "https://upshurunlimitedllc.com/books/system-failure-made-simple/",
    "file": "books/systems-failure-made-simple/index.html"
+  },
+  {
+   "url": "/books/the-made-simple-thinking-system/",
+   "canonical": "https://upshurunlimitedllc.com/books/thinking-bundle-made-simple/",
+   "file": "books/the-made-simple-thinking-system/index.html"
+  },
+  {
+   "url": "/books/the-twelve-tribes-the-complete-box-set/",
+   "canonical": "https://upshurunlimitedllc.com/books/the-twelve-tribes-of-israel-the-complete-collection/",
+   "file": "books/the-twelve-tribes-the-complete-box-set/index.html"
   },
   {
    "url": "/books/why-do-you-feel-stuck/",
