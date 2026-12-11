@@ -1,10 +1,10 @@
 {
  "generated_from": "published title pages on disk (books/, kids/, teens/)",
  "counts": {
-  "unique_published_titles": 1674,
-  "redirect_stubs_excluded": 21,
-  "carousel_entries": 1626,
-  "carousel_with_covers": 1623,
+  "unique_published_titles": 1672,
+  "redirect_stubs_excluded": 23,
+  "carousel_entries": 1624,
+  "carousel_with_covers": 1621,
   "missing_covers": [
    "/books/bread-baking-made-simple/",
    "/books/info-filtering-made-simple/",
@@ -4907,22 +4907,6 @@
    "cover": "/books/fatherhood-made-simple/cover.jpg",
    "has_cover": true,
    "purchase_links": 3,
-   "purchasable": true,
-   "coming_soon": false,
-   "category_links": [
-    "faith-doctrine",
-    "faith-doctrine"
-   ],
-   "collection": "faith-doctrine"
-  },
-  {
-   "slug": "fear-of-the-lord-made-simple",
-   "title": "Fear of the Lord",
-   "url": "/books/fear-of-the-lord-made-simple/",
-   "section": "books",
-   "cover": "/books/fear-of-the-lord-made-simple/cover.jpg",
-   "has_cover": true,
-   "purchase_links": 2,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -11317,22 +11301,6 @@
    "collection": "christian-living"
   },
   {
-   "slug": "resume-writing-made-simple-2",
-   "title": "Résumé Writing Made Simple",
-   "url": "/books/resume-writing-made-simple-2/",
-   "section": "books",
-   "cover": "/books/resume-writing-made-simple-2/cover.jpg",
-   "has_cover": true,
-   "purchase_links": 1,
-   "purchasable": true,
-   "coming_soon": false,
-   "category_links": [
-    "business-leadership",
-    "business-leadership"
-   ],
-   "collection": "business-leadership"
-  },
-  {
    "slug": "resume-writing-made-simple",
    "title": "Resume Writing Made Simple",
    "url": "/books/resume-writing-made-simple/",
@@ -14084,7 +14052,7 @@
    "section": "books",
    "cover": "/books/the-fear-of-the-lord-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
+   "purchase_links": 2,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [],
@@ -24851,6 +24819,11 @@
    "file": "books/fear-made-simple/index.html"
   },
   {
+   "url": "/books/fear-of-the-lord-made-simple/",
+   "canonical": "https://upshurunlimitedllc.com/books/the-fear-of-the-lord-made-simple/",
+   "file": "books/fear-of-the-lord-made-simple/index.html"
+  },
+  {
    "url": "/books/glp-1-injections-made-simple/",
    "canonical": "https://upshurunlimitedllc.com/books/glp-1-weight-loss-injections-made-simple/",
    "file": "books/glp-1-injections-made-simple/index.html"
@@ -24899,6 +24872,11 @@
    "url": "/books/quitting-made-simple/",
    "canonical": "https://upshurunlimitedllc.com/books/why-you-keep-quitting/",
    "file": "books/quitting-made-simple/index.html"
+  },
+  {
+   "url": "/books/resume-writing-made-simple-2/",
+   "canonical": "https://upshurunlimitedllc.com/books/resume-writing-made-simple/",
+   "file": "books/resume-writing-made-simple-2/index.html"
   },
   {
    "url": "/books/systems-failure-made-simple/",
