@@ -27,8 +27,6 @@ SECTIONS = ["books", "kids", "teens"]
 # Pairs that share a listing but are held for a ruling (not yet confirmed
 # duplicates). Remove a pair here once it is redirected or ruled distinct.
 HELD_PAIRS = {
-    frozenset({"/books/fear-of-the-lord-made-simple/", "/books/the-fear-of-the-lord-made-simple/"}):
-        "shared Apple listing, different Payhip title; records requested from Garson 2026-12-11",
 }
 
 # Pages whose non-KJV label is held for the separate ESV review (GM ESV notice
