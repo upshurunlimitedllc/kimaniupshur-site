@@ -2,7 +2,7 @@
  "generated_from": "published title pages on disk (books/, kids/, teens/)",
  "counts": {
   "unique_published_titles": 1672,
-  "redirect_stubs_excluded": 22,
+  "redirect_stubs_excluded": 23,
   "carousel_entries": 1624,
   "carousel_with_covers": 1621,
   "missing_covers": [
@@ -24797,6 +24797,11 @@
    "url": "/books/ai-intelligence-made-simple/",
    "canonical": "https://upshurunlimitedllc.com/books/artificial-intelligence-made-simple/",
    "file": "books/ai-intelligence-made-simple/index.html"
+  },
+  {
+   "url": "/books/air-fryer-high-protein-cookbook-made-simple/",
+   "canonical": "https://upshurunlimitedllc.com/books/air-fryer-made-simple/",
+   "file": "books/air-fryer-high-protein-cookbook-made-simple/index.html"
   },
   {
    "url": "/books/brain-lying-made-simple/",
