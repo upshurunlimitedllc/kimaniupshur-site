@@ -29,8 +29,6 @@ SECTIONS = ["books", "kids", "teens"]
 HELD_PAIRS = {
     frozenset({"/books/fear-of-the-lord-made-simple/", "/books/the-fear-of-the-lord-made-simple/"}):
         "shared Apple listing, different Payhip title; records requested from Garson 2026-12-11",
-    frozenset({"/books/resume-writing-made-simple/", "/books/resume-writing-made-simple-2/"}):
-        "shared ASIN; canonical not yet established; records requested from Garson 2026-12-11",
 }
 
 # Pages whose non-KJV label is held for the separate ESV review (GM ESV notice
