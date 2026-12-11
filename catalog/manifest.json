@@ -1,10 +1,10 @@
 {
  "generated_from": "published title pages on disk (books/, kids/, teens/)",
  "counts": {
-  "unique_published_titles": 1678,
+  "unique_published_titles": 1679,
   "redirect_stubs_excluded": 15,
-  "carousel_entries": 1629,
-  "carousel_with_covers": 1626,
+  "carousel_entries": 1630,
+  "carousel_with_covers": 1627,
   "missing_covers": [
    "/books/bread-baking-made-simple/",
    "/books/info-filtering-made-simple/",
@@ -5118,6 +5118,22 @@
    "purchasable": true,
    "coming_soon": false,
    "category_links": [],
+   "collection": "all"
+  },
+  {
+   "slug": "focal-points",
+   "title": "Focal Points",
+   "url": "/books/focal-points/",
+   "section": "books",
+   "cover": "/books/focal-points/cover.jpg",
+   "has_cover": true,
+   "purchase_links": 1,
+   "purchasable": true,
+   "coming_soon": false,
+   "category_links": [
+    "critical-thinking-decision-making",
+    "critical-thinking-decision-making"
+   ],
    "collection": "all"
   },
   {
