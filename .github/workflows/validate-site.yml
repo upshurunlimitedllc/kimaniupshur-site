@@ -55,3 +55,9 @@ jobs:
               sys.exit(1)
           print('Site integrity validation PASSED: homepage complete; Cash App, Automotive, disclosure, footer, devotional intact; Metricool absent; Cloudflare Web Analytics beacon present exactly once per page; no other trackers.')
           EOF
+      - name: Catalog surfaces agree (A-Z, search, sitemap, carousel, availability)
+        run: python3 tools/build_catalog.py --check
+      - name: Recurrence guard (duplicate pages, non-KJV verse labels, title spellings)
+        # Added 2026-12-11 (GM directive "Duet routine decision authority and
+        # catalog check recovery"): reports only, never edits the site.
+        run: python3 tools/site_lint.py
