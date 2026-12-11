@@ -1,10 +1,10 @@
 {
  "generated_from": "published title pages on disk (books/, kids/, teens/)",
  "counts": {
-  "unique_published_titles": 1674,
-  "redirect_stubs_excluded": 20,
-  "carousel_entries": 1626,
-  "carousel_with_covers": 1623,
+  "unique_published_titles": 1673,
+  "redirect_stubs_excluded": 21,
+  "carousel_entries": 1625,
+  "carousel_with_covers": 1622,
   "missing_covers": [
    "/books/bread-baking-made-simple/",
    "/books/info-filtering-made-simple/",
@@ -4907,22 +4907,6 @@
    "cover": "/books/fatherhood-made-simple/cover.jpg",
    "has_cover": true,
    "purchase_links": 3,
-   "purchasable": true,
-   "coming_soon": false,
-   "category_links": [
-    "faith-doctrine",
-    "faith-doctrine"
-   ],
-   "collection": "faith-doctrine"
-  },
-  {
-   "slug": "fear-of-the-lord-made-simple",
-   "title": "Fear of the Lord",
-   "url": "/books/fear-of-the-lord-made-simple/",
-   "section": "books",
-   "cover": "/books/fear-of-the-lord-made-simple/cover.jpg",
-   "has_cover": true,
-   "purchase_links": 2,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -14084,7 +14068,7 @@
    "section": "books",
    "cover": "/books/the-fear-of-the-lord-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
+   "purchase_links": 2,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [],
@@ -24844,6 +24828,11 @@
    "url": "/books/fear-made-simple/",
    "canonical": "https://upshurunlimitedllc.com/books/fear/",
    "file": "books/fear-made-simple/index.html"
+  },
+  {
+   "url": "/books/fear-of-the-lord-made-simple/",
+   "canonical": "https://upshurunlimitedllc.com/books/the-fear-of-the-lord-made-simple/",
+   "file": "books/fear-of-the-lord-made-simple/index.html"
   },
   {
    "url": "/books/glp-1-injections-made-simple/",
