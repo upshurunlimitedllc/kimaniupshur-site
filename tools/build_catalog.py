@@ -105,6 +105,61 @@ SHELF_EXCLUDED_SLUGS = {  # not for sale in any format — see docstring rule
     "your-attention-is-being-sold",
     "youre-overthinking-everything",
 }
+# S-01 pull (PR #1782, 2026-12-10; GM directive "Duet routine decision
+# authority and catalog check recovery", 2026-12-10): these pages have no
+# purchase path anywhere checked, so they stay out of the A-Z list (and the
+# search dataset) until a live edition is verified. Their pages, covers and
+# manifest records are preserved. When a title goes on sale, remove its slug
+# here in the same pass that wires its purchase links.
+AZ_PULLED_SLUGS = {  # out of the A-Z list until a live edition is verified
+    "adaptive-behavior-made-simple",
+    "adaptive-decision-making-made-simple",
+    "adaptive-leadership-made-simple",
+    "adaptive-thinking-made-simple",
+    "ai-and-cryptocurrency-made-simple",
+    "attention-control-made-simple",
+    "attention-systems-made-simple",
+    "behavioral-economics-made-simple",
+    "behavioral-intelligence-made-simple",
+    "cognitive-adaptation-made-simple",
+    "cognitive-friction-made-simple",
+    "cognitive-systems-made-simple",
+    "competition-made-simple",
+    "decision-clarity-made-simple",
+    "decision-pressure-made-simple",
+    "decision-process-design-made-simple",
+    "decision-systems-made-simple",
+    "hidden-errors-made-simple",
+    "high-quality-thinking-made-simple",
+    "human-behavior-made-simple",
+    "human-systems-made-simple",
+    "information-dynamics-made-simple",
+    "information-strategy-made-simple",
+    "lie-detector-made-simple",
+    "lonely-made-simple",
+    "math-made-simple",
+    "mental-clarity-made-simple",
+    "mental-frameworks-made-simple",
+    "mental-recovery-made-simple",
+    "psychological-resilience-made-simple",
+    "resilient-systems-made-simple",
+    "resilient-thinking-made-simple",
+    "strategic-judgment-made-simple",
+    "strategic-systems-made-simple",
+    "strategic-thinking-under-pressure-made-simple",
+    "tired-made-simple",
+    "wheres-my-money-made-simple",
+    "why-your-decisions-fail",
+    "you-are-the-bottleneck",
+    "your-attention-is-being-sold",
+    "youre-overthinking-everything",
+}
+# Separate editions that share a slug and base title with an earlier
+# section's page but are genuinely different books (own text, own cover,
+# own bookshelf card). They are never treated as aliases.
+DISTINCT_EDITION_URLS = {
+    "/teens/salvation/",  # teen edition, distinct from /kids/salvation/
+}
 COLLECTION_LABELS = {  # homepage-search display names per collection id
     "christian-living": "Christian Living", "bible-study": "Bible Study",
     "faith-doctrine": "Faith & Doctrine", "prayer-worship": "Prayer & Worship",
@@ -143,6 +198,8 @@ def alias_urls(titles):
         t = titles[url]
         slug = t["slug"]
         if slug in seen:
+            if url in DISTINCT_EDITION_URLS:
+                continue
             if base_title(seen[slug]["title"]) == base_title(t["title"]):
                 aliases.add(url)
         else:
@@ -403,7 +460,8 @@ def sync_az_index(titles, stubs):
     html = open(p, encoding="utf-8").read()
     old = {u: txt for u, txt in
            re.findall(r'<a href="(/books/[^"]+/)">([^<]+)</a>', html)}
-    adults = [t for t in titles.values() if t["section"] == "books"]
+    adults = [t for t in titles.values() if t["section"] == "books"
+              and t["slug"] not in AZ_PULLED_SLUGS]
     by_letter = {}
     for t in adults:
         letter = next((ch.upper() for ch in t["title"] if ch.isalpha()), "#")
@@ -457,9 +515,14 @@ def validate(bd, titles, stubs):
         errs.append("index.html has neither an inline BOOKS array nor UU_SEARCH_INDEX wiring")
     az = open(os.path.join(ROOT, "books/index.html"), encoding="utf-8").read()
     az_urls = set(re.findall(r'<a href="(/books/[^"]+/)">', az))
-    want = {t["url"] for t in titles.values() if t["section"] == "books"}
+    want = {t["url"] for t in titles.values() if t["section"] == "books"
+            and t["slug"] not in AZ_PULLED_SLUGS}
+    pulled = {t["url"] for t in titles.values() if t["section"] == "books"
+              and t["slug"] in AZ_PULLED_SLUGS}
     if not want <= az_urls:
         errs.append(f"A-Z missing {sorted(want - az_urls)}")
+    if pulled & az_urls:
+        errs.append(f"A-Z lists titles with no purchase path {sorted(pulled & az_urls)}")
     if set(stubs) & az_urls:
         errs.append(f"A-Z still links stubs {sorted(set(stubs) & az_urls)}")
     sm = open(os.path.join(ROOT, "sitemap.xml"), encoding="utf-8").read()
