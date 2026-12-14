@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.png" type="image/png">
+<title>365 Days Through the Bible — Upshur Unlimited LLC</title>
+<meta name="description" content="365 Days Through the Bible: read the whole Bible in one year (KJV) with daily study notes, a key verse, reflection, prayer, questions, and practical application. Free forever — read by date, get the daily email, or download the complete study.">
+<meta name="robots" content="noindex"><!-- STAGING PROTOTYPE: remove this line at the Dec 31 public launch -->
+<link rel="stylesheet" href="/assets/design.css">
+<link rel="stylesheet" href="/assets/storefront.css">
+<style>
+.uu365-staging{background:#7a1f1f;color:#fff;text-align:center;padding:.55rem 1rem;font-size:.92rem}
+.uu365-dayhead{font-size:1.35rem;margin:.2rem 0 .1rem}
+.uu365-date{color:#5A6570;margin:.1rem 0 1rem}
+.uu365-read{font-size:1.12rem;background:#f6f1e3;border:1px solid #e2d5ae;border-radius:8px;padding:.8rem 1rem}
+.uu365-kv{font-size:1.15rem;font-style:italic;margin:.4rem 0 .1rem}
+.uu365-kvref{color:#5A6570;margin:.1rem 0 1rem}
+.uu365-nav{display:flex;gap:.6rem;flex-wrap:wrap;margin:1.2rem 0}
+.uu365-nav .btn{flex:0 1 auto}
+.uu365-picker{margin:1rem 0}
+.uu365-picker select{font-size:1rem;padding:.45rem;max-width:100%}
+.uu365-door{border:1px solid #ddd;border-radius:8px;padding:1rem;margin:1.2rem 0}
+.uu365-door h3{margin-top:0}
+.uu365-pending{background:#f4f4f4;border:1px dashed #bbb;border-radius:8px;padding:.8rem 1rem}
+</style>
+</head>
+<body>
+<div class="uu365-staging"><strong>Staging prototype</strong> — this hub is in pre-launch testing. The public launch is December 31, and Day 1 delivers January 1, 2027.</div>
+<script src="/assets/uu-menu.js"></script><header class="uu-head"><div class="wrap"><div class="uu-head-top"><a class="uu-lockup" href="/" aria-label="Upshur Unlimited LLC - home"><img class="uu-logo" src="/assets/logo-transparent.png" alt="" width="512" height="512"><span class="uu-name">Upshur Unlimited LLC</span></a></div><button type="button" class="uu-menubar" aria-expanded="false" aria-controls="uu-mainnav"><span class="uu-mb-ico" aria-hidden="true">☰</span><span class="uu-mb-label">Menu</span></button><nav class="uu-nav" id="uu-mainnav" aria-label="Main"><ul><li><a href="/">Home</a></li><li><a href="/books/">Books</a></li><li><a href="/bookstore/">Bookstore</a></li><li><a href="/audiobooks/">Audiobooks</a></li><li><a href="/es/libros/">Español | Spanish Books</a></li><li><a href="/kids-teens/">Kids &amp; Teens</a></li><li><a href="/categories/">Categories</a></li><li><a href="/apps.html">Apps</a></li><li><a href="/about.html">About</a></li><li><a href="/contact.html">Contact</a></li><li><a href="https://www.youtube.com/@KimaniUpshur" target="_blank" rel="noopener">YouTube</a></li><li><a href="/search/">Search</a></li></ul></nav></div></header>
+<main class="page"><div class="wrap">
+<p class="bread"><a href="/">Home</a> / 365 Days Through the Bible</p>
+<h1>365 Days Through the Bible</h1>
+<p style="font-size:1.1rem"><strong>The whole Bible in one year — Genesis to Revelation, in the King James Version — free forever.</strong></p>
+<p>Every day carries a Scripture assignment, chapter-specific study notes, a key verse, a plain-language reflection, reflection questions, a practical application, and a prayer. This page serves each day automatically by the calendar date (Pacific time) — come back any day of 2027 and today's study is waiting. Past days stay reachable in the archive below. New here? Read <a href="/salvation/">how to be saved</a>.</p>
+
+<section id="uu365-today" aria-live="polite">
+<p class="uu365-dayhead" id="uu365-daylabel">Loading today's study…</p>
+<p class="uu365-date" id="uu365-dateline"></p>
+<div id="uu365-body"></div>
+<div class="uu365-nav">
+<button type="button" class="btn ghost" id="uu365-prev">&#8592; Previous day</button>
+<button type="button" class="btn ghost" id="uu365-next">Next day &#8594;</button>
+<button type="button" class="btn ghost" id="uu365-todaybtn">Go to today</button>
+</div>
+<div class="uu365-picker">
+<label for="uu365-select"><strong>Browse the archive — all 365 days:</strong></label><br>
+<select id="uu365-select" aria-label="Choose a day"></select>
+</div>
+</section>
+
+<section class="uu365-door" id="uu365-email">
+<h3>Get each day by email — free</h3>
+<p>Subscribe once and the day's study arrives every morning at 6:00 AM Pacific, all year — no daily signup, nothing to buy.</p>
+<script async data-uid="7374f274ba" src="https://upshur-unlimited-llc.kit.com/7374f274ba/index.js"></script>
+<p style="font-size:.85rem;color:#5A6570">Prefer the hosted form? <a href="https://upshur-unlimited-llc.kit.com/7374f274ba" target="_blank" rel="noopener">Open the signup page</a>.</p>
+</section>
+
+<section class="uu365-door" id="uu365-pdf">
+<h3>The complete study as one download — free, no email required</h3>
+<p>All 365 days in a single PDF: every assignment, study note, key verse, reflection, question, application, and prayer, plus the Gospel Invitation. No email gate, no paywall — download it and keep it.</p>
+<p><a class="btn" id="uu365-pdflink" href="/365/365-days-through-the-bible-complete-study-STAGING-PLACEHOLDER.pdf">Download the complete study (PDF)</a></p>
+<p style="font-size:.85rem;color:#7a1f1f"><strong>Staging note:</strong> during this prototype the button serves a labeled placeholder file. The finished complete-study PDF replaces it at launch, on the production plan's verified pin.</p>
+</section>
+
+</div></main>
+<footer class="uu-foot"><div class="wrap"><div class="uu-flink"><a href="https://upshurunlimitedllc.com/privacy/">Privacy Policy</a><a href="/books/">Books</a><a href="/apps.html">Free Faith Apps</a><a href="https://www.amazon.com/s?k=Kimani+Upshur&tag=upshurunlimit-20" rel="nofollow sponsored noopener">Amazon Author Page</a><a href="https://upshurunlimitedllc.gumroad.com" rel="nofollow noopener">Gumroad Store</a><a href="/contact.html">Contact</a></div><p class="uu-copy">&copy; 2026 Upshur Unlimited, LLC. All rights reserved. Books by Kimani Upshur, M.Ed.</p><p class="uu-fine">Every book is written from a Christian worldview: Scripture first, Christ at the center.</p></div></footer>
+<script>
+/*UU365-CORE-BEGIN*/
+function uu365DayOfYear(dateStr){
+  var p = dateStr.split('-'); var y = +p[0], m = +p[1], d = +p[2];
+  return Math.round((Date.UTC(y, m - 1, d) - Date.UTC(y, 0, 0)) / 86400000);
+}
+function uu365PacificDateStr(instant){
+  var parts = new Intl.DateTimeFormat('en-US', {timeZone: 'America/Los_Angeles', year: 'numeric', month: '2-digit', day: '2-digit'}).formatToParts(instant);
+  var v = {};
+  for (var i = 0; i < parts.length; i++) v[parts[i].type] = parts[i].value;
+  return v.year + '-' + v.month + '-' + v.day;
+}
+function uu365Select(dateStr, totalDays){
+  if (dateStr < '2027-01-01') return {day: 1, mode: 'preview'};
+  if (dateStr > '2027-12-31') return {day: totalDays, mode: 'complete'};
+  return {day: uu365DayOfYear(dateStr), mode: 'today'};
+}
+/*UU365-CORE-END*/
+(function(){
+  var DAYS = null, current = 1, todayDay = 1, mode = 'today';
+  function esc(s){ return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+  function prettyDate(ds){
+    var p = ds.split('-');
+    var dt = new Date(Date.UTC(+p[0], +p[1] - 1, +p[2]));
+    return dt.toLocaleDateString('en-US', {weekday: 'long', year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC'});
+  }
+  function render(n, viewMode){
+    current = n;
+    var e = DAYS[n - 1];
+    var label = 'Day ' + n + ' of 365';
+    if (viewMode === 'preview') label += ' — the year begins January 1, 2027; this is Day 1';
+    if (viewMode === 'archive') label += ' — from the archive';
+    document.getElementById('uu365-daylabel').textContent = label;
+    document.getElementById('uu365-dateline').textContent = prettyDate(e.date) + ' · King James Version (KJV)';
+    var reading = '<strong>Today\'s reading:</strong> ' + esc(e.ot) + (e.nt ? ' &nbsp;·&nbsp; ' + esc(e.nt) : ' &nbsp;·&nbsp; (Old Testament only)') + ' &nbsp;·&nbsp; ' + e.chapters + ' chapters';
+    var h = '<div class="uu365-read">' + reading + '</div>';
+    var c = e.content;
+    if (c){
+      h += '<h2>' + esc(c.title) + '</h2>';
+      h += '<p class="uu365-kv">&ldquo;' + esc(c.keyVerse.text) + '&rdquo;</p>';
+      h += '<p class="uu365-kvref">' + esc(c.keyVerse.reference) + ' (KJV)</p>';
+      h += '<h3>Study notes</h3>';
+      for (var i = 0; i < c.commentary.length; i++) h += '<p>' + esc(c.commentary[i]) + '</p>';
+      h += '<h3>Reflection</h3><p>' + esc(c.reflection) + '</p>';
+      h += '<h3>Questions to reflect on</h3><ol>';
+      for (var j = 0; j < c.questions.length; j++) h += '<li>' + esc(c.questions[j]) + '</li>';
+      h += '</ol>';
+      h += '<h3>Practical application</h3><p>' + esc(c.application) + '</p>';
+      h += '<h3>Prayer</h3><p>' + esc(c.prayer) + '</p>';
+    } else {
+      h += '<div class="uu365-pending"><strong>Schedule confirmed — full study in production.</strong> The reading above is final (master schedule of record). This day\'s study notes, key verse, reflection, questions, application, and prayer are completed in the content build (all 365 entries complete by the December 23 milestone) and will appear here automatically on this date.</div>';
+    }
+    document.getElementById('uu365-body').innerHTML = h;
+    document.getElementById('uu365-select').value = String(n);
+    document.getElementById('uu365-prev').disabled = (n <= 1);
+    document.getElementById('uu365-next').disabled = (n >= 365);
+    if (history.replaceState) history.replaceState(null, '', '?day=' + n);
+  }
+  function buildPicker(){
+    var sel = document.getElementById('uu365-select');
+    var months = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+    var groups = {}, order = [];
+    DAYS.forEach(function(e){
+      var mname = months[+e.date.split('-')[1] - 1] + ' 2027';
+      if (!groups[mname]){ groups[mname] = document.createElement('optgroup'); groups[mname].label = mname; order.push(groups[mname]); }
+      var o = document.createElement('option');
+      o.value = String(e.day);
+      o.textContent = 'Day ' + e.day + ' — ' + e.ot + (e.nt ? ' · ' + e.nt : '');
+      groups[mname].appendChild(o);
+    });
+    order.forEach(function(g){ sel.appendChild(g); });
+  }
+  fetch('days.json').then(function(r){ return r.json(); }).then(function(all){
+    DAYS = all.days;
+    buildPicker();
+    var q = new URLSearchParams(location.search);
+    var sel = uu365Select(uu365PacificDateStr(new Date()), DAYS.length);
+    todayDay = sel.day; mode = sel.mode;
+    var start = todayDay, viewMode = (mode === 'today' || mode === 'complete') ? 'today' : 'preview';
+    if (q.get('date')){ var s2 = uu365Select(q.get('date'), DAYS.length); start = s2.day; viewMode = (start === todayDay && s2.mode !== 'preview') ? 'today' : 'archive'; }
+    if (q.get('day')){ start = Math.min(365, Math.max(1, parseInt(q.get('day'), 10) || todayDay)); viewMode = (start === todayDay) ? 'today' : 'archive'; }
+    render(start, viewMode);
+    document.getElementById('uu365-select').addEventListener('change', function(){ render(+this.value, (+this.value === todayDay) ? 'today' : 'archive'); });
+    document.getElementById('uu365-prev').addEventListener('click', function(){ if (current > 1) render(current - 1, 'archive'); });
+    document.getElementById('uu365-next').addEventListener('click', function(){ if (current < 365) render(current + 1, 'archive'); });
+    document.getElementById('uu365-todaybtn').addEventListener('click', function(){ render(todayDay, (mode === 'preview') ? 'preview' : 'today'); });
+  }).catch(function(){
+    document.getElementById('uu365-daylabel').textContent = 'The 365 study data could not be loaded. Please try again.';
+  });
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "947dcd8b1b7946e49d6ca6dbe31a1047"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
