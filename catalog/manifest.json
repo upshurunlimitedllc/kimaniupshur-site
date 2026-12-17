@@ -3,10 +3,9 @@
  "counts": {
   "unique_published_titles": 1672,
   "redirect_stubs_excluded": 23,
-  "carousel_entries": 1624,
-  "carousel_with_covers": 1621,
+  "carousel_entries": 1626,
+  "carousel_with_covers": 1623,
   "missing_covers": [
-   "/books/bread-baking-made-simple/",
    "/books/info-filtering-made-simple/",
    "/books/info-war-made-simple/"
   ]
@@ -298,9 +297,9 @@
    "section": "books",
    "cover": "/books/adverse-selection/cover.jpg",
    "has_cover": true,
-   "purchase_links": 0,
-   "purchasable": false,
-   "coming_soon": true,
+   "purchase_links": 1,
+   "purchasable": true,
+   "coming_soon": false,
    "category_links": [
     "personal-growth",
     "personal-growth"
@@ -592,7 +591,7 @@
    "section": "books",
    "cover": "/books/alignment-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
+   "purchase_links": 2,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -983,7 +982,7 @@
    "section": "books",
    "cover": "/books/asymmetric-risk-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 5,
+   "purchase_links": 6,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -1159,9 +1158,9 @@
    "section": "books",
    "cover": "/books/base-rates/cover.jpg",
    "has_cover": true,
-   "purchase_links": 0,
-   "purchasable": false,
-   "coming_soon": true,
+   "purchase_links": 1,
+   "purchasable": true,
+   "coming_soon": false,
    "category_links": [
     "personal-growth",
     "personal-growth"
@@ -1175,9 +1174,9 @@
    "section": "books",
    "cover": "/books/bayesian-thinking/cover.jpg",
    "has_cover": true,
-   "purchase_links": 0,
-   "purchasable": false,
-   "coming_soon": true,
+   "purchase_links": 1,
+   "purchasable": true,
+   "coming_soon": false,
    "category_links": [
     "personal-growth",
     "personal-growth"
@@ -1217,7 +1216,7 @@
    "section": "books",
    "cover": "/books/behavioral-design-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
+   "purchase_links": 2,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -1281,7 +1280,7 @@
    "section": "books",
    "cover": "/books/behavioral-systems-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
+   "purchase_links": 2,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -1651,7 +1650,7 @@
    "section": "books",
    "cover": "/books/bottlenecks-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 4,
+   "purchase_links": 5,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -1698,11 +1697,11 @@
    "title": "Bread Baking Made Simple",
    "url": "/books/bread-baking-made-simple/",
    "section": "books",
-   "cover": null,
-   "has_cover": false,
-   "purchase_links": 0,
-   "purchasable": false,
-   "coming_soon": true,
+   "cover": "/books/bread-baking-made-simple/cover.jpg",
+   "has_cover": true,
+   "purchase_links": 1,
+   "purchasable": true,
+   "coming_soon": false,
    "category_links": [],
    "collection": "all"
   },
@@ -1807,7 +1806,7 @@
    "section": "books",
    "cover": "/books/california-penal-code-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 5,
+   "purchase_links": 6,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [],
@@ -2012,9 +2011,9 @@
    "section": "books",
    "cover": "/books/choice-architecture/cover.jpg",
    "has_cover": true,
-   "purchase_links": 0,
-   "purchasable": false,
-   "coming_soon": true,
+   "purchase_links": 1,
+   "purchasable": true,
+   "coming_soon": false,
    "category_links": [
     "personal-growth",
     "personal-growth"
@@ -2102,7 +2101,7 @@
    "section": "books",
    "cover": "/books/clear-thinking-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 5,
+   "purchase_links": 6,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -2576,9 +2575,9 @@
    "section": "books",
    "cover": "/books/comparative-advantage/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
-   "purchasable": true,
-   "coming_soon": false,
+   "purchase_links": 0,
+   "purchasable": false,
+   "coming_soon": true,
    "category_links": [
     "critical-thinking-decision-making",
     "critical-thinking-decision-making"
@@ -2657,7 +2656,7 @@
    "section": "books",
    "cover": "/books/complexity-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 5,
+   "purchase_links": 6,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -2673,7 +2672,7 @@
    "section": "books",
    "cover": "/books/compounding-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 4,
+   "purchase_links": 5,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -2722,9 +2721,9 @@
    "section": "books",
    "cover": "/books/confirmation-bias/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
-   "purchasable": true,
-   "coming_soon": false,
+   "purchase_links": 0,
+   "purchasable": false,
+   "coming_soon": true,
    "category_links": [
     "critical-thinking-decision-making",
     "critical-thinking-decision-making"
@@ -2910,7 +2909,7 @@
    "section": "books",
    "cover": "/books/control-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
+   "purchase_links": 2,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -2958,7 +2957,7 @@
    "section": "books",
    "cover": "/books/coordination-problems-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 4,
+   "purchase_links": 5,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -3147,7 +3146,7 @@
    "section": "books",
    "cover": "/books/critical-thinking-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 4,
+   "purchase_links": 5,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -3400,7 +3399,7 @@
    "section": "books",
    "cover": "/books/decision-architecture-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
+   "purchase_links": 2,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -3480,7 +3479,7 @@
    "section": "books",
    "cover": "/books/decision-framing-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 5,
+   "purchase_links": 6,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -3640,7 +3639,7 @@
    "section": "books",
    "cover": "/books/decision-trees-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 6,
+   "purchase_links": 7,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -3656,7 +3655,7 @@
    "section": "books",
    "cover": "/books/decision-velocity-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
+   "purchase_links": 2,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -3720,7 +3719,7 @@
    "section": "books",
    "cover": "/books/defaults-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
+   "purchase_links": 2,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -4303,7 +4302,7 @@
    "section": "books",
    "cover": "/books/emergence-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 2,
+   "purchase_links": 3,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -4463,7 +4462,7 @@
    "section": "books",
    "cover": "/books/environmental-psychology-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
+   "purchase_links": 2,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -4511,7 +4510,7 @@
    "section": "books",
    "cover": "/books/error-detection-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
+   "purchase_links": 2,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -4716,9 +4715,9 @@
    "section": "books",
    "cover": "/books/expected-value/cover.jpg",
    "has_cover": true,
-   "purchase_links": 0,
-   "purchasable": false,
-   "coming_soon": true,
+   "purchase_links": 1,
+   "purchasable": true,
+   "coming_soon": false,
    "category_links": [
     "personal-growth",
     "personal-growth"
@@ -4732,9 +4731,9 @@
    "section": "books",
    "cover": "/books/externalities/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
-   "purchasable": true,
-   "coming_soon": false,
+   "purchase_links": 0,
+   "purchasable": false,
+   "coming_soon": true,
    "category_links": [
     "critical-thinking-decision-making",
     "critical-thinking-decision-making"
@@ -4938,7 +4937,7 @@
    "section": "books",
    "cover": "/books/feedback-loops-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
+   "purchase_links": 2,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -4970,9 +4969,9 @@
    "section": "books",
    "cover": "/books/fermi-estimation/cover.jpg",
    "has_cover": true,
-   "purchase_links": 0,
-   "purchasable": false,
-   "coming_soon": true,
+   "purchase_links": 1,
+   "purchasable": true,
+   "coming_soon": false,
    "category_links": [
     "personal-growth",
     "personal-growth"
@@ -5082,7 +5081,7 @@
    "section": "books",
    "cover": "/books/first-principles-thinking-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
+   "purchase_links": 2,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -5127,7 +5126,7 @@
    "section": "books",
    "cover": "/books/focus-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 4,
+   "purchase_links": 5,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -5223,7 +5222,7 @@
    "section": "books",
    "cover": "/books/fragility-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 3,
+   "purchase_links": 4,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -5271,7 +5270,7 @@
    "section": "books",
    "cover": "/books/friction-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
+   "purchase_links": 2,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -5287,7 +5286,7 @@
    "section": "books",
    "cover": "/books/friendship-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
+   "purchase_links": 2,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -5505,7 +5504,7 @@
    "section": "books",
    "cover": "/books/glp-1-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 3,
+   "purchase_links": 1,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -5521,7 +5520,7 @@
    "section": "books",
    "cover": "/books/glp-1-weight-loss-injections-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 5,
+   "purchase_links": 4,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -5743,7 +5742,7 @@
    "section": "books",
    "cover": "/books/habits-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 3,
+   "purchase_links": 4,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -5820,9 +5819,9 @@
    "section": "books",
    "cover": "/books/hanlons-razor/cover.jpg",
    "has_cover": true,
-   "purchase_links": 0,
-   "purchasable": false,
-   "coming_soon": true,
+   "purchase_links": 1,
+   "purchasable": true,
+   "coming_soon": false,
    "category_links": [
     "personal-growth",
     "personal-growth"
@@ -6067,9 +6066,9 @@
    "section": "books",
    "cover": "/books/heuristics/cover.jpg",
    "has_cover": true,
-   "purchase_links": 0,
-   "purchasable": false,
-   "coming_soon": true,
+   "purchase_links": 1,
+   "purchasable": true,
+   "coming_soon": false,
    "category_links": [
     "personal-growth",
     "personal-growth"
@@ -6506,7 +6505,7 @@
    "section": "books",
    "cover": "/books/incentives-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
+   "purchase_links": 2,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -6753,7 +6752,7 @@
    "section": "books",
    "cover": "/books/information-overload-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 3,
+   "purchase_links": 4,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -6913,7 +6912,7 @@
    "section": "books",
    "cover": "/books/interdependence-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 3,
+   "purchase_links": 4,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -6929,7 +6928,7 @@
    "section": "books",
    "cover": "/books/interventions-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
+   "purchase_links": 2,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -6961,7 +6960,7 @@
    "section": "books",
    "cover": "/books/inversion-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
+   "purchase_links": 2,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -7478,7 +7477,7 @@
    "section": "books",
    "cover": "/books/knowledge-systems-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 2,
+   "purchase_links": 3,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -7494,7 +7493,7 @@
    "section": "books",
    "cover": "/books/lag-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
+   "purchase_links": 2,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -7622,7 +7621,7 @@
    "section": "books",
    "cover": "/books/leverage-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
+   "purchase_links": 2,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -7734,14 +7733,14 @@
    "section": "books",
    "cover": "/books/lonely-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 0,
-   "purchasable": false,
+   "purchase_links": 1,
+   "purchasable": true,
    "coming_soon": false,
    "category_links": [
     "christian-living",
     "christian-living"
    ],
-   "collection": "all"
+   "collection": "christian-living"
   },
   {
    "slug": "longevity-made-simple",
@@ -7782,9 +7781,9 @@
    "section": "books",
    "cover": "/books/loss-aversion/cover.jpg",
    "has_cover": true,
-   "purchase_links": 0,
-   "purchasable": false,
-   "coming_soon": true,
+   "purchase_links": 1,
+   "purchasable": true,
+   "coming_soon": false,
    "category_links": [
     "personal-growth",
     "personal-growth"
@@ -8347,7 +8346,7 @@
    "section": "books",
    "cover": "/books/meeting-facilitation-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
+   "purchase_links": 2,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -8395,9 +8394,9 @@
    "section": "books",
    "cover": "/books/mental-accounting/cover.jpg",
    "has_cover": true,
-   "purchase_links": 0,
-   "purchasable": false,
-   "coming_soon": true,
+   "purchase_links": 1,
+   "purchasable": true,
+   "coming_soon": false,
    "category_links": [
     "personal-growth",
     "personal-growth"
@@ -8600,7 +8599,7 @@
    "section": "books",
    "cover": "/books/metrics-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
+   "purchase_links": 2,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -8899,7 +8898,7 @@
    "section": "books",
    "cover": "/books/momentum-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
+   "purchase_links": 2,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -9226,7 +9225,7 @@
    "section": "books",
    "cover": "/books/network-effects-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 2,
+   "purchase_links": 3,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -9480,7 +9479,7 @@
    "section": "books",
    "cover": "/books/nonlinear-thinking-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 5,
+   "purchase_links": 6,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -9705,7 +9704,7 @@
    "section": "books",
    "cover": "/books/opportunity-cost-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 3,
+   "purchase_links": 4,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -9766,7 +9765,7 @@
    "section": "books",
    "cover": "/books/organizational-intelligence-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
+   "purchase_links": 2,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -9939,7 +9938,7 @@
    "section": "books",
    "cover": "/books/pattern-recognition-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
+   "purchase_links": 2,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -10032,7 +10031,7 @@
    "section": "books",
    "cover": "/books/perception-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 4,
+   "purchase_links": 5,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -10160,7 +10159,7 @@
    "section": "books",
    "cover": "/books/persuasion-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
+   "purchase_links": 2,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -10256,9 +10255,9 @@
    "section": "books",
    "cover": "/books/planning-fallacy/cover.jpg",
    "has_cover": true,
-   "purchase_links": 0,
-   "purchasable": false,
-   "coming_soon": true,
+   "purchase_links": 1,
+   "purchasable": true,
+   "coming_soon": false,
    "category_links": [
     "personal-growth",
     "personal-growth"
@@ -10497,9 +10496,9 @@
    "section": "books",
    "cover": "/books/price-elasticity/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
-   "purchasable": true,
-   "coming_soon": false,
+   "purchase_links": 0,
+   "purchasable": false,
+   "coming_soon": true,
    "category_links": [
     "critical-thinking-decision-making",
     "critical-thinking-decision-making"
@@ -10814,7 +10813,7 @@
    "section": "books",
    "cover": "/books/questions-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 4,
+   "purchase_links": 5,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -10958,7 +10957,7 @@
    "section": "books",
    "cover": "/books/reality-testing-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
+   "purchase_links": 2,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -11166,9 +11165,9 @@
    "section": "books",
    "cover": "/books/rent-seeking/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
-   "purchasable": true,
-   "coming_soon": false,
+   "purchase_links": 0,
+   "purchasable": false,
+   "coming_soon": true,
    "category_links": [
     "critical-thinking-decision-making",
     "critical-thinking-decision-making"
@@ -11448,7 +11447,7 @@
    "section": "books",
    "cover": "/books/risk-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 5,
+   "purchase_links": 6,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -11477,7 +11476,7 @@
    "section": "books",
    "cover": "/books/robustness-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 3,
+   "purchase_links": 4,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -11679,9 +11678,9 @@
    "section": "books",
    "cover": "/books/satisficing/cover.jpg",
    "has_cover": true,
-   "purchase_links": 0,
-   "purchasable": false,
-   "coming_soon": true,
+   "purchase_links": 1,
+   "purchasable": true,
+   "coming_soon": false,
    "category_links": [
     "personal-growth",
     "personal-growth"
@@ -11724,7 +11723,7 @@
    "section": "books",
    "cover": "/books/scale-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 4,
+   "purchase_links": 5,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -11836,7 +11835,7 @@
    "section": "books",
    "cover": "/books/second-order-thinking-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
+   "purchase_links": 2,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -12099,9 +12098,9 @@
    "section": "books",
    "cover": "/books/signaling/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
-   "purchasable": true,
-   "coming_soon": false,
+   "purchase_links": 0,
+   "purchasable": false,
+   "coming_soon": true,
    "category_links": [
     "critical-thinking-decision-making",
     "critical-thinking-decision-making"
@@ -12147,7 +12146,7 @@
    "section": "books",
    "cover": "/books/simplicity-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
+   "purchase_links": 2,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -12163,9 +12162,9 @@
    "section": "books",
    "cover": "/books/simpsons-paradox/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
-   "purchasable": true,
-   "coming_soon": false,
+   "purchase_links": 0,
+   "purchasable": false,
+   "coming_soon": true,
    "category_links": [
     "critical-thinking-decision-making",
     "critical-thinking-decision-making"
@@ -12304,9 +12303,9 @@
    "section": "books",
    "cover": "/books/social-proof/cover.jpg",
    "has_cover": true,
-   "purchase_links": 0,
-   "purchasable": false,
-   "coming_soon": true,
+   "purchase_links": 1,
+   "purchasable": true,
+   "coming_soon": false,
    "category_links": [
     "personal-growth",
     "personal-growth"
@@ -12673,7 +12672,7 @@
    "section": "books",
    "cover": "/books/strategic-adaptation-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
+   "purchase_links": 2,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -12754,7 +12753,7 @@
    "section": "books",
    "cover": "/books/strategic-thinking-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 4,
+   "purchase_links": 5,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -12786,7 +12785,7 @@
    "section": "books",
    "cover": "/books/strategy-execution-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 3,
+   "purchase_links": 4,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -12911,9 +12910,9 @@
    "section": "books",
    "cover": "/books/survivorship-bias/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
-   "purchasable": true,
-   "coming_soon": false,
+   "purchase_links": 0,
+   "purchasable": false,
+   "coming_soon": true,
    "category_links": [
     "critical-thinking-decision-making",
     "critical-thinking-decision-making"
@@ -12959,7 +12958,7 @@
    "section": "books",
    "cover": "/books/system-failure-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 2,
+   "purchase_links": 3,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -12975,7 +12974,7 @@
    "section": "books",
    "cover": "/books/systemic-risk-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
+   "purchase_links": 2,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -13007,7 +13006,7 @@
    "section": "books",
    "cover": "/books/systems-intelligence-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
+   "purchase_links": 2,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -13039,9 +13038,9 @@
    "section": "books",
    "cover": "/books/tail-risk/cover.jpg",
    "has_cover": true,
-   "purchase_links": 0,
-   "purchasable": false,
-   "coming_soon": true,
+   "purchase_links": 1,
+   "purchasable": true,
+   "coming_soon": false,
    "category_links": [
     "personal-growth",
     "personal-growth"
@@ -13719,9 +13718,9 @@
    "section": "books",
    "cover": "/books/the-curse-of-knowledge/cover.jpg",
    "has_cover": true,
-   "purchase_links": 2,
-   "purchasable": true,
-   "coming_soon": false,
+   "purchase_links": 0,
+   "purchasable": false,
+   "coming_soon": true,
    "category_links": [
     "critical-thinking-decision-making",
     "critical-thinking-decision-making"
@@ -13783,9 +13782,9 @@
    "section": "books",
    "cover": "/books/the-decoy-effect/cover.jpg",
    "has_cover": true,
-   "purchase_links": 2,
-   "purchasable": true,
-   "coming_soon": false,
+   "purchase_links": 0,
+   "purchasable": false,
+   "coming_soon": true,
    "category_links": [
     "critical-thinking-decision-making",
     "critical-thinking-decision-making"
@@ -13844,9 +13843,9 @@
    "section": "books",
    "cover": "/books/the-dunning-kruger-effect/cover.jpg",
    "has_cover": true,
-   "purchase_links": 2,
-   "purchasable": true,
-   "coming_soon": false,
+   "purchase_links": 0,
+   "purchasable": false,
+   "coming_soon": true,
    "category_links": [
     "critical-thinking-decision-making",
     "critical-thinking-decision-making"
@@ -13940,9 +13939,9 @@
    "section": "books",
    "cover": "/books/the-endowment-effect/cover.jpg",
    "has_cover": true,
-   "purchase_links": 0,
-   "purchasable": false,
-   "coming_soon": true,
+   "purchase_links": 1,
+   "purchasable": true,
+   "coming_soon": false,
    "category_links": [
     "personal-growth",
     "personal-growth"
@@ -14383,9 +14382,9 @@
    "section": "books",
    "cover": "/books/the-halo-effect/cover.jpg",
    "has_cover": true,
-   "purchase_links": 2,
-   "purchasable": true,
-   "coming_soon": false,
+   "purchase_links": 0,
+   "purchasable": false,
+   "coming_soon": true,
    "category_links": [
     "critical-thinking-decision-making",
     "critical-thinking-decision-making"
@@ -14764,7 +14763,7 @@
    "section": "books",
    "cover": "/books/the-made-simple-framework/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
+   "purchase_links": 2,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -15132,9 +15131,9 @@
    "section": "books",
    "cover": "/books/the-overconfidence-effect/cover.jpg",
    "has_cover": true,
-   "purchase_links": 0,
-   "purchasable": false,
-   "coming_soon": true,
+   "purchase_links": 1,
+   "purchasable": true,
+   "coming_soon": false,
    "category_links": [
     "personal-growth",
     "personal-growth"
@@ -15353,9 +15352,9 @@
    "section": "books",
    "cover": "/books/the-prisoners-dilemma/cover.jpg",
    "has_cover": true,
-   "purchase_links": 2,
-   "purchasable": true,
-   "coming_soon": false,
+   "purchase_links": 0,
+   "purchasable": false,
+   "coming_soon": true,
    "category_links": [
     "critical-thinking-decision-making",
     "critical-thinking-decision-making"
@@ -16459,7 +16458,7 @@
    "section": "books",
    "cover": "/books/thresholds-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
+   "purchase_links": 2,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -16557,9 +16556,9 @@
    "section": "books",
    "cover": "/books/tipping-points/cover.jpg",
    "has_cover": true,
-   "purchase_links": 0,
-   "purchasable": false,
-   "coming_soon": true,
+   "purchase_links": 1,
+   "purchasable": true,
+   "coming_soon": false,
    "category_links": [
     "personal-growth",
     "personal-growth"
@@ -16573,14 +16572,14 @@
    "section": "books",
    "cover": "/books/tired-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 0,
-   "purchasable": false,
+   "purchase_links": 1,
+   "purchasable": true,
    "coming_soon": false,
    "category_links": [
     "christian-living",
     "christian-living"
    ],
-   "collection": "all"
+   "collection": "christian-living"
   },
   {
    "slug": "tithing-made-simple",
@@ -16637,7 +16636,7 @@
    "section": "books",
    "cover": "/books/tradeoffs-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 3,
+   "purchase_links": 4,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -16791,7 +16790,7 @@
    "section": "books",
    "cover": "/books/uncertainty-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
+   "purchase_links": 2,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -16823,7 +16822,7 @@
    "section": "books",
    "cover": "/books/unintended-consequences-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 3,
+   "purchase_links": 4,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -16884,7 +16883,7 @@
    "section": "books",
    "cover": "/books/value-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 3,
+   "purchase_links": 4,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -16916,7 +16915,7 @@
    "section": "books",
    "cover": "/books/variance-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 3,
+   "purchase_links": 4,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -16932,7 +16931,7 @@
    "section": "books",
    "cover": "/books/velocity-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
+   "purchase_links": 2,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -17287,7 +17286,7 @@
    "section": "books",
    "cover": "/books/why-smart-people-make-bad-decisions-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 2,
+   "purchase_links": 3,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -17319,7 +17318,7 @@
    "section": "books",
    "cover": "/books/why-the-world-doesnt-work-the-way-you-think-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 2,
+   "purchase_links": 3,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -17727,7 +17726,7 @@
    "section": "books",
    "cover": "/books/youre-not-a-smart-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
+   "purchase_links": 2,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
