@@ -123,11 +123,17 @@
   function seatFooter() {
     var fl = document.querySelector('.uu-flink');
     if (!fl) return;
+    var contact = fl.querySelector('a[href="/contact.html"]');
+    if (!fl.querySelector('a[href="/support/"]')) {
+      var s = document.createElement('a');
+      s.setAttribute('href', '/support/');
+      s.textContent = 'Support Our Mission';
+      if (contact) { fl.insertBefore(s, contact); } else { fl.appendChild(s); }
+    }
     if (fl.querySelector('a[href="/audio-bible/"]')) return;
     var a = document.createElement('a');
     a.setAttribute('href', '/audio-bible/');
     a.textContent = 'Audio Bible';
-    var contact = fl.querySelector('a[href="/contact.html"]');
     if (contact) { fl.insertBefore(a, contact); return; }
     fl.appendChild(a);
   }
