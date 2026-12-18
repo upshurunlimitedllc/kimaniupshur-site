@@ -5553,9 +5553,9 @@
    "section": "books",
    "cover": "/books/goodharts-law/cover.jpg",
    "has_cover": true,
-   "purchase_links": 0,
-   "purchasable": false,
-   "coming_soon": true,
+   "purchase_links": 1,
+   "purchasable": true,
+   "coming_soon": false,
    "category_links": [
     "personal-growth",
     "personal-growth"
@@ -12926,9 +12926,9 @@
    "section": "books",
    "cover": "/books/switching-costs/cover.jpg",
    "has_cover": true,
-   "purchase_links": 0,
-   "purchasable": false,
-   "coming_soon": true,
+   "purchase_links": 1,
+   "purchasable": true,
+   "coming_soon": false,
    "category_links": [
     "personal-growth",
     "personal-growth"
@@ -14606,9 +14606,9 @@
    "section": "books",
    "cover": "/books/the-law-of-large-numbers/cover.jpg",
    "has_cover": true,
-   "purchase_links": 0,
-   "purchasable": false,
-   "coming_soon": true,
+   "purchase_links": 1,
+   "purchasable": true,
+   "coming_soon": false,
    "category_links": [
     "personal-growth",
     "personal-growth"
@@ -15730,9 +15730,9 @@
    "section": "books",
    "cover": "/books/the-sunk-cost-fallacy/cover.jpg",
    "has_cover": true,
-   "purchase_links": 0,
-   "purchasable": false,
-   "coming_soon": true,
+   "purchase_links": 1,
+   "purchasable": true,
+   "coming_soon": false,
    "category_links": [
     "personal-growth",
     "personal-growth"
