@@ -1158,9 +1158,9 @@
    "section": "books",
    "cover": "/books/base-rates/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
-   "purchasable": true,
-   "coming_soon": false,
+   "purchase_links": 0,
+   "purchasable": false,
+   "coming_soon": true,
    "category_links": [
     "personal-growth",
     "personal-growth"
@@ -2575,9 +2575,9 @@
    "section": "books",
    "cover": "/books/comparative-advantage/cover.jpg",
    "has_cover": true,
-   "purchase_links": 0,
-   "purchasable": false,
-   "coming_soon": true,
+   "purchase_links": 1,
+   "purchasable": true,
+   "coming_soon": false,
    "category_links": [
     "critical-thinking-decision-making",
     "critical-thinking-decision-making"
@@ -2721,9 +2721,9 @@
    "section": "books",
    "cover": "/books/confirmation-bias/cover.jpg",
    "has_cover": true,
-   "purchase_links": 0,
-   "purchasable": false,
-   "coming_soon": true,
+   "purchase_links": 1,
+   "purchasable": true,
+   "coming_soon": false,
    "category_links": [
     "critical-thinking-decision-making",
     "critical-thinking-decision-making"
@@ -4715,9 +4715,9 @@
    "section": "books",
    "cover": "/books/expected-value/cover.jpg",
    "has_cover": true,
-   "purchase_links": 1,
-   "purchasable": true,
-   "coming_soon": false,
+   "purchase_links": 0,
+   "purchasable": false,
+   "coming_soon": true,
    "category_links": [
     "personal-growth",
     "personal-growth"
@@ -10496,9 +10496,9 @@
    "section": "books",
    "cover": "/books/price-elasticity/cover.jpg",
    "has_cover": true,
-   "purchase_links": 0,
-   "purchasable": false,
-   "coming_soon": true,
+   "purchase_links": 1,
+   "purchasable": true,
+   "coming_soon": false,
    "category_links": [
     "critical-thinking-decision-making",
     "critical-thinking-decision-making"
@@ -11165,9 +11165,9 @@
    "section": "books",
    "cover": "/books/rent-seeking/cover.jpg",
    "has_cover": true,
-   "purchase_links": 0,
-   "purchasable": false,
-   "coming_soon": true,
+   "purchase_links": 1,
+   "purchasable": true,
+   "coming_soon": false,
    "category_links": [
     "critical-thinking-decision-making",
     "critical-thinking-decision-making"
@@ -12098,9 +12098,9 @@
    "section": "books",
    "cover": "/books/signaling/cover.jpg",
    "has_cover": true,
-   "purchase_links": 0,
-   "purchasable": false,
-   "coming_soon": true,
+   "purchase_links": 1,
+   "purchasable": true,
+   "coming_soon": false,
    "category_links": [
     "critical-thinking-decision-making",
     "critical-thinking-decision-making"
@@ -12162,9 +12162,9 @@
    "section": "books",
    "cover": "/books/simpsons-paradox/cover.jpg",
    "has_cover": true,
-   "purchase_links": 0,
-   "purchasable": false,
-   "coming_soon": true,
+   "purchase_links": 1,
+   "purchasable": true,
+   "coming_soon": false,
    "category_links": [
     "critical-thinking-decision-making",
     "critical-thinking-decision-making"
@@ -12910,9 +12910,9 @@
    "section": "books",
    "cover": "/books/survivorship-bias/cover.jpg",
    "has_cover": true,
-   "purchase_links": 0,
-   "purchasable": false,
-   "coming_soon": true,
+   "purchase_links": 1,
+   "purchasable": true,
+   "coming_soon": false,
    "category_links": [
     "critical-thinking-decision-making",
     "critical-thinking-decision-making"
