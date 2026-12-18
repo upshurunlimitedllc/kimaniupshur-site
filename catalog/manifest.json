@@ -536,7 +536,7 @@
    "section": "books",
    "cover": "/books/air-fryer-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 2,
+   "purchase_links": 3,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [],
@@ -966,7 +966,7 @@
    "section": "books",
    "cover": "/books/assurance-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 3,
+   "purchase_links": 4,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -1094,7 +1094,7 @@
    "section": "books",
    "cover": "/books/authority-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 3,
+   "purchase_links": 4,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -3146,7 +3146,7 @@
    "section": "books",
    "cover": "/books/critical-thinking-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 5,
+   "purchase_links": 6,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -13022,7 +13022,7 @@
    "section": "books",
    "cover": "/books/systems-thinking-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 4,
+   "purchase_links": 5,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -17286,7 +17286,7 @@
    "section": "books",
    "cover": "/books/why-smart-people-make-bad-decisions-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 3,
+   "purchase_links": 4,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
@@ -17726,7 +17726,7 @@
    "section": "books",
    "cover": "/books/youre-not-a-smart-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 2,
+   "purchase_links": 3,
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
