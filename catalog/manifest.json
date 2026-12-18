@@ -13324,9 +13324,9 @@
    "section": "books",
    "cover": "/books/the-availability-heuristic/cover.jpg",
    "has_cover": true,
-   "purchase_links": 0,
-   "purchasable": false,
-   "coming_soon": true,
+   "purchase_links": 1,
+   "purchasable": true,
+   "coming_soon": false,
    "category_links": [
     "personal-growth",
     "personal-growth"
@@ -14174,9 +14174,9 @@
    "section": "books",
    "cover": "/books/the-gamblers-fallacy/cover.jpg",
    "has_cover": true,
-   "purchase_links": 0,
-   "purchasable": false,
-   "coming_soon": true,
+   "purchase_links": 1,
+   "purchasable": true,
+   "coming_soon": false,
    "category_links": [
     "personal-growth",
     "personal-growth"
@@ -14462,9 +14462,9 @@
    "section": "books",
    "cover": "/books/the-illusion-of-control/cover.jpg",
    "has_cover": true,
-   "purchase_links": 0,
-   "purchasable": false,
-   "coming_soon": true,
+   "purchase_links": 1,
+   "purchasable": true,
+   "coming_soon": false,
    "category_links": [
     "personal-growth",
     "personal-growth"
@@ -16252,9 +16252,9 @@
    "section": "books",
    "cover": "/books/the-winners-curse/cover.jpg",
    "has_cover": true,
-   "purchase_links": 0,
-   "purchasable": false,
-   "coming_soon": true,
+   "purchase_links": 1,
+   "purchasable": true,
+   "coming_soon": false,
    "category_links": [
     "personal-growth",
     "personal-growth"
