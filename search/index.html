@@ -58,7 +58,24 @@
       count = document.getElementById("count"), none = document.getElementById("none");
   function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){
     return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
-  function card(b){
+    function thumb(c){ return /\/cover\.jpg$/.test(c) ? c.replace(/\/cover\.jpg$/, "/cover-480.webp") : c; }
+  document.addEventListener("error", function(e){
+    var im = e.target;
+    if (!im || im.tagName !== "IMG" || !im.getAttribute("data-orig")) return;
+    var step = +(im.getAttribute("data-fb") || 0), orig = im.getAttribute("data-orig");
+    if (step === 0) { im.setAttribute("data-fb", "1"); im.src = orig.replace(/\/cover\.jpg$/, "/cover-600.jpg"); }
+    else if (step === 1) { im.setAttribute("data-fb", "2"); im.src = orig; }
+  }, true);
+  var BATCH = 48, cur = [], shown = 0, sentinel = null, io = null;
+  function more(){
+    var next = cur.slice(shown, shown + BATCH);
+    if (!next.length) { if (sentinel) { sentinel.remove(); sentinel = null; } return; }
+    var html = next.map(function(b, j){ return card(b, shown + j); }).join("");
+    if (sentinel) sentinel.insertAdjacentHTML("beforebegin", html); else grid.insertAdjacentHTML("beforeend", html);
+    shown += next.length;
+    if (shown >= cur.length && sentinel) { sentinel.remove(); sentinel = null; }
+  }
+function card(b, i){
     var ep = (window.UU_PRICES || {})[b.u], ap = (window.UU_AUDIO_PRICES || {})[b.u];
     var badge = b.na ? '<span class="soon">No purchase link currently available</span>' : (b.free ? '<span class="soon">Free \u2014 complete edition</span>' : ((ap && !ep) ? '<span class="soon">Audiobook Available</span>' : ""));
     var price = "";
@@ -68,7 +85,7 @@
       else if (ap) price = '<p class="uu-price">Audiobook ' + ap + "</p>";
     }
     return '<div class="card"><a href="' + esc(b.u) + '">' +
-      '<img src="' + esc(b.c) + '" alt="' + esc(b.t) + ' book cover by ' + esc(b.a) + '" loading="lazy" width="640" height="1024">' +
+      '<img src="' + esc(thumb(b.c)) + '" data-orig="' + esc(b.c) + '" alt="' + esc(b.t) + ' book cover by ' + esc(b.a) + '" loading="' + (i < 12 ? "eager" : "lazy") + '"' + (i < 12 ? ' fetchpriority="high"' : '') + ' decoding="async" width="480" height="768">' +
       '<h3>' + esc(b.t) + '</h3></a>' +
       '<p class="by">by ' + esc(b.a) + '</p>' +
       '<p class="by">' + esc(b.cat) + ' \u00b7 ' + esc(b.fmt.join(" + ")) + '</p>' + price + badge + '</div>';
@@ -90,7 +107,16 @@
         format = document.getElementById("fFormat").value,
         price = document.getElementById("fPrice").value;
     var out = DATA.filter(function(b){ return matches(b, query, section, audience, format, price); }); if (window.__uuMS) out = out.filter(function(b){ return b.t.indexOf("Made Simple") !== -1 && b.sec.indexOf("Through Christ") === -1; });
-    grid.innerHTML = out.map(card).join("");
+    cur = out; shown = 0; grid.innerHTML = "";
+    if (io) { io.disconnect(); io = null; }
+    sentinel = document.createElement("div");
+    sentinel.setAttribute("aria-hidden", "true");
+    grid.appendChild(sentinel);
+    more();
+    if ("IntersectionObserver" in window) {
+      io = new IntersectionObserver(function(es){ if (es.some(function(e){ return e.isIntersecting; })) more(); }, {rootMargin: "900px"});
+      io.observe(sentinel);
+    } else { while (sentinel) more(); }
     none.hidden = out.length !== 0;
     count.textContent = out.length + (out.length === 1 ? " book" : " books") + " found";
   }
