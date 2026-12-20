@@ -464,3 +464,8 @@ footer .fine p,footer .fine a{color:#9AA5B3}
 .uu-bookpage .uu-buybox a.uu-buybtn.primary{background:#16283F;color:#D4AF63}
 .uu-section .card a.uu-buybtn.primary:hover,
 .uu-bookpage .uu-buybox a.uu-buybtn.primary:hover{background:#0F1D30;color:#D4AF63}
+/* Shelf tile loading tone (2026-12-20): while a cover thumbnail loads, the
+   tile shows the storefront's warm paper tone instead of a blank placeholder;
+   a tile whose thumbnail fails steps back to the JPEG cover via the shelf
+   fallback, so no tile spins or sits broken indefinitely. */
+.uu-scard img,.uu-section .card img{background:#EFE9DA}
