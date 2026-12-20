@@ -6,6 +6,12 @@ Everything else is DERIVED from them:
 
   catalog/manifest.json     the single catalog manifest (this script writes it)
   bookshelf/books-data.js   the 3D bookshelf carousel data (regenerated)
+  index.html FEATURED_BUTTONS  the homepage Featured Reads cards' buy
+                            buttons, regenerated from each featured book's
+                            own page (the cards render from this dataset,
+                            NOT from the pages — owner directive
+                            2026-12-20: a card can never again disagree
+                            with its book page; --check fails on drift)
   bookshelf/thumbs/*.jpg    cover thumbnails for carousel entries (generated)
   index.html                homepage search wiring verified (the homepage
                             maps the shared assets/search-index.js dataset;
@@ -410,6 +416,7 @@ def main():
     open(os.path.join(ROOT, "bookshelf/books-data.js"), "w", encoding="utf-8").write(out)
 
     sync_homepage_search(titles)
+    sync_featured_buttons()
     sync_az_index(titles, stubs)
     sync_sitemap(stubs)
 
@@ -423,6 +430,136 @@ def main():
     errs = validate(load_bookshelf(), titles, stubs)
     print("\n".join(errs) if errs else "VALIDATION PASS")
     return 0 if not errs else 1
+
+
+FEATURED_DEFAULT_REL = "nofollow noopener"
+
+
+def page_buy_buttons(html):
+    """A page's buy-box buttons in order, as FEATURED_BUTTONS entries:
+    {t, u} plus c (the anchor's classes beyond the buybtn marker) and r
+    (rel, only when it differs from the site default). Mirrors the card
+    dataset's own conventions so a regenerated block is byte-stable."""
+    out = []
+    for m in re.finditer(r"<a\s([^>]*)>(.*?)</a>", html, re.S):
+        attrs, inner = m.group(1), m.group(2)
+        cm = re.search(r'class="([^"]*)"', attrs)
+        if not cm or "buybtn" not in cm.group(1):
+            continue
+        href = re.search(r'href="([^"]+)"', attrs)
+        if not href:
+            continue
+        txt = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", inner)).strip()
+        e = {"t": txt, "u": href.group(1)}
+        extra = [c for c in cm.group(1).split() if c not in ("uu-buybtn", "buybtn")]
+        if extra:
+            e["c"] = " ".join(extra)
+        rel = re.search(r'rel="([^"]+)"', attrs)
+        if rel and rel.group(1) != FEATURED_DEFAULT_REL:
+            e["r"] = rel.group(1)
+        out.append(e)
+    return out
+
+
+def featured_buttons_state():
+    """(urls, {url: entries}) derived from the featured books' own pages,
+    or None per-URL when the page cannot be read (entry left as-is)."""
+    feat = json.load(open(os.path.join(ROOT, "assets", "featured.json"),
+                          encoding="utf-8"))
+    urls = [e["u"] for e in feat["featured"]]
+    derived = {}
+    for url in urls:
+        f = os.path.join(ROOT, url.strip("/"), "index.html")
+        if not os.path.isfile(f):
+            derived[url] = None
+            continue
+        html = open(f, encoding="utf-8", errors="replace").read()
+        if 'http-equiv="refresh"' in html and 'name="robots" content="noindex' in html:
+            derived[url] = None
+            continue
+        derived[url] = page_buy_buttons(html)
+    return urls, derived
+
+
+def render_featured_buttons(urls, entries_by_url):
+    def entry_js(e):
+        s = "{t: %s, u: %s" % (json.dumps(e["t"]), json.dumps(e["u"]))
+        if "c" in e:
+            s += ", c: %s" % json.dumps(e["c"])
+        if "r" in e:
+            s += ", r: %s" % json.dumps(e["r"])
+        return s + "}"
+    books = []
+    for url in urls:
+        lines = ",\n".join("      " + entry_js(e) for e in entries_by_url[url])
+        books.append("    %s: [\n%s\n    ]" % (json.dumps(url), lines))
+    return "  var FEATURED_BUTTONS = {\n" + ",\n".join(books) + "\n  };"
+
+
+def current_featured_block(html):
+    m = re.search(r"  var FEATURED_BUTTONS = \{.*?\};", html, re.S)
+    return m
+
+
+def sync_featured_buttons():
+    p = os.path.join(ROOT, "index.html")
+    html = open(p, encoding="utf-8").read()
+    m = current_featured_block(html)
+    assert m, "index.html lost its FEATURED_BUTTONS block"
+    urls, derived = featured_buttons_state()
+    # Parse the existing entries so unreadable pages keep their card.
+    existing = {}
+    for km in re.finditer(r'"(/[^"]+)": \[(.*?)\]', m.group(0), re.S):
+        ents = []
+        for em in re.finditer(
+                r'\{t: "([^"]*)", u: "([^"]*)"(?:, c: "([^"]*)")?'
+                r'(?:, r: "([^"]*)")?\}', km.group(2)):
+            e = {"t": em.group(1), "u": em.group(2)}
+            if em.group(3):
+                e["c"] = em.group(3)
+            if em.group(4):
+                e["r"] = em.group(4)
+            ents.append(e)
+        existing[km.group(1)] = ents
+    merged = {u: (derived[u] if derived.get(u) is not None
+                  else existing.get(u, [])) for u in urls}
+    new_block = render_featured_buttons(urls, merged)
+    if new_block != m.group(0):
+        html = html[:m.start()] + new_block + html[m.end():]
+        open(p, "w", encoding="utf-8").write(html)
+        print("FEATURED_BUTTONS regenerated from the featured books' pages")
+
+
+def featured_buttons_drift():
+    idx = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
+    m = current_featured_block(idx)
+    if not m:
+        return ["index.html has no FEATURED_BUTTONS block"]
+    urls, derived = featured_buttons_state()
+    errs = []
+    for url in urls:
+        if derived.get(url) is None:
+            continue
+        km = re.search(re.escape('"' + url + '": [') + r"(.*?)\]", m.group(0), re.S)
+        if not km:
+            errs.append(f"FEATURED_BUTTONS has no card for featured book {url}")
+            continue
+        have = []
+        for em in re.finditer(
+                r'\{t: "([^"]*)", u: "([^"]*)"(?:, c: "([^"]*)")?'
+                r'(?:, r: "([^"]*)")?\}', km.group(1)):
+            e = {"t": em.group(1), "u": em.group(2)}
+            if em.group(3):
+                e["c"] = em.group(3)
+            if em.group(4):
+                e["r"] = em.group(4)
+            have.append(e)
+        if have != derived[url]:
+            errs.append(
+                f"FEATURED_BUTTONS card for {url} disagrees with its book "
+                f"page's buy box (card != page buttons); run a full build "
+                f"to regenerate the card from the page")
+    return errs
 
 
 def sync_homepage_search(titles):
@@ -513,6 +650,7 @@ def validate(bd, titles, stubs):
             errs.append(f"homepage search has {n} entries, expected {len(titles)}")
     elif "UU_SEARCH_INDEX" not in idx:
         errs.append("index.html has neither an inline BOOKS array nor UU_SEARCH_INDEX wiring")
+    errs += featured_buttons_drift()
     az = open(os.path.join(ROOT, "books/index.html"), encoding="utf-8").read()
     az_urls = set(re.findall(r'<a href="(/books/[^"]+/)">', az))
     want = {t["url"] for t in titles.values() if t["section"] == "books"}
