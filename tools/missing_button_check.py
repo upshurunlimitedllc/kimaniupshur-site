@@ -47,6 +47,16 @@ HOW IT WORKS
     the book pages, whose buttons this leg checks. They are listed in the
     run's surface census so the coverage is explicit.
 
+EDITION SPLITS
+  Pages that share a listing are clustered as one book — unless their
+  other buttons mark them as distinct editions (an adult page and a
+  kids page sharing one Apple Books product but selling their own
+  edition through different second retailers). A pair is edition-split
+  on a retailer conflict (same retailer, different listing) or a
+  bidirectional lack (each page carries a retailer the other lacks);
+  a one-directional lack is the missing-button defect itself and still
+  merges. Split pairs print as notes; no evidence crosses between them.
+
 EXEMPTIONS
   Ruled exceptions live in EXEMPTIONS below with their reasons, in the
   style of site_lint.py's HELD_PAIRS. An exemption names the surface, the
@@ -71,6 +81,15 @@ EXTERNAL LIVE LIST (the Apple desk's catalog of record plugs in here)
   (so a button missing everywhere for a proven-live listing is reported
   on the book's own page). An entry that matches nothing is reported as
   "live at the store, no page on the site" — a defect of the same class.
+  An entry may carry "status": "live" (the default — store evidence,
+  checked as above), "id_confirmed_not_listed" (the supplying desk has
+  confirmed the listing ID but the store page is not public yet:
+  reported in a WATCH section of the run, never a defect and never
+  evidence — the button is wired when the desk confirms the listing
+  live), or "no_public_record" (the desk found no store record for the
+  title: counted in the run summary only). tools/live_list.json as
+  shipped carries the Apple desk's 2026-12-20 class results (90 live ·
+  21 id-confirmed-not-listed · 335 no public record) in these terms.
 
 Run: python3 tools/missing_button_check.py [--live-list FILE]
      [--report FILE]   (exit 1 on any non-exempt defect)
@@ -256,10 +275,38 @@ def main():
         for r, ids in s.items():
             for i in ids:
                 id2page[(r, i)].add(rel)
-    for ss in id2page.values():
+    # Edition split: two pages that share a listing are the same book —
+    # UNLESS their other buttons mark them as distinct editions of it
+    # (an adult page and a kids page that share one Apple Books product
+    # but sell their own edition through different second retailers —
+    # a pattern the store itself creates and the site has long carried,
+    # e.g. The Good Samaritan). A pair is edition-split when it CONFLICTS
+    # on a retailer (same retailer, different listing) or when EACH page
+    # carries a retailer the other lacks entirely (bidirectional lack).
+    # A one-directional lack is the missing-button defect itself and
+    # still merges. Split pairs are reported as notes, never defects,
+    # and no evidence crosses between them.
+    def edition_split(a, b):
+        sa, sb = pages[a], pages[b]
+        for r in sa:
+            if r in sb and not (sa[r] & sb[r]):
+                return True
+        lack_ab = any(r not in sb for r in sa)
+        lack_ba = any(r not in sa for r in sb)
+        return lack_ab and lack_ba
+
+    split_notes = []
+    for (r, lid), ss in sorted(id2page.items()):
         ss = sorted(ss)
         for o in ss[1:]:
-            union(ss[0], o)
+            if edition_split(ss[0], o):
+                split_notes.append(
+                    f"edition split: {ss[0]} and {o} share "
+                    f"{RETAIL_LABEL[r]} listing {lid} but carry "
+                    f"edition-split retailer sets — treated as distinct "
+                    f"editions; evidence not cross-applied")
+            else:
+                union(ss[0], o)
     clusters = collections.defaultdict(list)
     for rel in pages:
         clusters[find(rel)].append(rel)
@@ -281,8 +328,16 @@ def main():
     if os.path.isfile(manifest_p):
         for t in json.load(open(manifest_p, encoding="utf-8"))["titles"]:
             title2pages[base_title(t["title"])].add(t["url"])
+    watch, npr_count = [], 0
     for e in entries:
         r = e["retailer"]
+        status = e.get("status", "live")
+        if status == "no_public_record":
+            npr_count += 1
+            continue
+        if status == "id_confirmed_not_listed":
+            watch.append(e)
+            continue
         lid = e.get("id")
         if not lid and e.get("url"):
             mm = RETAIL[r].search(e["url"])
@@ -392,6 +447,19 @@ def main():
           f"(clusters) compared")
     if source:
         print(f"external live list: {source} ({len(entries)} entries)")
+    if watch:
+        print(f"WATCH — ID confirmed, not yet listed ({len(watch)}; "
+              f"buttons wire when the desk confirms the store page live; "
+              f"not defects):")
+        for e in sorted(watch, key=lambda x: x.get("page") or ""):
+            print(f" - {e.get('title') or e.get('page')} — "
+                  f"{RETAIL_LABEL[e['retailer']]} id {e.get('id')} "
+                  f"({e.get('page')})")
+    if npr_count:
+        print(f"external live list: {npr_count} titles with no public "
+              f"store record (informational; no button expected)")
+    for n in split_notes:
+        print(" -", n)
     for n in notes:
         print(" -", n)
     if defects:

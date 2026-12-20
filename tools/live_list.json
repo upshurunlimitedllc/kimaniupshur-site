@@ -1,0 +1,2792 @@
+{
+ "source": "Apple desk catalog of record, 2026-12-20 (APPLE_BUTTON_CLASS_RESULTS_2026-12-20.csv, MUSE 2 OUTBOX): every title checked twice against Apple's public store index; no ID invented",
+ "entries": [
+  {
+   "retailer": "apple",
+   "page": "/kids/a-good-word-makes-it-glad/",
+   "title": "A Good Word Makes It Glad",
+   "id": "6839065565",
+   "url": "https://books.apple.com/us/book/a-good-word-makes-it-glad/id6839065565?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/kids/a-little-cake-first/",
+   "title": "A Little Cake First",
+   "id": "6839904015",
+   "url": "https://books.apple.com/us/book/a-little-cake-first/id6839904015?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/adhd-made-simple/",
+   "title": "ADHD Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/adverse-selection/",
+   "title": "Adverse Selection",
+   "id": "6845604258",
+   "status": "id_confirmed_not_listed"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/aging-made-simple/",
+   "title": "Aging Made Simple",
+   "id": "6766480832",
+   "url": "https://books.apple.com/us/book/aging-made-simple/id6766480832?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/ai-tools-made-simple/",
+   "title": "AI Tools Made Simple",
+   "id": "6760684963",
+   "url": "https://books.apple.com/us/book/ai-tools-made-simple/id6760684963?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/air-fryer-made-simple/",
+   "title": "Air Fryer High-Protein Cookbook Made Simple: High-Protein, Low-Calorie Recipes for Weight Loss, Keto, and GLP-1 Users",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/alabama-penal-code-made-simple/",
+   "title": "Alabama Penal Code Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/alaska-penal-code-made-simple/",
+   "title": "Alaska Penal Code Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/kids/always-tell-the-truth/",
+   "title": "Always Tell the Truth",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/kids/an-everlasting-love/",
+   "title": "An Everlasting Love",
+   "id": "6837743899",
+   "url": "https://books.apple.com/us/book/an-everlasting-love/id6837743899?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/anchoring/",
+   "title": "Anchoring",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/kids/anna-waited-and-watched/",
+   "title": "Anna Waited and Watched",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/arizona-penal-code-made-simple/",
+   "title": "Arizona Penal Code Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/articulation-made-simple/",
+   "title": "Articulation Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/asymmetric-risk-made-simple/",
+   "title": "Asymmetric Risk Made Simple",
+   "id": "6760679834",
+   "url": "https://books.apple.com/us/book/asymmetric-risk-made-simple/id6760679834?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/attention-management-made-simple/",
+   "title": "Attention Management Made Simple",
+   "id": "6760794193",
+   "url": "https://books.apple.com/us/book/attention-management-made-simple/id6760794193?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/bayesian-thinking/",
+   "title": "Bayesian Thinking",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/teens/believe-it-not/",
+   "title": "Believe It Not",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/boundaries-2-made-simple/",
+   "title": "Boundaries 2",
+   "id": "6840664837",
+   "url": "https://books.apple.com/us/book/boundaries-2/id6840664837?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/brynles-big-goal/",
+   "title": "Brynle's Big Goal",
+   "id": "6840836297",
+   "url": "https://books.apple.com/us/book/brynles-big-goal/id6840836297?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/budgeting-made-simple/",
+   "title": "Budgeting Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/burnout-made-simple/",
+   "title": "Burnout Made Simple",
+   "id": "6816825132",
+   "url": "https://books.apple.com/us/book/burnout-made-simple/id6816825132?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/teens/by-the-faith-of-jesus-christ/",
+   "title": "By the Faith of Jesus Christ",
+   "id": "6839891452",
+   "url": "https://books.apple.com/us/book/by-the-faith-of-jesus-christ/id6839891452?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/teens/called-to-build/",
+   "title": "Called to Build",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/choice-architecture/",
+   "title": "Choice Architecture",
+   "id": "6845583478",
+   "status": "id_confirmed_not_listed"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/church-history-made-simple/",
+   "title": "Church History Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/clarity-made-simple/",
+   "title": "Clarity Made Simple",
+   "id": "6760733474",
+   "url": "https://books.apple.com/us/book/clarity-made-simple/id6760733474?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/kids/clothed-with-majesty/",
+   "title": "Clothed with Majesty",
+   "id": "6839869484",
+   "url": "https://books.apple.com/us/book/clothed-with-majesty/id6839869484?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/co-parenting-made-simple/",
+   "title": "Co Parenting Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/cognitive-awareness-made-simple/",
+   "title": "Cognitive Awareness Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/cognitive-biases-made-simple/",
+   "title": "Cognitive Biases Made Simple",
+   "id": "6760584445",
+   "url": "https://books.apple.com/us/book/cognitive-biases-made-simple/id6760584445?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/cognitive-performance-made-simple/",
+   "title": "Cognitive Performance Made Simple",
+   "id": "6760794899",
+   "url": "https://books.apple.com/us/book/cognitive-performance-made-simple/id6760794899?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/colorado-penal-code-made-simple/",
+   "title": "Colorado Penal Code Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/comparative-advantage/",
+   "title": "Comparative Advantage",
+   "id": "6845705298",
+   "status": "id_confirmed_not_listed"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/confirmation-bias/",
+   "title": "Confirmation Bias",
+   "id": "6845703365",
+   "status": "id_confirmed_not_listed"
+  },
+  {
+   "retailer": "apple",
+   "page": "/kids/consider-both-days/",
+   "title": "Consider Both Days",
+   "id": "6838500682",
+   "url": "https://books.apple.com/us/book/consider-both-days/id6838500682?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/consistency-made-simple/",
+   "title": "Consistency Made Simple",
+   "id": "6766485920",
+   "url": "https://books.apple.com/us/book/consistency-made-simple/id6766485920?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/teens/count-the-cost/",
+   "title": "Count the Cost",
+   "id": "6837764621",
+   "url": "https://books.apple.com/us/book/count-the-cost/id6837764621?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/kids/count-the-stars/",
+   "title": "Count the Stars",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/creative-destruction/",
+   "title": "Creative Destruction",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/crispr-and-gene-editing-made-simple/",
+   "title": "CRISPR and Gene Editing",
+   "id": "6822855981",
+   "url": "https://books.apple.com/us/book/crispr-and-gene-editing/id6822855981?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/crypto-made-simple/",
+   "title": "Crypto Made Simple",
+   "id": "6760585977",
+   "url": "https://books.apple.com/us/book/crypto-made-simple/id6760585977?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/dating-made-simple/",
+   "title": "Dating",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/decision-process-made-simple/",
+   "title": "Decision Process Made Simple",
+   "id": "6760737632",
+   "url": "https://books.apple.com/us/book/decision-process-made-simple/id6760737632?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/difficult-conversations-made-simple/",
+   "title": "Difficult Conversations Made Simple",
+   "id": "6816835868",
+   "url": "https://books.apple.com/us/book/difficult-conversations-made-simple/id6816835868?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/teens/discretion-shall-preserve-thee/",
+   "title": "Discretion Shall Preserve Thee",
+   "id": "6839900890",
+   "url": "https://books.apple.com/us/book/discretion-shall-preserve-thee/id6839900890?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/teens/doomscrolling/",
+   "title": "Doomscrolling",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/es/libros/el-valor/",
+   "title": "El Valor",
+   "id": "6838521036",
+   "url": "https://books.apple.com/us/book/el-valor/id6838521036?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/emergence-made-simple/",
+   "title": "Emergence Made Simple",
+   "id": "6760684106",
+   "url": "https://books.apple.com/us/book/emergence-made-simple/id6760684106?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/teens/everlasting-consolation/",
+   "title": "Everlasting Consolation",
+   "id": "6839926323",
+   "url": "https://books.apple.com/us/book/everlasting-consolation/id6839926323?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/kids/every-beast-of-the-forest-is-mine/",
+   "title": "Every Beast of the Forest Is Mine",
+   "id": "6840024868",
+   "url": "https://books.apple.com/us/book/every-beast-of-the-forest-is-mine/id6840024868?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/every-child-can-learn/",
+   "title": "Every Child Can Learn",
+   "id": "6840548641",
+   "url": "https://books.apple.com/us/book/every-child-can-learn/id6840548641?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/faith-made-simple/",
+   "title": "Faith",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/teens/faith-comes-by-hearing/",
+   "title": "Faith Comes by Hearing",
+   "id": "6837762880",
+   "url": "https://books.apple.com/us/book/faith-comes-by-hearing/id6837762880?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/farlight-the-last-beacon/",
+   "title": "Farlight: The Last Beacon",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/fast-thinking-made-simple/",
+   "title": "Fast Thinking Made Simple",
+   "id": "6816844805",
+   "url": "https://books.apple.com/us/book/fast-thinking-made-simple/id6816844805?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/fermi-estimation/",
+   "title": "Fermi Estimation",
+   "id": "6845650589",
+   "status": "id_confirmed_not_listed"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/financial-freedom-made-simple/",
+   "title": "Financial Freedom Made Simple",
+   "id": "6761441990",
+   "url": "https://books.apple.com/us/book/financial-freedom-made-simple/id6761441990?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/florida-penal-code-made-simple/",
+   "title": "Florida Penal Code Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/focal-points/",
+   "title": "Focal Points",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/teens/food-is-not-the-enemy/",
+   "title": "Food Is Not the Enemy",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/teens/forgive-him-lest-satan-get-an-advantage/",
+   "title": "Forgive Him, Lest Satan Get an Advantage",
+   "id": "6839896422",
+   "url": "https://books.apple.com/us/book/forgive-him-lest-satan-get-an-advantage/id6839896422?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/forty-tables/",
+   "title": "Forty Tables",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/funeral-planning-made-simple/",
+   "title": "Funeral Planning Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/georgia-penal-code-made-simple/",
+   "title": "Georgia Penal Code Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/glp-1-made-simple/",
+   "title": "GLP-1 Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/goodharts-law/",
+   "title": "Goodhart's Law",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/grace-made-simple/",
+   "title": "Grace",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/halcyon-protocol-the-compliance-problem/",
+   "title": "Halcyon Protocol: The Compliance Problem",
+   "id": "6824869165",
+   "url": "https://books.apple.com/us/book/halcyon-protocol/id6824869165?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/hanlons-razor/",
+   "title": "Hanlon's Razor",
+   "id": "6845627727",
+   "status": "id_confirmed_not_listed"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/hawaii-penal-code-made-simple/",
+   "title": "Hawaii Penal Code Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/teens/he-saw-heaven-open/",
+   "title": "He Saw Heaven Open",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/heuristics/",
+   "title": "Heuristics",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/teens/his-hand-is-not-shortened/",
+   "title": "His Hand Is Not Shortened",
+   "id": "6839931918",
+   "url": "https://books.apple.com/us/book/his-hand-is-not-shortened/id6839931918?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/home-selling-made-simple/",
+   "title": "Home Selling Made Simple",
+   "id": "6821523132",
+   "status": "id_confirmed_not_listed"
+  },
+  {
+   "retailer": "apple",
+   "page": "/teens/homesick/",
+   "title": "Homesick",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/honesty-made-simple/",
+   "title": "Honesty",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/teens/how-the-faith-survived/",
+   "title": "How the Faith Survived",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/idaho-penal-code-made-simple/",
+   "title": "Idaho Penal Code Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/illinois-penal-code-made-simple/",
+   "title": "Illinois Penal Code Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/kids/in-the-lord-put-i-my-trust/",
+   "title": "In the LORD Put I My Trust",
+   "id": "6839874936",
+   "url": "https://books.apple.com/us/book/in-the-lord-put-i-my-trust/id6839874936?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/indiana-penal-code-made-simple/",
+   "title": "Indiana Penal Code Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/insight-made-simple/",
+   "title": "Insight Made Simple",
+   "id": "6760733765",
+   "url": "https://books.apple.com/us/book/insight-made-simple/id6760733765?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/teens/into-his-marvellous-light/",
+   "title": "Into His Marvellous Light",
+   "id": "6837759272",
+   "url": "https://books.apple.com/us/book/into-his-marvellous-light/id6837759272?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/iowa-penal-code-made-simple/",
+   "title": "Iowa Penal Code Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/jairuss-daughter-made-simple/",
+   "title": "Jairus's Daughter Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/kids/jesus-is-baptized/",
+   "title": "Jesus Is Baptized",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/kansas-penal-code-made-simple/",
+   "title": "Kansas Penal Code Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/kids/keep-knocking/",
+   "title": "Keep Knocking",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/teens/keepers-of-the-earth/",
+   "title": "Keepers of the Earth",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/teens/keeping-faith-in-college/",
+   "title": "Keeping Faith in College",
+   "id": "6822194758",
+   "url": "https://books.apple.com/us/book/keeping-faith-in-college/id6822194758?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/kentucky-penal-code-made-simple/",
+   "title": "Kentucky Penal Code Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/knowledge-made-simple/",
+   "title": "Knowledge",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/knowledge-systems-made-simple/",
+   "title": "Knowledge Systems Made Simple",
+   "id": "6760794321",
+   "url": "https://books.apple.com/us/book/knowledge-systems-made-simple/id6760794321?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/es/libros/la-bondad/",
+   "title": "La Bondad",
+   "id": "6838568128",
+   "url": "https://books.apple.com/us/book/la-bondad/id6838568128?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/es/libros/la-confianza/",
+   "title": "La Confianza",
+   "id": "6838583149",
+   "url": "https://books.apple.com/us/book/la-confianza/id6838583149?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/es/libros/la-esperanza/",
+   "title": "La Esperanza",
+   "id": "6838513946",
+   "url": "https://books.apple.com/us/book/la-esperanza/id6838513946?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/es/libros/la-mansedumbre/",
+   "title": "La Mansedumbre",
+   "id": "6838505328",
+   "url": "https://books.apple.com/us/book/la-mansedumbre/id6838505328?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/es/libros/la-misericordia/",
+   "title": "La Misericordia",
+   "id": "6838572293",
+   "url": "https://books.apple.com/us/book/la-misericordia/id6838572293?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/es/libros/la-pureza/",
+   "title": "La Pureza",
+   "id": "6838508101",
+   "url": "https://books.apple.com/us/book/la-pureza/id6838508101?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/es/libros/la-rendicion/",
+   "title": "La Rendición",
+   "id": "6838510812",
+   "url": "https://books.apple.com/us/book/la-rendici%C3%B3n/id6838510812?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/leadership-made-simple/",
+   "title": "Leadership Made Simple",
+   "id": "6761322859",
+   "url": "https://books.apple.com/us/book/leadership-made-simple/id6761322859?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/teens/learn-to-code/",
+   "title": "Learn to Code",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/teens/let-thy-words-be-few/",
+   "title": "Let Thy Words Be Few",
+   "id": "6839087885",
+   "url": "https://books.apple.com/us/book/let-thy-words-be-few/id6839087885?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/lonely-made-simple/",
+   "title": "Lonely Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/loss-aversion/",
+   "title": "Loss Aversion",
+   "id": "6845610716",
+   "status": "id_confirmed_not_listed"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/louisiana-penal-code-made-simple/",
+   "title": "Louisiana Penal Code Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/made-simple-advanced-thinking/",
+   "title": "Made Simple: Advanced Thinking",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/maine-penal-code-made-simple/",
+   "title": "Maine Penal Code Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/man-sees-the-sin-god-sees-within/",
+   "title": "Man Sees the Sin, God Sees Within",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/maryland-penal-code-made-simple/",
+   "title": "Maryland Penal Code Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/massachusetts-penal-code-made-simple/",
+   "title": "Massachusetts Penal Code Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/memory-made-simple/",
+   "title": "Memory Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/mental-accounting/",
+   "title": "Mental Accounting",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/mental-energy-made-simple/",
+   "title": "Mental Energy Made Simple",
+   "id": "6761097747",
+   "url": "https://books.apple.com/us/book/mental-energy-made-simple/id6761097747?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/mentoring-made-simple/",
+   "title": "Mentoring Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/mercy-made-simple/",
+   "title": "Mercy",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/michigan-penal-code-made-simple/",
+   "title": "Michigan Penal Code Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/minnesota-penal-code-made-simple/",
+   "title": "Minnesota Penal Code Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/miriam-made-simple/",
+   "title": "Miriam",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/missions-made-simple/",
+   "title": "Missions",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/mississippi-penal-code-made-simple/",
+   "title": "Mississippi Penal Code Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/missouri-penal-code-made-simple/",
+   "title": "Missouri Penal Code Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/moderation-made-simple/",
+   "title": "Moderation Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/montana-penal-code-made-simple/",
+   "title": "Montana Penal Code Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/mordecai-made-simple/",
+   "title": "Mordecai Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/moses-made-simple/",
+   "title": "Moses",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/mystery-made-simple/",
+   "title": "Mystery Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/naaman-made-simple/",
+   "title": "Naaman Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/nebraska-penal-code-made-simple/",
+   "title": "Nebraska Penal Code Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/neighborliness-made-simple/",
+   "title": "Neighborliness Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/network-effects-made-simple/",
+   "title": "Network Effects Made Simple",
+   "id": "6760677937",
+   "url": "https://books.apple.com/us/book/network-effects-made-simple/id6760677937?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/networks-made-simple/",
+   "title": "Networks Made Simple",
+   "id": "6760683662",
+   "url": "https://books.apple.com/us/book/networks-made-simple/id6760683662?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/nevada-penal-code-made-simple/",
+   "title": "Nevada Penal Code Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/new-beginnings-made-simple/",
+   "title": "New Beginnings Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/new-hampshire-penal-code-made-simple/",
+   "title": "New Hampshire Penal Code Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/new-jersey-penal-code-made-simple/",
+   "title": "New Jersey Penal Code Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/new-mexico-penal-code-made-simple/",
+   "title": "New Mexico Penal Code Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/new-york-penal-code-made-simple/",
+   "title": "New York Penal Code Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/teens/no-wisdom-against-the-lord/",
+   "title": "No Wisdom Against the LORD",
+   "id": "6839942807",
+   "url": "https://books.apple.com/us/book/no-wisdom-against-the-lord/id6839942807?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/north-carolina-penal-code-made-simple/",
+   "title": "North Carolina Penal Code Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/north-dakota-penal-code-made-simple/",
+   "title": "North Dakota Penal Code Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/teens/now-what/",
+   "title": "Now What?",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/ohio-penal-code-made-simple/",
+   "title": "Ohio Penal Code Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/oklahoma-penal-code-made-simple/",
+   "title": "Oklahoma Penal Code Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/kids/one-came-back/",
+   "title": "One Came Back",
+   "id": "6838493909",
+   "url": "https://books.apple.com/us/book/one-came-back/id6838493909?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/onesimus-made-simple/",
+   "title": "Onesimus",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/kids/open-thy-mouth-wide/",
+   "title": "Open Thy Mouth Wide",
+   "id": "6839883624",
+   "url": "https://books.apple.com/us/book/open-thy-mouth-wide/id6839883624?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/order-made-simple/",
+   "title": "Order Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/oregon-penal-code-made-simple/",
+   "title": "Oregon Penal Code Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/othniel-made-simple/",
+   "title": "Othniel Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/path-dependence-made-simple/",
+   "title": "Path Dependence Made Simple",
+   "id": "6760676337",
+   "url": "https://books.apple.com/us/book/path-dependence-made-simple/id6760676337?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/patience-made-simple/",
+   "title": "Patience",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/pennsylvania-penal-code-made-simple/",
+   "title": "Pennsylvania Penal Code Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/pentecost-made-simple/",
+   "title": "Pentecost",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/philemon-made-simple/",
+   "title": "Philemon",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/pilgrimage-made-simple/",
+   "title": "Pilgrimage",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/planning-fallacy/",
+   "title": "Planning Fallacy",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/praise-made-simple/",
+   "title": "Praise",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/price-elasticity/",
+   "title": "Price Elasticity",
+   "id": "6845706760",
+   "status": "id_confirmed_not_listed"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/project-management-made-simple/",
+   "title": "Project Management Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/promotion-made-simple/",
+   "title": "Promotion Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/provision-made-simple/",
+   "title": "Provision",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/purpose-made-simple/",
+   "title": "Purpose Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/quantum-computing-made-simple/",
+   "title": "Quantum Computing",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/raising-boys-made-simple/",
+   "title": "Raising Boys Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/raising-teenagers-made-simple/",
+   "title": "Raising Teenagers Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/readiness-made-simple/",
+   "title": "Readiness Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/teens/real-or-fake/",
+   "title": "Real or Fake?",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/reconciliation-made-simple/",
+   "title": "Reconciliation",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/redemption-made-simple/",
+   "title": "Redemption",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/regression-to-the-mean/",
+   "title": "Regression to the Mean",
+   "id": "6845268884",
+   "status": "id_confirmed_not_listed"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/regret-made-simple/",
+   "title": "Regret Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/rejection-made-simple/",
+   "title": "Rejection Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/remembrance-made-simple/",
+   "title": "Remembrance",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/renewal-made-simple/",
+   "title": "Renewal",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/rent-seeking/",
+   "title": "Rent Seeking",
+   "id": "6845690203",
+   "status": "id_confirmed_not_listed"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/resilience-made-simple/",
+   "title": "Resilience Made Simple",
+   "id": "6760681719",
+   "url": "https://books.apple.com/us/book/resilience-made-simple/id6760681719?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/rest-made-simple/",
+   "title": "Rest Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/retreat-made-simple/",
+   "title": "Retreat",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/revival-made-simple/",
+   "title": "Revival",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/rhoda-made-simple/",
+   "title": "Rhoda",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/rhode-island-penal-code-made-simple/",
+   "title": "Rhode Island Penal Code Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/righteousness-made-simple/",
+   "title": "Righteousness",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/teens/running-from-god/",
+   "title": "Running from God",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/sabbath-made-simple/",
+   "title": "Sabbath",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/sales-made-simple/",
+   "title": "Sales Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/teens/salvation/",
+   "title": "Salvation",
+   "id": "6817930686",
+   "url": "https://books.apple.com/us/book/salvation/id6817930686?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/samson-made-simple/",
+   "title": "Samson",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/sanctification-made-simple/",
+   "title": "Sanctification",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/satisfaction-made-simple/",
+   "title": "Satisfaction Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/satisficing/",
+   "title": "Satisficing",
+   "id": "6845271615",
+   "status": "id_confirmed_not_listed"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/saving-made-simple/",
+   "title": "Saving Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/screen-time-made-simple/",
+   "title": "Screen Time",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/seasons-made-simple/",
+   "title": "Seasons Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/second-chances-made-simple/",
+   "title": "Second Chances Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/self-discipline-made-simple/",
+   "title": "Self-Discipline Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/self-publishing-made-simple/",
+   "title": "Self-Publishing Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/self-sabotage-made-simple/",
+   "title": "Self-Sabotage Made Simple",
+   "id": "6761082548",
+   "url": "https://books.apple.com/us/book/self-sabotage-made-simple/id6761082548?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/teens/senior-year/",
+   "title": "Senior Year",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/servanthood-made-simple/",
+   "title": "Servanthood",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/shamgar-made-simple/",
+   "title": "Shamgar Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/signal-versus-noise-made-simple/",
+   "title": "Signal Versus Noise Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/signaling/",
+   "title": "Signaling",
+   "id": "6845686963",
+   "status": "id_confirmed_not_listed"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/silence-made-simple/",
+   "title": "Silence Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/simeon-made-simple/",
+   "title": "Simeon",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/simpsons-paradox/",
+   "title": "Simpson's Paradox",
+   "id": "6845682103",
+   "status": "id_confirmed_not_listed"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/singleness-made-simple/",
+   "title": "Singleness",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/teens/sleep-is-a-gift/",
+   "title": "Sleep Is a Gift",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/sobriety-made-simple/",
+   "title": "Sobriety",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/social-proof/",
+   "title": "Social Proof",
+   "id": "6845631917",
+   "status": "id_confirmed_not_listed"
+  },
+  {
+   "retailer": "apple",
+   "page": "/kids/solomon-asks-for-wisdom/",
+   "title": "Solomon Asks for Wisdom",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/south-carolina-penal-code-made-simple/",
+   "title": "South Carolina Penal Code Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/south-dakota-penal-code-made-simple/",
+   "title": "South Dakota Penal Code Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/kids/sowing-in-tears/",
+   "title": "Sowing in Tears",
+   "id": "6837747061",
+   "url": "https://books.apple.com/us/book/sowing-in-tears/id6837747061?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/spiritual-warfare-made-simple/",
+   "title": "Spiritual Warfare",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/starting-a-business-made-simple/",
+   "title": "Starting a Business Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/stephen-made-simple/",
+   "title": "Stephen",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/stress-made-simple/",
+   "title": "Stress Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/teens/study-to-be-quiet/",
+   "title": "Study to Be Quiet",
+   "id": "6837761778",
+   "url": "https://books.apple.com/us/book/study-to-be-quiet/id6837761778?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/teens/such-a-time-as-this/",
+   "title": "Such a Time as This",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/suffering-made-simple/",
+   "title": "Suffering Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/survivorship-bias/",
+   "title": "Survivorship Bias",
+   "id": "6845697893",
+   "status": "id_confirmed_not_listed"
+  },
+  {
+   "retailer": "apple",
+   "page": "/kids/sweeter-than-honey/",
+   "title": "Sweeter Than Honey",
+   "id": "6839889244",
+   "url": "https://books.apple.com/us/book/sweeter-than-honey/id6839889244?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/switching-costs/",
+   "title": "Switching Costs",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/system-failure-made-simple/",
+   "title": "System Failure Made Simple",
+   "id": "6760796278",
+   "url": "https://books.apple.com/us/book/system-failure-made-simple/id6760796278?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/systems-archetypes/",
+   "title": "Systems Archetypes",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/systems-thinking-made-simple/",
+   "title": "Systems Thinking Made Simple",
+   "id": "6759072144",
+   "status": "id_confirmed_not_listed"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/tail-risk/",
+   "title": "Tail Risk",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/teens/teacheth-thee-to-profit/",
+   "title": "Teacheth Thee to Profit",
+   "id": "6839933956",
+   "url": "https://books.apple.com/us/book/teacheth-thee-to-profit/id6839933956?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/tennessee-penal-code-made-simple/",
+   "title": "Tennessee Penal Code Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/testimony-made-simple/",
+   "title": "Testimony",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/texas-penal-code-made-simple/",
+   "title": "Texas Penal Code Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-alpha-and-omega-made-simple/",
+   "title": "The Alpha and Omega Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-anointing-made-simple/",
+   "title": "The Anointing",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-ascension-made-simple/",
+   "title": "The Ascension",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-atonement-made-simple/",
+   "title": "The Atonement",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-availability-heuristic/",
+   "title": "The Availability Heuristic",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-bereans-made-simple/",
+   "title": "The Bereans",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-bible-made-simple/",
+   "title": "The Bible",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/teens/the-bible-for-real/",
+   "title": "The Bible for Real",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-blood-of-jesus-made-simple/",
+   "title": "The Blood of Jesus",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-book-of-acts-made-simple/",
+   "title": "The Book of Acts",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-bread-of-life-made-simple/",
+   "title": "The Bread of Life",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/kids/the-broken-arm/",
+   "title": "The Broken Arm",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-bronze-serpent-made-simple/",
+   "title": "The Bronze Serpent",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-burning-bush-made-simple/",
+   "title": "The Burning Bush",
+   "id": "6826631170",
+   "url": "https://books.apple.com/us/book/the-burning-bush/id6826631170?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-calming-of-the-storm-made-simple/",
+   "title": "The Calming of the Storm",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-canaanite-woman-made-simple/",
+   "title": "The Canaanite Woman Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-cave-of-adullam-made-simple/",
+   "title": "The Cave of Adullam",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-centurions-servant-made-simple/",
+   "title": "The Centurion's Servant Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-chariot-of-fire-made-simple/",
+   "title": "The Chariot of Fire Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-church-made-simple/",
+   "title": "The Church",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/teens/the-church-that-wont-hide/",
+   "title": "The Church That Won’t Hide",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-coin-in-the-fishs-mouth-made-simple/",
+   "title": "The Coin in the Fish's Mouth Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-cornerstone-made-simple/",
+   "title": "The Cornerstone",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-covenant-made-simple/",
+   "title": "The Covenant",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/teens/the-credit-card-offer/",
+   "title": "The Credit Card Offer",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-cross-made-simple/",
+   "title": "The Cross",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-crossing-of-the-jordan-made-simple/",
+   "title": "The Crossing of the Jordan Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-crucifixion-made-simple/",
+   "title": "The Crucifixion",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-day-of-atonement-made-simple/",
+   "title": "The Day of Atonement Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-deaf-and-mute-man-made-simple/",
+   "title": "The Deaf and Mute Man Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-decree-of-cyrus-made-simple/",
+   "title": "The Decree of Cyrus Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-door-made-simple/",
+   "title": "The Door Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-empty-chair/",
+   "title": "The Empty Chair",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-empty-tomb-made-simple/",
+   "title": "The Empty Tomb",
+   "id": "6822437210",
+   "url": "https://books.apple.com/us/book/the-empty-tomb/id6822437210?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-endowment-effect/",
+   "title": "The Endowment Effect",
+   "id": "6845588260",
+   "status": "id_confirmed_not_listed"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-ephesian-elders-made-simple/",
+   "title": "The Ephesian Elders Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/teens/the-everlasting-gospel/",
+   "title": "The Everlasting Gospel",
+   "id": "6840036059",
+   "url": "https://books.apple.com/us/book/the-everlasting-gospel/id6840036059?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-exodus-made-simple/",
+   "title": "The Exodus",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/teens/the-faith-we-confess/",
+   "title": "The Faith We Confess",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-faithfulness-of-god-made-simple/",
+   "title": "The Faithfulness of God",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-fall-of-ai-made-simple/",
+   "title": "The Fall of Ai",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-feasts-of-israel-made-simple/",
+   "title": "The Feasts of Israel",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-feeding-of-the-five-thousand-made-simple/",
+   "title": "The Feeding of the Five Thousand Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-fiery-furnace-made-simple/",
+   "title": "The Fiery Furnace",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/teens/the-first-to-see-him/",
+   "title": "The First to See Him",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-friend-at-midnight-made-simple/",
+   "title": "The Friend at Midnight",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/teens/the-friend-who-isnt-real/",
+   "title": "The Friend Who Isn’t Real",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-gamblers-fallacy/",
+   "title": "The Gambler's Fallacy",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-gerasene-demoniac-made-simple/",
+   "title": "The Gerasene Demoniac Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-gifts-of-the-spirit-made-simple/",
+   "title": "The Gifts of the Spirit",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-golden-rule-made-simple/",
+   "title": "The Golden Rule Made Simple",
+   "id": "6821305169",
+   "url": "https://books.apple.com/us/book/the-golden-rule/id6821305169?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-good-samaritan-made-simple/",
+   "title": "The Good Samaritan",
+   "id": "6822473975",
+   "url": "https://books.apple.com/us/book/the-good-samaritan/id6822473975?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-goodness-of-god-made-simple/",
+   "title": "The Goodness of God",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-gospel-made-simple/",
+   "title": "The Gospel",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-great-banquet-made-simple/",
+   "title": "The Great Banquet Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-great-commission-made-simple/",
+   "title": "The Great Commission",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-growing-seed-made-simple/",
+   "title": "The Growing Seed Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-handwriting-on-the-wall-made-simple/",
+   "title": "The Handwriting on the Wall",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/kids/the-healing-river/",
+   "title": "The Healing River",
+   "id": "6837755289",
+   "url": "https://books.apple.com/us/book/the-healing-river/id6837755289?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-high-priestly-prayer-made-simple/",
+   "title": "The High Priestly Prayer",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/kids/the-house-finished-with-joy/",
+   "title": "The House Finished with Joy",
+   "id": "6838496550",
+   "url": "https://books.apple.com/us/book/the-house-finished-with-joy/id6838496550?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/kids/the-house-on-the-rock/",
+   "title": "The House on the Rock",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-house-on-the-rock-made-simple/",
+   "title": "The House on the Rock Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-illusion-of-control/",
+   "title": "The Illusion of Control",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/teens/the-imposter-feeling/",
+   "title": "The Imposter Feeling",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-incarnation-made-simple/",
+   "title": "The Incarnation",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/kids/the-king-who-defends-the-poor/",
+   "title": "The King Who Defends the Poor",
+   "id": "6840005580",
+   "url": "https://books.apple.com/us/book/the-king-who-defends-the-poor/id6840005580?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-kingdom-of-god-made-simple/",
+   "title": "The Kingdom of God",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-law-of-large-numbers/",
+   "title": "The Law of Large Numbers",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-light-of-the-world-made-simple/",
+   "title": "The Light of the World",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-lion-of-judah-made-simple/",
+   "title": "The Lion of Judah",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-lions-den-made-simple/",
+   "title": "The Lion's Den",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/teens/the-lord-god-hath-opened-mine-ear/",
+   "title": "The Lord GOD Hath Opened Mine Ear",
+   "id": "6839899446",
+   "url": "https://books.apple.com/us/book/the-lord-god-hath-opened-mine-ear/id6839899446?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/kids/the-lord-who-watches-over-you/",
+   "title": "The Lord Who Watches Over You",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-lords-prayer-made-simple/",
+   "title": "The Lord's Prayer",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-lords-supper-made-simple/",
+   "title": "The Lord's Supper",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-lost-sheep-made-simple/",
+   "title": "The Lost Sheep",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-love-of-god-made-simple/",
+   "title": "The Love of God",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-macedonian-call-made-simple/",
+   "title": "The Macedonian Call Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-magnificat-made-simple/",
+   "title": "The Magnificat Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-man-born-blind-made-simple/",
+   "title": "The Man Born Blind Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/kids/the-man-who-carried-the-cross/",
+   "title": "The Man Who Carried the Cross",
+   "id": "6838502709",
+   "url": "https://books.apple.com/us/book/the-man-who-carried-the-cross/id6838502709?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/kids/the-man-who-couldnt-talk/",
+   "title": "The Man Who Couldn't Talk",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-man-with-dropsy-made-simple/",
+   "title": "The Man with Dropsy Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-mercy-of-god-made-simple/",
+   "title": "The Mercy of God",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-mercy-seat-made-simple/",
+   "title": "The Mercy Seat",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-minas-made-simple/",
+   "title": "The Minas Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-minor-prophets-made-simple/",
+   "title": "The Minor Prophets",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-mustard-seed-made-simple/",
+   "title": "The Mustard Seed",
+   "id": "6826641625",
+   "url": "https://books.apple.com/us/book/the-mustard-seed/id6826641625?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/kids/the-name-is-not-a-spell/",
+   "title": "The Name Is Not a Spell",
+   "id": "6838498844",
+   "url": "https://books.apple.com/us/book/the-name-is-not-a-spell/id6838498844?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-names-of-god-made-simple/",
+   "title": "The Names of God",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-narrow-gate-made-simple/",
+   "title": "The Narrow Gate",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-new-birth-made-simple/",
+   "title": "The New Birth",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-new-covenant-made-simple/",
+   "title": "The New Covenant",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-new-testament-made-simple/",
+   "title": "The New Testament",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-officials-son-made-simple/",
+   "title": "The Official's Son Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-old-testament-made-simple/",
+   "title": "The Old Testament",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-olivet-discourse-made-simple/",
+   "title": "The Olivet Discourse Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-omniscience-of-god-made-simple/",
+   "title": "The Omniscience of God",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-overconfidence-effect/",
+   "title": "The Overconfidence Effect",
+   "id": "6845647438",
+   "status": "id_confirmed_not_listed"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-parables-made-simple/",
+   "title": "The Parables",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-paralytic-lowered-through-the-roof-made-simple/",
+   "title": "The Paralytic Lowered Through the Roof Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-passover-made-simple/",
+   "title": "The Passover",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-pearl-of-great-price-made-simple/",
+   "title": "The Pearl of Great Price",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/kids/the-pearl-of-great-price/",
+   "title": "The Pearl of Great Price",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-pentateuch-made-simple/",
+   "title": "The Pentateuch Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-pillar-of-fire-made-simple/",
+   "title": "The Pillar of Fire",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-poor-made-simple/",
+   "title": "The Poor",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-potter-made-simple/",
+   "title": "The Potter",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-power-of-god-made-simple/",
+   "title": "The Power of God",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-prayer-of-agur-made-simple/",
+   "title": "The Prayer of Agur",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-prayer-of-jabez-made-simple/",
+   "title": "The Prayer of Jabez",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-promised-land-made-simple/",
+   "title": "The Promised Land",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-promises-of-god-made-simple/",
+   "title": "The Promises of God",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-queen-of-sheba-made-simple/",
+   "title": "The Queen of Sheba Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-raising-of-lazarus-made-simple/",
+   "title": "The Raising of Lazarus",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-red-sea-made-simple/",
+   "title": "The Red Sea",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-rich-fool-made-simple/",
+   "title": "The Rich Fool Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-road-to-emmaus-made-simple/",
+   "title": "The Road to Emmaus",
+   "id": "6826467678",
+   "url": "https://books.apple.com/us/book/the-road-to-emmaus/id6826467678?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-sabbath-made-simple/",
+   "title": "The Sabbath",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/teens/the-scapegoat-bore-them-away/",
+   "title": "The Scapegoat Bore Them Away",
+   "id": "6839928442",
+   "url": "https://books.apple.com/us/book/the-scapegoat-bore-them-away/id6839928442?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/kids/the-seed-that-grows-in-secret/",
+   "title": "The Seed That Grows in Secret",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-sermon-on-the-mount-made-simple/",
+   "title": "The Sermon on the Mount",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-shipwreck-made-simple/",
+   "title": "The Shipwreck",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-shunammite-woman-made-simple/",
+   "title": "The Shunammite Woman Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-sovereignty-of-god-made-simple/",
+   "title": "The Sovereignty of God",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-spies-made-simple/",
+   "title": "The Spies Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-sunk-cost-fallacy/",
+   "title": "The Sunk Cost Fallacy",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-tabernacle-made-simple/",
+   "title": "The Tabernacle",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-temple-made-simple/",
+   "title": "The Temple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/teens/the-temple-you-live-in/",
+   "title": "The Temple You Live In",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-ten-lepers-made-simple/",
+   "title": "The Ten Lepers Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-ten-plagues-made-simple/",
+   "title": "The Ten Plagues",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-ten-virgins-made-simple/",
+   "title": "The Ten Virgins",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-tower-of-babel-made-simple/",
+   "title": "The Tower of Babel",
+   "id": "6826654568",
+   "url": "https://books.apple.com/us/book/the-tower-of-babel/id6826654568?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-transfiguration-made-simple/",
+   "title": "The Transfiguration",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-trinity-made-simple/",
+   "title": "The Trinity",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-triumphal-entry-made-simple/",
+   "title": "The Triumphal Entry Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-two-debtors-made-simple/",
+   "title": "The Two Debtors Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-two-greatest-commandments-made-simple/",
+   "title": "The Two Greatest Commandments",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/teens/the-u-turn/",
+   "title": "The U-Turn",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-unforgiving-servant-made-simple/",
+   "title": "The Unforgiving Servant",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-unknown-god-made-simple/",
+   "title": "The Unknown God",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-upper-room-made-simple/",
+   "title": "The Upper Room",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-valley-of-dry-bones-made-simple/",
+   "title": "The Valley of Dry Bones",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-vine-made-simple/",
+   "title": "The Vine",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-vine-and-the-branches-made-simple/",
+   "title": "The Vine and the Branches",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/kids/the-voice-in-the-desert/",
+   "title": "The Voice in the Desert",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-voice-of-god-made-simple/",
+   "title": "The Voice of God",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-walls-of-jericho-made-simple/",
+   "title": "The Walls of Jericho",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-water-from-the-rock-made-simple/",
+   "title": "The Water from the Rock",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-way-the-truth-and-the-life-made-simple/",
+   "title": "The Way the Truth and the Life Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-wedding-feast-made-simple/",
+   "title": "The Wedding Feast",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-will-of-god-made-simple/",
+   "title": "The Will of God",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-winners-curse/",
+   "title": "The Winner's Curse",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-withered-hand-made-simple/",
+   "title": "The Withered Hand Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-woman-at-the-well-made-simple/",
+   "title": "The Woman at the Well",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/the-woman-with-the-issue-of-blood-made-simple/",
+   "title": "The Woman with the Issue of Blood Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/thinking-clearly-under-pressure-made-simple/",
+   "title": "Thinking Clearly Under Pressure Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/thinking-in-bets-made-simple/",
+   "title": "Thinking In Bets Made Simple",
+   "id": "6760737013",
+   "url": "https://books.apple.com/us/book/thinking-in-bets-made-simple/id6760737013?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/teens/thy-words-were-found/",
+   "title": "Thy Words Were Found",
+   "id": "6840044528",
+   "url": "https://books.apple.com/us/book/thy-words-were-found/id6840044528?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/thyroid-made-simple/",
+   "title": "Thyroid Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/timothy-made-simple/",
+   "title": "Timothy",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/tipping-points/",
+   "title": "Tipping Points",
+   "id": "6845653759",
+   "status": "id_confirmed_not_listed"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/tired-made-simple/",
+   "title": "Tired Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/tithing-made-simple/",
+   "title": "Tithing",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/titus-made-simple/",
+   "title": "Titus",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/teens/tough-teachers/",
+   "title": "Tough Teachers",
+   "id": "6840532704",
+   "url": "https://books.apple.com/us/book/tough-teachers/id6840532704?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/transhumanism-made-simple/",
+   "title": "Transhumanism Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/trials-made-simple/",
+   "title": "Trials Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/trust-made-simple/",
+   "title": "Trust",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/truth-made-simple/",
+   "title": "Truth",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/turning-points-made-simple/",
+   "title": "Turning Points",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/kids/two-homes-still-loved/",
+   "title": "Two Homes, Still Loved",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/tychicus-made-simple/",
+   "title": "Tychicus Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/unanswered-prayer-made-simple/",
+   "title": "Unanswered Prayer",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/urgency-made-simple/",
+   "title": "Urgency Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/utah-penal-code-made-simple/",
+   "title": "Utah Penal Code Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/vermont-penal-code-made-simple/",
+   "title": "Vermont Penal Code Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/virginia-penal-code-made-simple/",
+   "title": "Virginia Penal Code Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/voting-made-simple/",
+   "title": "Voting Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/vows-made-simple/",
+   "title": "Vows Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/vulnerability-made-simple/",
+   "title": "Vulnerability Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/waiting-made-simple/",
+   "title": "Waiting Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/waiting-on-god-made-simple/",
+   "title": "Waiting on God",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/kids/walk-with-the-wise/",
+   "title": "Walk with the Wise",
+   "id": "6837749228",
+   "url": "https://books.apple.com/us/book/walk-with-the-wise/id6837749228?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/washington-penal-code-made-simple/",
+   "title": "Washington Penal Code Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/west-virginia-penal-code-made-simple/",
+   "title": "West Virginia Penal Code Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/teens/when-a-grandparent-dies/",
+   "title": "When a Grandparent Dies",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/kids/when-the-kindness-of-god-appeared/",
+   "title": "When the Kindness of God Appeared",
+   "id": "6837754020",
+   "url": "https://books.apple.com/us/book/when-the-kindness-of-god-appeared/id6837754020?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/when-your-daughter-pushes-you-away/",
+   "title": "When Your Daughter Pushes You Away",
+   "id": "6840530939",
+   "url": "https://books.apple.com/us/book/when-your-daughter-pushes-you-away/id6840530939?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/kids/who-shall-abide-in-thy-tabernacle/",
+   "title": "Who Shall Abide in Thy Tabernacle?",
+   "id": "6840031567",
+   "url": "https://books.apple.com/us/book/who-shall-abide-in-thy-tabernacle/id6840031567?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/overcoming-addiction-made-simple/",
+   "title": "Whom the Son Sets Free Is Free Indeed",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/why-smart-people-make-bad-decisions-made-simple/",
+   "title": "Why Smart People Make Bad Decisions Made Simple",
+   "id": "6760635543",
+   "url": "https://books.apple.com/us/book/why-smart-people-make-bad-decisions/id6760635543?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/why-the-world-doesnt-work-the-way-you-think-made-simple/",
+   "title": "Why the World Doesn’t Work the Way You Think? Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/why-you-cant-focus-made-simple/",
+   "title": "Why You Can’t Focus Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/why-you-cant-stop/",
+   "title": "Why You Can’t Stop",
+   "id": "6761315421",
+   "url": "https://books.apple.com/us/book/why-you-cant-stop/id6761315421?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/why-you-keep-quitting/",
+   "title": "Why You Keep Quitting",
+   "id": "6761282436",
+   "url": "https://books.apple.com/us/book/why-you-keep-quitting/id6761282436?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/why-your-life-feels-off/",
+   "title": "Why Your Life Feels Off",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/why-youre-still-broke-made-simple/",
+   "title": "Why You’re Still Broke? Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/kids/why-why-why/",
+   "title": "Why? Why? Why?",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/wisconsin-penal-code-made-simple/",
+   "title": "Wisconsin Penal Code Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/wisdom-literature-made-simple/",
+   "title": "Wisdom Literature Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/wonder-made-simple/",
+   "title": "Wonder",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/words-made-simple/",
+   "title": "Words Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/teens/work-together-for-good/",
+   "title": "Work Together for Good",
+   "id": "6837763668",
+   "url": "https://books.apple.com/us/book/work-together-for-good/id6837763668?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/wyoming-penal-code-made-simple/",
+   "title": "Wyoming Penal Code Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/your-brain-is-lying-to-you/",
+   "title": "Your Brain Is Lying To You",
+   "id": "6816790113",
+   "url": "https://books.apple.com/us/book/your-brain-is-lying-to-you/id6816790113?uo=4"
+  },
+  {
+   "retailer": "apple",
+   "page": "/teens/your-mind-matters/",
+   "title": "Your Mind Matters",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/youre-not-a-smart-made-simple/",
+   "title": "You’re Not As Smart As You Think",
+   "id": "6761034851",
+   "status": "id_confirmed_not_listed"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/youre-wasting-your-life-made-simple/",
+   "title": "You’re Wasting Your Life Made Simple",
+   "status": "no_public_record"
+  },
+  {
+   "retailer": "apple",
+   "page": "/books/zacchaeus-made-simple/",
+   "title": "Zacchaeus",
+   "status": "no_public_record"
+  }
+ ]
+}
