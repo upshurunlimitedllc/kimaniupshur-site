@@ -469,3 +469,26 @@ footer .fine p,footer .fine a{color:#9AA5B3}
    a tile whose thumbnail fails steps back to the JPEG cover via the shelf
    fallback, so no tile spins or sits broken indefinitely. */
 .uu-scard img,.uu-section .card img{background:#EFE9DA}
+
+/* ================================================================
+   AMAZON PURCHASE-BUTTON VISIBILITY SWITCH — position: OFF
+   (owner directive 2026-12-20). While the KDP account stands
+   terminated, every Amazon purchase button on the site is hidden
+   by the single rule below. This is a VISIBILITY change only: no
+   Amazon URL, ASIN or other metadata is removed from any page or
+   dataset — the buttons are simply not rendered. Every other
+   purchase button (our own bookstore paths, Apple Books, Google
+   Play, Payhip, Gumroad) renders exactly as before, in its
+   existing order and position; the Amazon slot does not render.
+   RESTORE (only when main confirms BOTH that Amazon reinstated
+   the account AND that the listings are verified live): delete
+   the one rule below — the buttons return site-wide with no page
+   edits. Scope: book purchase buttons (a.uu-buybtn.amz), which
+   covers the static buy boxes on every book/series/box-set/free-
+   book page and the homepage featured-shelf renderer — both emit
+   that class, and every page that carries one loads this sheet.
+   The "Amazon Author Page" footer links and the car-buying
+   Associates shop links are not purchase buttons for our books
+   and are not governed by this switch.
+   ================================================================ */
+a.uu-buybtn.amz{display:none!important}
