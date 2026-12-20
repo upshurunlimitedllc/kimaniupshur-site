@@ -27,6 +27,22 @@ SECTIONS = ["books", "kids", "teens"]
 # Pairs that share a listing but are held for a ruling (not yet confirmed
 # duplicates). Remove a pair here once it is redirected or ruled distinct.
 HELD_PAIRS = {
+    frozenset({"/books/the-empty-tomb-made-simple/", "/kids/the-empty-tomb/"}):
+        "distinct editions (adult + kids) sharing one Apple Books product "
+        "(id6822437210) per the Apple desk's store record, 2026-12-20; "
+        "each page sells its own edition through a different second "
+        "retailer — held for the distinct-editions ruling",
+    frozenset({"/books/the-golden-rule-made-simple/", "/kids/the-golden-rule/"}):
+        "distinct editions (adult + kids) sharing one Apple Books product "
+        "(id6821305169) per the Apple desk's store record, 2026-12-20; "
+        "the editions carry different Play/Payhip listings — held for "
+        "the distinct-editions ruling",
+    frozenset({"/books/the-good-samaritan-made-simple/", "/kids/the-good-samaritan/"}):
+        "distinct editions (adult + kids) sharing one Apple Books product "
+        "(id6822473975); the kids page has carried the shared button "
+        "since before 2026-12-20 and the Apple desk confirmed the "
+        "listing live for the adult page on 2026-12-20 — held for the "
+        "distinct-editions ruling",
 }
 
 # Pages whose non-KJV label is held for the separate ESV review (GM ESV notice
