@@ -1,5 +1,5 @@
 {
- "source": "Apple desk catalog of record, 2026-12-20 (APPLE_BUTTON_CLASS_RESULTS_2026-12-20.csv, MUSE 2 OUTBOX): every title checked twice against Apple's public store index; no ID invented",
+ "source": "Apple desk catalog of record, 2026-12-20 (APPLE_BUTTON_CLASS_RESULTS_2026-12-20.csv, MUSE 2 OUTBOX): every title checked twice against Apple's public store index; no ID invented · Play desk live-watch closure, 2026-12-21: Externalities Google Play record GGKEY:563RRN340TS verified live (store id DfxCEgAAQBAJ, $4.99 worldwide; download-back == governing EPUB 9de38101 EXACT)",
  "entries": [
   {
    "retailer": "apple",
@@ -357,6 +357,13 @@
    "title": "Externalities",
    "id": "6845801924",
    "status": "id_confirmed_not_listed"
+  },
+  {
+   "retailer": "play_books",
+   "page": "/books/externalities/",
+   "title": "Externalities",
+   "id": "DfxCEgAAQBAJ",
+   "url": "https://play.google.com/store/books/details?id=DfxCEgAAQBAJ"
   },
   {
    "retailer": "apple",
