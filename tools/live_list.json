@@ -353,6 +353,13 @@
   },
   {
    "retailer": "apple",
+   "page": "/books/externalities/",
+   "title": "Externalities",
+   "id": "6845801924",
+   "status": "id_confirmed_not_listed"
+  },
+  {
+   "retailer": "apple",
    "page": "/books/faith-made-simple/",
    "title": "Faith",
    "status": "no_public_record"
