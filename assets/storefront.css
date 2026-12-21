@@ -482,13 +482,21 @@ footer .fine p,footer .fine a{color:#9AA5B3}
    existing order and position; the Amazon slot does not render.
    RESTORE (only when main confirms BOTH that Amazon reinstated
    the account AND that the listings are verified live): delete
-   the one rule below — the buttons return site-wide with no page
-   edits. Scope: book purchase buttons (a.uu-buybtn.amz), which
-   covers the static buy boxes on every book/series/box-set/free-
-   book page and the homepage featured-shelf renderer — both emit
-   that class, and every page that carries one loads this sheet.
-   The "Amazon Author Page" footer links and the car-buying
-   Associates shop links are not purchase buttons for our books
-   and are not governed by this switch.
+   the rules below — the buttons and the footer link return
+   site-wide with no page edits. Scope: book purchase buttons
+   (a.uu-buybtn.amz), which covers the static buy boxes on every
+   book/series/box-set/free-book page and the homepage featured-
+   shelf renderer — both emit that class, and every page that
+   carries one loads this sheet. EXTENDED by owner addition
+   2026-12-20 17:03 PT: the "Amazon Author Page" footer link is
+   governed by this same switch under the second rule below.
+   All 544 footer anchors on the site are one byte-identical
+   anchor — no class, the single href the rule targets — inlined
+   in the footer of the homepage and 543 other pages, every one
+   of which loads this sheet. Hidden, NOT deleted: the anchor
+   stays in every page's source and restores with this switch.
+   The car-buying Associates shop links are not purchase buttons
+   for our books and are not governed by this switch.
    ================================================================ */
 a.uu-buybtn.amz{display:none!important}
+a[href="https://www.amazon.com/s?k=Kimani+Upshur&tag=upshurunlimit-20"]{display:none!important}
