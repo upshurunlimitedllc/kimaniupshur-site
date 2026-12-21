@@ -497,6 +497,27 @@ footer .fine p,footer .fine a{color:#9AA5B3}
    stays in every page's source and restores with this switch.
    The car-buying Associates shop links are not purchase buttons
    for our books and are not governed by this switch.
+   CURE (2026-12-20, rendered-pass failure of the second rule):
+   the exact-href rule above matches the anchor only in its
+   SOURCE state. assets/uu-menu.js (storefront click tagging,
+   GM Directive 2026-12-10) rewrites every amazon.com anchor's
+   href on DOMContentLoaded, appending utm_source / utm_medium /
+   utm_campaign — so in the RENDERED page the footer anchor's
+   href is "...&tag=upshurunlimit-20&utm_source=website&..."
+   and the exact-match selector no longer applies; the link
+   rendered visibly on every page that carries it (sighted live
+   on the homepage; the book-catalog pages read clean only
+   because they carry no such anchor at all). The third rule
+   below therefore matches the href by CONTAINS: the substring
+   "amazon.com/s?k=Kimani+Upshur" survives the tagging rewrite
+   (parameters are appended after it), so the rule governs the
+   anchor in both its source and rendered states. Repo census:
+   that substring occurs in no other anchor — the car-buying
+   Associates links search product terms, and book buttons use
+   /dp/ hrefs and are governed by the class rule above. The
+   restore is unchanged: delete this block's rules and every
+   governed element returns, no page edits.
    ================================================================ */
 a.uu-buybtn.amz{display:none!important}
 a[href="https://www.amazon.com/s?k=Kimani+Upshur&tag=upshurunlimit-20"]{display:none!important}
+a[href*="amazon.com/s?k=Kimani+Upshur"]{display:none!important}
