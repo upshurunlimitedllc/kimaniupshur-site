@@ -4,7 +4,7 @@
    unit is PUBLISHED and seated in `media`/`bookMedia` with a site MP3 URL. */
 window.UU_AUDIO_BIBLE = {
  "version": 1,
- "updated": "2026-11-26",
+ "updated": "2026-12-20",
  "source": "Mirrors Cinematic's NT Audio Bible tracker (youtube-operation/nt-audio-bible/TRACKER.csv). Statuses: — · RIGHTS · SAMPLE · APPROVED · PRODUCTION · QC · PUBLISHED. Only PUBLISHED units with a seated MP3 in `media` ever present as available on the site.",
  "books": [
   {
@@ -444,30 +444,6 @@ window.UU_AUDIO_BIBLE = {
       "3-john": "RIGHTS",
       "jude": "RIGHTS",
       "revelation": "RIGHTS"
-     }
-    },
-    {
-     "key": "bsb",
-     "label": "Berean Standard Bible",
-     "short": "BSB",
-     "primary": false,
-     "status": {
-      "matthew": {
-       "s": "SAMPLE",
-       "pending": true
-      }
-     }
-    },
-    {
-     "key": "web",
-     "label": "World English Bible",
-     "short": "WEB",
-     "primary": false,
-     "status": {
-      "matthew": {
-       "s": "SAMPLE",
-       "pending": true
-      }
      }
     }
    ]

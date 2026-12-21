@@ -9,8 +9,11 @@ media seating — never a page rebuild.** All availability flows from one file:
 ## The model
 
 - 31 languages in tracker order. Each language carries one or more **translation tracks**:
-  English has three — `kjv` (King James Version, primary/default), `bsb` (Berean Standard
-  Bible), `web` (World English Bible). Spanish has one — `rvr1909`. Other languages carry a
+  English has one presented track — `kjv` (King James Version). The `bsb` (Berean Standard
+  Bible) and `web` (World English Bible) tracks are ON HOLD indefinitely (owner ruling
+  2026-12-20: KJV is the sole English translation of the program) — they are not presented
+  anywhere on the site, the data file carries no bsb/web track objects, and their recordings
+  and samples stay preserved in the Dropbox/archive. Spanish has one — `rvr1909`. Other languages carry a
   single `main` track until a qualified translation is added (add a track object; do not
   restructure the language).
 - 66 books in canonical order with chapter counts, under `books`.
@@ -44,7 +47,7 @@ unit appear available. When in doubt, the unit is not available.
 ## RSS feeds — generation rule
 
 - One feed per language x translation: `/audio-bible/feeds/<lang>-<translation>.xml`
-  (lowercase; e.g. `en-kjv.xml`, `en-bsb.xml`, `en-web.xml`, `es-rvr1909.xml`).
+  (lowercase; e.g. `en-kjv.xml`, `es-rvr1909.xml`).
 - Template: `/audio-bible/feeds/TEMPLATE.xml` (a template, NOT a live feed — never seat a
   copy of it as one). Channel metadata always carries the official website
   `https://upshurunlimitedllc.com` and the flagship section's titles/descriptions family.
