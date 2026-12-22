@@ -161,7 +161,7 @@
    guarded IIFE: a failure here can never affect the menu above. */
 (function () {
   try {
-    var HOSTS = /(^|\.)(payhip\.com|gumroad\.com|books\.apple\.com|play\.google\.com|amazon\.com)$/;
+    var HOSTS = /(^|\.)(payhip\.com|gumroad\.com|books\.apple\.com|play\.google\.com)$/;
     function campaign() {
       var p = location.pathname.replace(/^\/+|\/+$/g, '');
       if (!p) return 'home';
