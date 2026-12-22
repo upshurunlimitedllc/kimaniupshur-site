@@ -202,3 +202,64 @@
     }, true);
   } catch (e) { /* tagging must never break a page */ }
 })();
+
+/* 365 Days Through the Bible announcement ticker (CEO directive 2026-12-22:
+   promotion begins today; launches January 1, 2027; free forever).
+   Self-contained like the lightbox above: styles are injected here and the
+   bar is inserted in-flow at the very top of the page, directly before the
+   site header, on every framed page that loads this script. The bar is a
+   static block - it pushes page content down and never overlays it. The
+   scroll pauses on hover/focus and is disabled under prefers-reduced-motion,
+   where the message simply shows in full. */
+(function () {
+  try {
+    if (document.querySelector('.uu-ticker')) return;
+    var MSG = 'FREE \u2014 365 Days Through the Bible \u00b7 A full year of daily Bible study, free forever \u00b7 Launches January 1, 2027 \u00b7 Download the free reading plan & join the daily email at upshurunlimitedllc.com/reading-plans/';
+    var css = '.uu-ticker{display:block;background:#16283F;color:#F2DFAE;text-decoration:none;'
+      + 'font-family:Georgia,"Times New Roman",serif;font-size:.92rem;line-height:1.35;overflow:hidden;'
+      + 'border-bottom:2px solid #D4AF63}'
+      + '.uu-ticker:hover,.uu-ticker:focus-visible{background:#1D3450}'
+      + '.uu-ticker-track{display:flex;width:max-content;animation:uu-ticker-scroll 40s linear infinite}'
+      + '.uu-ticker:hover .uu-ticker-track,.uu-ticker:focus-visible .uu-ticker-track{animation-play-state:paused}'
+      + '.uu-ticker-seg{display:block;white-space:nowrap;padding:.5rem 0}'
+      + '.uu-ticker-sep{color:#D4AF63;padding:0 .9em}'
+      + '@keyframes uu-ticker-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}'
+      + '@media (max-width:640px){.uu-ticker{font-size:.85rem}}'
+      + '@media (prefers-reduced-motion:reduce){.uu-ticker-track{animation:none;width:auto}'
+      + '.uu-ticker-seg{white-space:normal;text-align:center;padding:.5rem 1rem}}';
+    var st = document.createElement('style');
+    st.textContent = css;
+    document.head.appendChild(st);
+    var bar = document.createElement('a');
+    bar.className = 'uu-ticker';
+    bar.href = 'https://upshurunlimitedllc.com/reading-plans/';
+    bar.setAttribute('aria-label', 'Free: 365 Days Through the Bible - a full year of daily Bible study, free forever. Launches January 1, 2027. Download the free reading plan and join the daily email.');
+    var track = document.createElement('span');
+    track.className = 'uu-ticker-track';
+    for (var i = 0; i < 2; i++) {
+      var seg = document.createElement('span');
+      seg.className = 'uu-ticker-seg';
+      if (i === 1) seg.setAttribute('aria-hidden', 'true');
+      seg.textContent = MSG;
+      var sep = document.createElement('span');
+      sep.className = 'uu-ticker-sep';
+      sep.setAttribute('aria-hidden', 'true');
+      sep.textContent = '\u2726';
+      seg.appendChild(sep);
+      track.appendChild(seg);
+    }
+    bar.appendChild(track);
+    function place() {
+      var head = document.querySelector('.uu-head');
+      if (head && head.parentNode) { head.parentNode.insertBefore(bar, head); }
+      else if (document.body) { document.body.insertBefore(bar, document.body.firstChild); }
+    }
+    var script = document.currentScript;
+    if (script && script.parentNode && script.parentNode.tagName === 'BODY') {
+      script.parentNode.insertBefore(bar, script.nextSibling);
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', place);
+    } else if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', place);
+    } else { place(); }
+  } catch (e) { /* the ticker must never break a page */ }
+})();
