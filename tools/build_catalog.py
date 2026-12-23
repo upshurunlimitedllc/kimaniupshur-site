@@ -54,7 +54,6 @@ PURCHASE_PATTERNS = [
     r"books\.apple\.com/[^\s\"']*id\d{6,}",
     r"payhip\.com/b/[\w\-]+",
     r"gumroad\.com/l/[\w\-]+",
-    r"amazon\.com/(?:dp|gp/product)/[A-Z0-9]{10}",
 ]
 SHELF_EXCLUDED_SLUGS = {  # not for sale in any format — see docstring rule
     "adaptive-behavior-made-simple",
