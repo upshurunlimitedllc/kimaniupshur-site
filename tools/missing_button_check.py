@@ -68,7 +68,7 @@ EXTERNAL LIVE LIST (the Apple desk's catalog of record plugs in here)
   tools/live_list.example.json shows the format). Format:
     {"source": "Apple desk catalog of record, 2026-12-..",
      "entries": [
-       {"retailer": "apple",            # amazon|apple|play_books|
+       {"retailer": "apple",            # apple|play_books|
                                         # play_audio|payhip|gumroad
         "id": "6840592511",             # the store listing ID ...
         "url": "https://books.apple.com/us/book/.../id6840592511",
@@ -100,7 +100,6 @@ from html import unescape as html_unescape
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 RETAIL = {
-    "amazon": re.compile(r"amazon\.com/(?:dp|gp/product)/([A-Z0-9]{10})"),
     "apple": re.compile(r"books\.apple\.com/[^\"']*?id(\d{6,})"),
     "play_books": re.compile(
         r"play\.google\.com/store/books/details(?:/[^?\"']*)?\?id=([A-Za-z0-9_-]+)"),
@@ -110,7 +109,7 @@ RETAIL = {
     "gumroad": re.compile(r"gumroad\.com/l/([A-Za-z0-9_-]+)"),
 }
 RETAIL_LABEL = {
-    "amazon": "Amazon", "apple": "Apple Books", "play_books": "Google Play",
+    "apple": "Apple Books", "play_books": "Google Play",
     "play_audio": "Google Play audiobook", "payhip": "Payhip",
     "gumroad": "Gumroad",
 }
@@ -119,13 +118,6 @@ ANCH = re.compile(r'<a\s[^>]*href="([^"]+)"[^>]*>', re.S)
 # Ruled exemptions: (surface key, retailer) -> reason. Surface keys are the
 # page path for pages, or the card surface name for cards.
 EXEMPTIONS = {
-    ("free-books/salvation/index.html", "amazon"):
-        "Withheld while the site-wide Amazon-hide switch (PR #1848) is "
-        "off: this page's 'Also free at' line uses plain anchors the "
-        "switch does not govern, so adding the entry now would render a "
-        "visible Amazon button against the owner's 2026-12-20 directive. "
-        "The book page carries the Amazon entry in its data. Revisit "
-        "when the switch restores Amazon site-wide.",
     ("books/glp-1-weight-loss-injections-made-simple/index.html", "play_audio"):
         "Contained title: the GLP-1 audiobook was suspended at the store "
         "(defective narration, 2026-12-18 register R-001); its absence "

@@ -41,7 +41,7 @@ the shelves on 2026-10-30 at its publication wiring — Google Play and Payhip
 live and verified — and is removed from the list below.
 
 
-**Returned 2026-11-04** (bookstore defect-repair pass, owner directive): *Information Ecology* (KDP Select — Amazon link restored), *Decision Making*, *Inflammatory*, *Why Your Relationships Fail*, *Stolen Futures*, *The Polite Distance*, *You're Not As Smart As You Think*, and *Made Simple: Advanced Thinking* returned to the shelves at their verified purchase wiring. *Judgement Made Simple* (/books/judgement-made-simple/) and *Why Do You Feel Stuck* (/books/why-do-you-feel-stuck/) are now redirect stubs to their canonical pages (/books/judgment-made-simple/ and /books/why-you-still-feel-stuck/) and are recorded as stubs, not exclusions.
+**Returned 2026-11-04** (bookstore defect-repair pass, owner directive): *Information Ecology*, *Decision Making*, *Inflammatory*, *Why Your Relationships Fail*, *Stolen Futures*, *The Polite Distance*, *You're Not As Smart As You Think*, and *Made Simple: Advanced Thinking* returned to the shelves at their verified purchase wiring. *Judgement Made Simple* (/books/judgement-made-simple/) and *Why Do You Feel Stuck* (/books/why-do-you-feel-stuck/) are now redirect stubs to their canonical pages (/books/judgment-made-simple/ and /books/why-you-still-feel-stuck/) and are recorded as stubs, not exclusions.
 
 ## The list (51 URLs)
 

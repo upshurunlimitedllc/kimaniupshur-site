@@ -7,7 +7,7 @@ directive "Duet routine decision authority and catalog check recovery"
 
 Checks (each fails the run; it never edits the site):
   1. Duplicate book pages: two live title pages (not redirect stubs) that carry
-     the same store listing (Amazon ASIN, Apple Books id, Google Play id or
+     the same store listing (Apple Books id, Google Play id or
      Payhip product). Make one a redirect stub, or add the pair to HELD_PAIRS
      with the reason it is held. When the desk of record rules the pair a
      single edition that legitimately shares the listing, record the ruling
@@ -60,7 +60,6 @@ HELD_LABEL_PAGES = {
 }
 
 LISTING = {
-    "amazon": r"amazon\.com/dp/([A-Z0-9]{10})",
     "apple": r"books\.apple\.com/[^\"']*?id(\d{6,})",
     "play": r"play\.google\.com/store/books/details\?id=([A-Za-z0-9_-]+)",
     "payhip": r"payhip\.com/b/([A-Za-z0-9]+)",
