@@ -155,8 +155,8 @@
      utm_campaign=<the page's own slug; "home" for the homepage>
    This adds NO tracker and collects NO data on this site: the single
    permitted tracker remains the Cloudflare Web Analytics beacon (owner
-   directive 2026-10-27). Existing query parameters are preserved (the
-   Amazon Associates tag upshurunlimit-20, Apple's uo=4). Links that
+   directive 2026-10-27). Existing query parameters are preserved (for
+   example Apple's uo=4). Links that
    already carry a utm_source are left untouched. The block is a separate
    guarded IIFE: a failure here can never affect the menu above. */
 (function () {

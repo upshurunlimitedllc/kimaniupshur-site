@@ -381,8 +381,6 @@ main.page h1{font-family:Georgia,serif;font-size:2.1rem;color:#303C4B;margin-bot
 .buybtns{display:flex;gap:12px;flex-wrap:wrap}
 .buybtn{background:#303C4B;color:#D4AF63;text-decoration:none;font-weight:bold;padding:12px 22px;border-radius:8px;font-size:.95rem;border:2px solid #303C4B}
 .buybtn:hover{background:#D4AF63;color:#303C4B;border-color:#D4AF63}
-.buybtn.amz{background:#D4AF63;color:#303C4B;border-color:#D4AF63}
-.buybtn.amz:hover{background:#D4AF63}
 .details{background:#EDF0F4;border-radius:10px;padding:20px 24px;max-width:720px;margin-bottom:30px}
 .details dl{display:grid;grid-template-columns:150px 1fr;gap:6px 14px;font-size:.95rem}
 .details dt{color:#5A6570}
