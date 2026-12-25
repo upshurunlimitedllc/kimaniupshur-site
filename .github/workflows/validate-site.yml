@@ -2,10 +2,11 @@ name: Site integrity validation
 # Narrow safeguard (owner directive 2026-10-19): on every push to main and every
 # pull request targeting main, verify the homepage was not truncated and the
 # approved revenue features are intact.
-# Tracker rule (owner directive 2026-10-27): Metricool stays ABSENT. The single
-# permitted tracker is the Cloudflare Web Analytics beacon (free tier, manual
-# JS install, token below) — it must be present exactly once on every page.
-# Any other tracker (Google Analytics / Google Tag Manager / Metricool) fails.
+# Tracker rule (owner directive 2026-12-25, supersedes 2026-10-27): Metricool
+# stays ABSENT. Two permitted trackers: the Cloudflare Web Analytics beacon
+# (free tier, manual JS install, token below) and the owner's Google tag
+# (container GTM-5368Z9JZ, issued by his Analytics account 2026-12-24) — each
+# must be present exactly once on every page. Any other tracker fails.
 # This workflow only REPORTS (fails the run loudly). It never edits the site.
 on:
   push:
@@ -35,7 +36,7 @@ jobs:
           need('&copy;' in s and 'Upshur Unlimited, LLC' in s, 'index.html: copyright line missing')
           need("fetch('devotionals.json')" in s and 'getFullYear(), 0, 0' in s, 'index.html: Daily Devotional script incomplete')
           need(s.count('tracker.metricool.com') == 0, 'index.html: Metricool tracker must be absent (owner-directed removal 2026-10-19)')
-          need(s.count('static.cloudflareinsights.com/beacon.min.js') == 1, 'index.html: Cloudflare Web Analytics beacon missing/duplicated (the single permitted tracker, owner directive 2026-10-27)')
+          need(s.count('static.cloudflareinsights.com/beacon.min.js') == 1, 'index.html: Cloudflare Web Analytics beacon missing/duplicated (permitted tracker, owner directive 2026-12-25)')
           need(s.count('947dcd8b1b7946e49d6ca6dbe31a1047') == 1, 'index.html: Cloudflare Web Analytics token missing/duplicated')
           allhtml = {f: open(f, encoding='utf-8', errors='replace').read()
                      for f in glob.glob('**/*.html', recursive=True)}
@@ -44,9 +45,12 @@ jobs:
           need(not amz, f'Amazon link or Associates disclosure present (CEO directive 2026-12-23): {amz[:10]}')
           need(not bad, f'truncated HTML files (missing </html>): {bad[:10]}')
           tracked = [f for f, c in allhtml.items()
-                     if 'tracker.metricool.com' in c or 'googletagmanager.com' in c
-                     or 'google-analytics.com' in c or 'gtag/js' in c]
+                     if 'tracker.metricool.com' in c or 'google-analytics.com' in c
+                     or 'gtag/js' in c
+                     or c.count('googletagmanager.com') != c.count('googletagmanager.com/gtm.js?id=GTM-5368Z9JZ')]
           need(not tracked, f'prohibited tracker present in: {tracked[:10]}')
+          nogtm = [f for f, c in allhtml.items() if c.count('GTM-5368Z9JZ') != 1]
+          need(not nogtm, f'Google tag GTM-5368Z9JZ missing/duplicated in: {nogtm[:10]}')
           nobeacon = [f for f, c in allhtml.items()
                       if c.count('static.cloudflareinsights.com/beacon.min.js') != 1
                       or c.count('947dcd8b1b7946e49d6ca6dbe31a1047') != 1]
@@ -55,7 +59,7 @@ jobs:
               print('SITE INTEGRITY VALIDATION FAILED:')
               [print(' -', e) for e in errors]
               sys.exit(1)
-          print('Site integrity validation PASSED: homepage complete; Cash App, Automotive, footer, devotional intact; no Amazon; Metricool absent; Cloudflare Web Analytics beacon present exactly once per page; no other trackers.')
+          print('Site integrity validation PASSED: homepage complete; Cash App, Automotive, footer, devotional intact; no Amazon; Metricool absent; Cloudflare Web Analytics beacon and Google tag GTM-5368Z9JZ each present exactly once per page; no other trackers.')
           EOF
       - name: Catalog surfaces agree (A-Z, search, sitemap, carousel, availability)
         run: python3 tools/build_catalog.py --check
