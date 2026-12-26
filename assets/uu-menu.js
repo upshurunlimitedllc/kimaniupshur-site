@@ -263,3 +263,145 @@
     } else { place(); }
   } catch (e) { /* the ticker must never break a page */ }
 })();
+
+/* Site-wide language selector (GM entry "CEO-authorized website multilingual
+   rollout", 2026-12-26). Seated in the top row of the shared header on every
+   framed page, so it shows on desktop and on phones without opening Menu.
+   - Languages: English, Español, Português (Brasil).
+   - Each choice goes to this page's own reviewed translation when the page
+     declares one (<link rel="alternate" hreflang>), otherwise to that
+     language's section home. It never machine-translates anything.
+   - The visitor's explicit choice is remembered (localStorage "uu-lsel").
+   - The browser's preferred language is only ever a suggestion: a small
+     dismissible note offers the reviewed page; nothing redirects.
+   Self-contained, guarded IIFE: a failure here can never affect the blocks
+   above. With scripts off the header simply shows without it. */
+(function () {
+  try {
+    var LANGS = [
+      { code: 'en', label: 'English', hub: '/' },
+      { code: 'es', label: 'Espa\u00f1ol', hub: '/es/libros/' },
+      { code: 'pt', label: 'Portugu\u00eas (Brasil)', hub: '/pt/', hreflang: 'pt-BR' }
+    ];
+    var SUGGEST = {
+      es: { q: '\u00bfPrefiere espa\u00f1ol?', go: 'Ver en espa\u00f1ol', no: 'Cerrar' },
+      pt: { q: 'Prefere portugu\u00eas?', go: 'Ver em portugu\u00eas', no: 'Fechar' }
+    };
+    var KEY = 'uu-lang', DISMISS = 'uu-lang-suggest-off';
+    function get(k) { try { return window.localStorage.getItem(k); } catch (e) { return null; } }
+    function set(k, v) { try { window.localStorage.setItem(k, v); } catch (e) {} }
+    function base(c) { return (c || '').toLowerCase().split('-')[0]; }
+    function pageLang() {
+      var l = base(document.documentElement.getAttribute('lang'));
+      return (l === 'es' || l === 'pt') ? l : 'en';
+    }
+    function alternates() {
+      var out = {};
+      var links = document.querySelectorAll('link[rel="alternate"][hreflang]');
+      for (var i = 0; i < links.length; i++) {
+        var h = links[i].getAttribute('hreflang');
+        if (!h || h === 'x-default') continue;
+        var b = base(h);
+        if (!out[b]) out[b] = links[i].getAttribute('href');
+      }
+      return out;
+    }
+    function target(lang, alts) {
+      if (alts[lang.code]) return alts[lang.code];
+      return lang.hub;
+    }
+    var css = '.uu-head-top.uu-has-lang{justify-content:space-between;align-items:flex-start}'
+      + '.uu-lsel{position:relative;margin:.85rem 0 0;font-family:"Public Sans",-apple-system,"Segoe UI",Roboto,Arial,sans-serif}'
+      + '.uu-lsel-btn{display:inline-flex;align-items:center;gap:.4rem;background:transparent;color:#fff;'
+      + 'border:1px solid rgba(242,223,174,.6);border-radius:2rem;padding:.4rem .85rem;font:inherit;font-size:.88rem;'
+      + 'font-weight:600;cursor:pointer;-webkit-appearance:none;appearance:none;min-height:44px}'
+      + '.uu-lsel-btn:hover{background:rgba(255,255,255,.1)}'
+      + '.uu-lsel-btn:focus-visible,.uu-lsel-list a:focus-visible,.uu-lsel-note a:focus-visible,.uu-lsel-note button:focus-visible{outline:3px solid #F2DFAE;outline-offset:2px}'
+      + '.uu-lsel-ico{font-size:1rem;line-height:1}'
+      + '.uu-lsel-list{display:none;position:absolute;left:0;top:calc(100% + .35rem);z-index:9000;list-style:none;margin:0;'
+      + 'padding:.3rem 0;min-width:14rem;background:#fff;border:1px solid #D8DEE6;border-radius:.5rem;box-shadow:0 10px 30px rgba(10,16,24,.25)}'
+      + '.uu-lsel.open .uu-lsel-list{display:block}'
+      + '.uu-lsel-list a{display:block;padding:.7rem 1rem;color:#16283F;text-decoration:none;font-size:.95rem;font-weight:600}'
+      + '.uu-lsel-list a:hover{background:#F2EAD3}'
+      + '.uu-lsel-list a[aria-current="true"]{color:#7A5E1F}'
+      + '.uu-lsel-list a[aria-current="true"]::after{content:" \\2713"}'
+      + '.uu-lsel-note{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.5rem 1rem;background:#F2EAD3;'
+      + 'color:#16283F;padding:.55rem 1rem;font-family:"Public Sans",-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-size:.92rem}'
+      + '.uu-lsel-note a{color:#16283F;font-weight:700}'
+      + '.uu-lsel-note button{background:transparent;border:1px solid #16283F;color:#16283F;border-radius:2rem;padding:.25rem .8rem;font:inherit;cursor:pointer;min-height:36px}'
+      + '@media (max-width:30rem){.uu-lsel{margin:.5rem 0 0}.uu-lsel-btn{font-size:.8rem;padding:.3rem .65rem}}';
+    function build() {
+      var top = document.querySelector('.uu-head .uu-head-top');
+      if (!top || top.querySelector('.uu-lsel')) return;
+      var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
+      var cur = pageLang(), alts = alternates();
+      var wrap = document.createElement('div'); wrap.className = 'uu-lsel';
+      var btn = document.createElement('button');
+      btn.type = 'button'; btn.className = 'uu-lsel-btn';
+      btn.setAttribute('aria-expanded', 'false');
+      btn.setAttribute('aria-controls', 'uu-lsel-list');
+      var curLabel = LANGS[0].label;
+      for (var j = 0; j < LANGS.length; j++) if (LANGS[j].code === cur) curLabel = LANGS[j].label;
+      btn.setAttribute('aria-label', 'Language / Idioma: ' + curLabel);
+      btn.innerHTML = '<span class="uu-lsel-ico" aria-hidden="true">\uD83C\uDF10</span><span class="uu-lsel-cur"></span><span aria-hidden="true">\u25BE</span>';
+      btn.querySelector('.uu-lsel-cur').textContent = curLabel;
+      var ul = document.createElement('ul'); ul.className = 'uu-lsel-list'; ul.id = 'uu-lsel-list';
+      for (var i = 0; i < LANGS.length; i++) {
+        var L = LANGS[i];
+        var li = document.createElement('li');
+        var a = document.createElement('a');
+        a.href = target(L, alts);
+        a.textContent = L.label;
+        a.setAttribute('lang', L.hreflang || L.code);
+        a.setAttribute('hreflang', L.hreflang || L.code);
+        a.setAttribute('data-lang', L.code);
+        if (L.code === cur) a.setAttribute('aria-current', 'true');
+        li.appendChild(a); ul.appendChild(li);
+      }
+      wrap.appendChild(btn); wrap.appendChild(ul);
+      top.classList.add('uu-has-lang');
+      top.insertBefore(wrap, top.firstChild);
+      function setOpen(o) { wrap.classList.toggle('open', o); btn.setAttribute('aria-expanded', o ? 'true' : 'false'); }
+      btn.addEventListener('click', function (e) { e.stopPropagation(); setOpen(!wrap.classList.contains('open')); });
+      ul.addEventListener('click', function (e) {
+        var a = e.target && e.target.closest ? e.target.closest('a[data-lang]') : null;
+        if (a) set(KEY, a.getAttribute('data-lang'));
+      });
+      document.addEventListener('click', function (e) { if (!wrap.contains(e.target)) setOpen(false); });
+      document.addEventListener('keydown', function (e) {
+        if ((e.key === 'Escape' || e.keyCode === 27) && wrap.classList.contains('open')) { setOpen(false); btn.focus(); }
+      });
+      /* Suggestion only: when the visitor's saved choice, or (with no saved
+         choice) the browser's preferred language, is Spanish or Portuguese
+         and this page has a reviewed translation in it, show one small note.
+         A saved choice of English, or a dismissal, turns the note off. */
+      var saved = get(KEY);
+      var want = saved;
+      if (!want) {
+        var prefs = navigator.languages || [navigator.language || ''];
+        for (var k = 0; k < prefs.length; k++) {
+          var b = base(prefs[k]);
+          if (b === 'en') break;
+          if (b === 'es' || b === 'pt') { want = b; break; }
+        }
+      }
+      if (!want || want === cur || want === 'en' || !alts[want] || !SUGGEST[want] || get(DISMISS) === '1') return;
+      var s = SUGGEST[want];
+      var note = document.createElement('div');
+      note.className = 'uu-lsel-note'; note.setAttribute('role', 'region');
+      note.setAttribute('lang', want === 'pt' ? 'pt-BR' : want);
+      note.setAttribute('aria-label', s.q);
+      var q = document.createElement('span'); q.textContent = s.q;
+      var go = document.createElement('a'); go.href = alts[want]; go.textContent = s.go;
+      go.setAttribute('hreflang', want === 'pt' ? 'pt-BR' : want);
+      go.addEventListener('click', function () { set(KEY, want); });
+      var no = document.createElement('button'); no.type = 'button'; no.textContent = s.no;
+      no.addEventListener('click', function () { set(DISMISS, '1'); note.parentNode && note.parentNode.removeChild(note); });
+      note.appendChild(q); note.appendChild(go); note.appendChild(no);
+      var head = document.querySelector('.uu-head');
+      if (head && head.parentNode) head.parentNode.insertBefore(note, head.nextSibling);
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', build);
+    else build();
+  } catch (e) { /* the selector must never break a page */ }
+})();
