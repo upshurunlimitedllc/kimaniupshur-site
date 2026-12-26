@@ -1,10 +1,10 @@
 {
  "generated_from": "published title pages on disk (books/, kids/, teens/)",
  "counts": {
-  "unique_published_titles": 1672,
+  "unique_published_titles": 1674,
   "redirect_stubs_excluded": 23,
-  "carousel_entries": 1626,
-  "carousel_with_covers": 1623,
+  "carousel_entries": 1628,
+  "carousel_with_covers": 1625,
   "missing_covers": [
    "/books/info-filtering-made-simple/",
    "/books/info-war-made-simple/"
@@ -2648,6 +2648,22 @@
     "christian-living"
    ],
    "collection": "christian-living"
+  },
+  {
+   "slug": "complete-cognition-library",
+   "title": "Complete Cognition Library",
+   "url": "/books/complete-cognition-library/",
+   "section": "books",
+   "cover": "/books/complete-cognition-library/cover.jpg",
+   "has_cover": true,
+   "purchase_links": 1,
+   "purchasable": true,
+   "coming_soon": false,
+   "category_links": [
+    "box-sets",
+    "box-sets"
+   ],
+   "collection": "box-sets"
   },
   {
    "slug": "complexity-made-simple",
@@ -8136,6 +8152,23 @@
     "business-leadership"
    ],
    "collection": "business-leadership"
+  },
+  {
+   "slug": "marriage-and-relationships-the-complete-box-set",
+   "title": "Marriage and Relationships: A Christian Collection for Couples, Dating, Weddings, and Family Life",
+   "url": "/books/marriage-and-relationships-the-complete-box-set/",
+   "section": "books",
+   "cover": "/books/marriage-and-relationships-the-complete-box-set/cover.jpg",
+   "has_cover": true,
+   "purchase_links": 2,
+   "purchasable": true,
+   "coming_soon": false,
+   "category_links": [
+    "box-sets",
+    "box-sets",
+    "cluster-box-set"
+   ],
+   "collection": "box-sets"
   },
   {
    "slug": "marriage-made-simple",
