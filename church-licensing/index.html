@@ -70,11 +70,6 @@ a.card:hover{transform:translateY(-3px);border-color:#D4AF63;box-shadow:0 6px 18
 .tier .per{font-size:.9rem;color:#5A6570}
 .tier .cover{margin:8px 0 4px;font-weight:bold;color:#33475B}
 .tier .btn{margin:10px 0 0}
-.listen[hidden]{display:none}
-.listen{cursor:pointer;font-family:inherit;border:0}
-.btn.alt.listen{border:1.5px solid #1C2B3A}
-section > .listen{float:right;margin-top:34px}
-@media(max-width:560px){section > .listen{float:none;margin:20px 0 0}}
 ul.plain{margin:10px 0 0 22px}
 ul.plain li{margin:4px 0}
 .lessons{columns:2;column-gap:28px;margin:10px 0 0 22px}
@@ -88,7 +83,6 @@ ul.plain li{margin:4px 0}
 <p class="bread"><a href="/">Home</a> / <a href="/homeschool-resources/">Christian Homeschool Resources</a> / Church &amp; Co-op Licensing</p>
 <h1>Church &amp; Homeschool Co-op Licensing</h1>
 <p class="sub">Teach the Christian Homeschool Bible Curriculum by Kimani Upshur, M.Ed. across your whole church, homeschool co-op or approved educational organization. One yearly license covers the families in your tier, with no added per-family or per-child fees within that tier. Every unit is built on Scripture from the King James Version (KJV).</p>
-<button type="button" class="btn listen" data-listen="page" data-label="&#9654; Listen to this page" data-stop="&#9632; Stop" hidden>&#9654; Listen to this page</button>
 <a class="btn" href="#tiers">See the license tiers</a>
 <a class="btn alt" href="#free-lessons">Try the 12 free lessons</a>
 <p class="sub" style="margin-top:10px">Licencias en <a href="#espanol" lang="es">español</a> · Licenças em <a href="#portugues" lang="pt-BR">português</a></p>
@@ -155,8 +149,6 @@ ul.plain li{margin:4px 0}
 <a class="btn" href="https://payhip.com/b/qb4Xt">Buy the $999 license</a>
 </div>
 </div>
-<section id="sec-es" lang="es">
-<button type="button" class="btn alt listen" data-listen="sec-es" data-label="Escuchar en español" data-stop="Detener" hidden>Escuchar en español</button>
 <h2 class="sec" id="espanol" lang="es">Licencias en español</h2>
 <p class="sub" lang="es">Los mismos niveles y términos: una licencia por iglesia u organización, por 12 meses, solo para las familias cubiertas por su nivel, sin cargos adicionales por familia o por niño, y sin reventa ni distribución fuera de su organización. Precios en dólares estadounidenses, por año.</p>
 <div class="tiers" lang="es">
@@ -187,10 +179,6 @@ ul.plain li{margin:4px 0}
 </div>
 </div>
 
-</section>
-
-<section id="sec-pt" lang="pt-BR">
-<button type="button" class="btn alt listen" data-listen="sec-pt" data-label="Ouvir em português" data-stop="Parar" hidden>Ouvir em português</button>
 <h2 class="sec" id="portugues" lang="pt-BR">Licenças em português (Brasil)</h2>
 <p class="sub" lang="pt-BR">Os mesmos níveis e termos: uma licença por igreja ou organização, por 12 meses, somente para as famílias cobertas pelo seu nível, sem taxas extras por família ou por criança, e sem revenda nem distribuição fora da sua organização. Preços em dólares americanos, por ano.</p>
 <div class="tiers" lang="pt-BR">
@@ -220,7 +208,6 @@ ul.plain li{margin:4px 0}
 <a class="btn" href="https://payhip.com/b/D4k1r">Comprar a licença de $999</a>
 </div>
 </div>
-</section>
 
 <div class="featured">
 <h2>License terms</h2>
@@ -237,104 +224,6 @@ ul.plain li{margin:4px 0}
 <p class="sub">Teaching one family at home? The <a href="/homeschool-resources/">family membership and free lessons</a> are on the Christian Homeschool Resources page.</p>
 </div></main>
 <footer class="site"><div class="wrap">Curriculum by Kimani Upshur, M.Ed. · Scripture quotations are from the King James Version (KJV).<br>&copy; Upshur Unlimited LLC · <a href="https://upshurunlimitedllc.com">upshurunlimitedllc.com</a> · <a href="/">Home</a></div></footer>
-<script>
-(function(){
-  if (!('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') return;
-  var synth = window.speechSynthesis;
-  var btns = Array.prototype.slice.call(document.querySelectorAll('.listen'));
-  var active = null, queue = [], stopped = true;
-  btns.forEach(function(b){ b.hidden = false; });
-  function langOf(el){ var n = el.closest('[lang]'); return (n && n.getAttribute('lang')) || 'en'; }
-  var NOVELTY = /(albert|bad news|bahh|bells|boing|bubbles|cellos|good news|jester|organ|superstar|trinoids|whisper|wobble|zarvox|fred|junior|ralph|kathy|bruce|grandma|grandpa|eddy|flo|reed|rocko|sandy|shelley|espeak)/i;
-  var PREFERRED = {
-    en: /(samantha|ava|allison|susan|zoe|evan|nathan|tom|karen|daniel|serena|aria|jenny|guy|libby|sonia|google us english|google uk english female)/i,
-    es: /(m[oó]nica|paulina|marisol|jorge|juan|diego|elvira|dalia|helena|google espa)/i,
-    pt: /(luciana|joana|felipe|catarina|francisca|antonio|google portugu)/i
-  };
-  var cache = {};
-  function score(v, lang){
-    var vl = (v.lang || '').toLowerCase().replace('_','-'), want = lang.toLowerCase(), base = want.split('-')[0];
-    if (vl.split('-')[0] !== base) return -1;
-    var n = v.name || '', sc = 0;
-    if (NOVELTY.test(n)) return 0;
-    if (/(premium|enhanced|natural|neural|online)/i.test(n)) sc += 100;
-    if (PREFERRED[base] && PREFERRED[base].test(n)) sc += 50;
-    if (/google/i.test(n)) sc += 20;
-    if (vl === want) sc += 10;
-    if (base === 'en' && vl === 'en-us') sc += 5;
-    if (v.localService) sc += 1;
-    return sc + 2;
-  }
-  function pickVoice(lang){
-    if (cache[lang] !== undefined) return cache[lang];
-    var vs = synth.getVoices() || [], best = null, bestSc = 0;
-    for (var i = 0; i < vs.length; i++){
-      var sc = score(vs[i], lang);
-      if (sc > bestSc){ best = vs[i]; bestSc = sc; }
-    }
-    if (vs.length) cache[lang] = best;
-    return best;
-  }
-  function voicesReady(cb){
-    if ((synth.getVoices() || []).length) { cb(); return; }
-    var done = false;
-    function go(){ if (done) return; done = true; cb(); }
-    if (synth.addEventListener) synth.addEventListener('voiceschanged', go);
-    else synth.onvoiceschanged = go;
-    setTimeout(go, 1200);
-  }
-  function collect(root){
-    var out = [];
-    root.querySelectorAll('h1,h2,p,li,.tier').forEach(function(el){
-      if (el.closest('.listen') || el.closest('.bread')) return;
-      if (el.tagName === 'P' && el.closest('.tier')) return;
-      var t;
-      if (el.classList.contains('tier')){
-        var price = el.querySelector('.price'), per = el.querySelector('.per'), cover = el.querySelector('.cover');
-        t = [price && price.textContent, per && per.textContent, cover && cover.textContent].filter(Boolean).join(', ');
-      } else {
-        t = el.textContent;
-      }
-      t = (t || '').replace(/\s+/g, ' ').trim();
-      if (t) out.push({ text: t, lang: langOf(el) });
-    });
-    return out;
-  }
-  function reset(){
-    btns.forEach(function(b){ b.innerHTML = b.getAttribute('data-label'); b.setAttribute('aria-pressed','false'); });
-    active = null;
-  }
-  function stop(){ stopped = true; queue = []; synth.cancel(); reset(); }
-  function next(){
-    if (stopped) return;
-    var item = queue.shift();
-    if (!item){ stopped = true; reset(); return; }
-    var u = new SpeechSynthesisUtterance(item.text);
-    u.lang = item.lang;
-    var v = pickVoice(item.lang); if (v) u.voice = v;
-    u.rate = 0.92;
-    u.pitch = 1;
-    u.onend = next;
-    u.onerror = function(e){ if (e && (e.error === 'interrupted' || e.error === 'canceled')) return; next(); };
-    synth.speak(u);
-  }
-  btns.forEach(function(b){
-    b.addEventListener('click', function(){
-      if (active === b){ stop(); return; }
-      stop();
-      var key = b.getAttribute('data-listen');
-      var root = key === 'page' ? document.querySelector('main') : document.getElementById(key);
-      queue = collect(root);
-      active = b; stopped = false;
-      b.innerHTML = b.getAttribute('data-stop'); b.setAttribute('aria-pressed','true');
-      try { var warm = new SpeechSynthesisUtterance(' '); warm.volume = 0; synth.speak(warm); } catch (e) {}
-      voicesReady(next);
-    });
-  });
-  synth.getVoices();
-  window.addEventListener('pagehide', function(){ synth.cancel(); });
-})();
-</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "947dcd8b1b7946e49d6ca6dbe31a1047"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
