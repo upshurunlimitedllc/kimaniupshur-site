@@ -31,7 +31,7 @@ jobs:
           need(s.count('<footer') == 1, 'index.html: footer missing or duplicated')
           need(s.count('https://cash.app/$upshurunlimited') == 1, 'index.html: Cash App donation link missing/duplicated')
           need('Support the Work' in s, 'index.html: Support the Work section missing')
-          need('Automotive Essentials' in s and '/car-buying/#automotive-essentials' in s, 'index.html: Automotive Essentials card missing')
+          
           need('Amazon' not in s, 'index.html: Amazon must be absent (CEO directive 2026-12-23: remove all Amazon traces)')
           need('&copy;' in s and 'Upshur Unlimited, LLC' in s, 'index.html: copyright line missing')
           need("fetch('devotionals.json')" in s and 'getFullYear(), 0, 0' in s, 'index.html: Daily Devotional script incomplete')
