@@ -143,6 +143,12 @@ footer .fine p,footer .fine a{color:#9AA5B3}
 .rt-form button:hover{background:#D4AF63;color:#303C4B;border-color:#D4AF63}
 .rt-err{color:#9B2C2C;font-weight:bold;margin-top:12px;display:none}
 .rt-done{display:none;background:#EDF0F4;border-radius:10px;padding:16px;margin-top:14px}
+.rt-langs{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin:0 0 24px}
+.rt-lang{background:#FFFFFF;border:1px solid #D8DEE6;border-radius:10px;padding:18px;font-size:.95rem}
+.rt-lang h3{font-family:Georgia,serif;color:#303C4B;margin-bottom:8px}
+.rt-lang p{margin-bottom:8px}
+.rt-sub{display:block;font-weight:normal;font-size:.85rem;color:#5A6570}
+.rt-form textarea{width:100%;padding:12px;font-size:1rem;border:1px solid #B8C2CE;border-radius:8px;min-height:70px}
 </style>
 </head>
 <body>
@@ -164,73 +170,34 @@ footer .fine p,footer .fine a{color:#9AA5B3}
 <h2 class="sec">Books we are offering first</h2>
 <p class="sec-sub">These are our readers&rsquo; favorites. A title still in verification is not available for review copies yet. Each one is offered only once its verified, corrected edition is ready.</p>
 <div class="rt-cats"><div class="rt-cat"><h3>Thinking and decision-making</h3><ul><li><a href="/books/first-principles-thinking-made-simple/">First Principles Thinking Made Simple</a></li><li>Deciding Under Uncertainty Made Simple</li><li><a href="/books/systems-thinking-made-simple/">Systems Thinking Made Simple</a></li><li><a href="/books/decision-trees-made-simple/">Decision Trees Made Simple</a></li><li><a href="/books/second-order-thinking-made-simple/">Second-Order Thinking Made Simple</a></li><li><a href="/books/complexity-made-simple/">Complexity Made Simple</a></li><li><a href="/books/inversion-made-simple/">Inversion Made Simple</a></li><li><a href="/books/pattern-recognition-made-simple/">Pattern Recognition Made Simple</a></li><li>You&rsquo;re Not as Smart as You Think</li><li><a href="/books/signal-versus-noise-made-simple/">Signal vs Noise Made Simple</a></li><li><a href="/books/mental-models-vol-2-the-complete-box-set/">Made Simple: Mental Models Vol. 2 &mdash; The Complete Box Set</a></li></ul></div><div class="rt-cat"><h3>Practical guides</h3><ul><li><a href="/books/california-penal-code-made-simple/">California Penal Code Made Simple</a></li><li><a href="/books/glp-1-weight-loss-injections-made-simple/">GLP-1 Weight Loss Injections Made Simple</a></li><li><a href="/books/mastering-ai/">Mastering AI</a></li></ul></div><div class="rt-cat"><h3>Christian living and devotionals</h3><ul><li>Forty Days With Jesus (Lent 2027 devotional, once it is released)</li></ul></div><div class="rt-cat"><h3>Also open now</h3><ul><li>The Eaten Stars (Book One of The Pilgrim Fleet)</li><li>The Lantern Road (Book Two of The Pilgrim Fleet)</li><li>AI Safety Made Simple</li></ul></div></div>
-<h2 class="sec" id="join">Sign up</h2>
-<div class="rt-form">
-<form id="rt-signup" novalidate>
-<label for="rt-name">Your name</label>
-<input type="text" id="rt-name" name="name" autocomplete="name" required>
-<label for="rt-email">Your email address</label>
-<input type="email" id="rt-email" name="email" autocomplete="email" required>
-<fieldset><legend>Preferred format</legend>
-<label class="opt"><input type="radio" name="format" value="EPUB" checked> EPUB (Apple Books, Google Play Books and most reading apps)</label>
-<label class="opt"><input type="radio" name="format" value="PDF"> PDF</label>
-</fieldset>
-<fieldset><legend>Language you&rsquo;d like to read in</legend>
-<label class="opt"><input type="radio" name="lang" value="English" checked> English</label>
-<label class="opt"><input type="radio" name="lang" value="Spanish"> Espa&ntilde;ol (Spanish)</label>
-<label class="opt"><input type="radio" name="lang" value="Brazilian Portuguese"> Portugu&ecirc;s do Brasil (Brazilian Portuguese)</label>
-</fieldset>
-<fieldset><legend>Kinds of books you&rsquo;d like to review (pick any)</legend>
-<label class="opt"><input type="checkbox" name="cat" value="Thinking and decision-making"> Thinking and decision-making</label><label class="opt"><input type="checkbox" name="cat" value="Practical guides (law, health, technology)"> Practical guides (law, health, technology)</label><label class="opt"><input type="checkbox" name="cat" value="Christian living and devotionals"> Christian living and devotionals</label><label class="opt"><input type="checkbox" name="cat" value="Bible study"> Bible study</label><label class="opt"><input type="checkbox" name="cat" value="Christian fiction and the Pilgrim Fleet series"> Christian fiction and the Pilgrim Fleet series</label><label class="opt"><input type="checkbox" name="cat" value="Kids and teens"> Kids and teens</label>
-</fieldset>
-<label for="rt-where">Where do you usually post reviews? (optional)</label>
-<input type="text" id="rt-where" name="where">
-<fieldset><legend>Consent</legend>
-<label class="opt"><input type="checkbox" id="rt-consent" name="consent" value="yes" required> Offer me titles by email. I understand each book is my choice, and I can opt out with one reply.</label>
-</fieldset>
-<button type="submit">Join the Book Review Team</button>
-<p class="rt-err" id="rt-err" role="alert"></p>
-<div class="rt-done" id="rt-done" role="status">Your email app should now open with your signup filled in. Press <strong>Send</strong> to join. If nothing opened, email <a href="mailto:kimani@kimaniupshur.com?subject=ARC%20Team">kimani@kimaniupshur.com</a> with the subject &ldquo;ARC Team&rdquo;.</div>
-</form>
-<noscript><p class="note">To join, email <a href="mailto:kimani@kimaniupshur.com?subject=ARC%20Team">kimani@kimaniupshur.com</a> with the subject &ldquo;ARC Team&rdquo;, your name, your preferred format (EPUB or PDF), your language (English, Spanish or Brazilian Portuguese) and the kinds of books you like.</p></noscript>
-<p class="note" style="margin-top:14px">Your signup is sent as an email from your own email app to Upshur Unlimited LLC. Nothing you type is stored on this website.</p>
+<h2 class="sec" id="join">Sign up / Inscr&iacute;base / Inscreva-se</h2>
+<div class="rt-langs">
+<div class="rt-lang" lang="en"><h3>English</h3>
+<p>Choose which free copies you would like. There is no obligation to review. If you choose to post an honest public review where review copies are permitted, disclose that you received a free copy from Upshur Unlimited LLC.</p>
+<p>Our books are AI-generated material produced under the direction of Kimani Upshur, M.Ed. and published under his name. Review copies are free, and no one is ever paid or rewarded for a review.</p>
+<p><strong>How to join:</strong> Enter your first name and email. In &ldquo;Preferred format&rdquo; type any of Ebook, Audiobook or Paperback. In &ldquo;Language&rdquo; type any of English, Espa&ntilde;ol, Portugu&ecirc;s do Brasil, or another language. Add the kinds of books you like, then press Subscribe. You will get an email with a confirmation link; click it to finish joining.</p>
+<p><strong>Consent:</strong> Offer me titles by email. I understand each book is my choice, and I can opt out with one reply.</p></div>
+<div class="rt-lang" lang="es"><h3>Espa&ntilde;ol</h3>
+<p>Elija las copias gratuitas que desee. No hay obligaci&oacute;n de rese&ntilde;ar. Si decide publicar una rese&ntilde;a p&uacute;blica y honesta donde se permitan copias de rese&ntilde;a, indique que recibi&oacute; una copia gratuita de Upshur Unlimited LLC.</p>
+<p>Nuestros libros son material generado por IA, producido bajo la direcci&oacute;n de Kimani Upshur, M.Ed., y publicado con su nombre. Las copias de rese&ntilde;a son gratuitas, y nunca se paga ni se recompensa a nadie por una rese&ntilde;a.</p>
+<p><strong>C&oacute;mo unirse:</strong> Escriba su nombre y su correo electr&oacute;nico. En &ldquo;Preferred format&rdquo; escriba Ebook (libro electr&oacute;nico), Audiobook (audiolibro) o Paperback (libro impreso). En &ldquo;Language&rdquo; escriba Espa&ntilde;ol u otro idioma. Indique los tipos de libros que le gustan y pulse Subscribe. Recibir&aacute; un correo con un enlace de confirmaci&oacute;n; haga clic en &eacute;l para completar su inscripci&oacute;n.</p>
+<p><strong>Consentimiento:</strong> Ofr&eacute;zcanme t&iacute;tulos por correo electr&oacute;nico. Entiendo que cada libro es mi elecci&oacute;n y que puedo darme de baja con una sola respuesta.</p></div>
+<div class="rt-lang" lang="pt-BR"><h3>Portugu&ecirc;s do Brasil</h3>
+<p>Escolha as c&oacute;pias gratuitas que desejar. N&atilde;o h&aacute; obriga&ccedil;&atilde;o de avaliar. Se decidir publicar uma avalia&ccedil;&atilde;o p&uacute;blica e honesta onde c&oacute;pias para avalia&ccedil;&atilde;o s&atilde;o permitidas, informe que recebeu uma c&oacute;pia gratuita da Upshur Unlimited LLC.</p>
+<p>Nossos livros s&atilde;o material gerado por IA, produzido sob a dire&ccedil;&atilde;o de Kimani Upshur, M.Ed., e publicado em seu nome. As c&oacute;pias para avalia&ccedil;&atilde;o s&atilde;o gratuitas, e ningu&eacute;m &eacute; pago ou recompensado por uma avalia&ccedil;&atilde;o.</p>
+<p><strong>Como participar:</strong> Informe seu primeiro nome e seu e-mail. Em &ldquo;Preferred format&rdquo; escreva Ebook (e-book), Audiobook (audiolivro) ou Paperback (livro impresso). Em &ldquo;Language&rdquo; escreva Portugu&ecirc;s do Brasil ou outro idioma. Conte que tipos de livros voc&ecirc; gosta e toque em Subscribe. Voc&ecirc; receber&aacute; um e-mail com um link de confirma&ccedil;&atilde;o; clique nele para concluir a inscri&ccedil;&atilde;o.</p>
+<p><strong>Consentimento:</strong> Ofere&ccedil;am-me t&iacute;tulos por e-mail. Entendo que cada livro &eacute; minha escolha e que posso sair da lista com uma &uacute;nica resposta.</p></div>
 </div>
-<script>
-(function(){
-  var f=document.getElementById('rt-signup'); if(!f) return;
-  f.addEventListener('submit',function(e){
-    e.preventDefault();
-    var err=document.getElementById('rt-err'), done=document.getElementById('rt-done');
-    err.style.display='none'; done.style.display='none';
-    var name=document.getElementById('rt-name').value.trim(), email=document.getElementById('rt-email').value.trim();
-    var fmt=(f.querySelector('input[name=format]:checked')||{}).value||'EPUB';
-    var lang=(f.querySelector('input[name=lang]:checked')||{}).value||'English';
-    var cats=[].map.call(f.querySelectorAll('input[name=cat]:checked'),function(x){return x.value;});
-    var where=document.getElementById('rt-where').value.trim();
-    var msg='';
-    if(!name) msg='Please add your name.';
-    else if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) msg='Please add a valid email address.';
-    else if(!cats.length) msg='Please pick at least one kind of book.';
-    else if(!document.getElementById('rt-consent').checked) msg='Please tick the consent box so we can offer you titles by email.';
-    if(msg){ err.textContent=msg; err.style.display='block'; return; }
-    var body='Please add me to the Upshur Unlimited Book Review Team.\n\n'
-      +'Name: '+name+'\n'
-      +'Email: '+email+'\n'
-      +'Preferred format: '+fmt+'\n'
-      +'Language: '+lang+'\n'
-      +'Kinds of books: '+cats.join('; ')+'\n'
-      +'Where I post reviews: '+(where||'(not given)')+'\n\n'
-      +'Consent: Offer me titles by email. I understand each book is my choice, and I can opt out with one reply.\n';
-    window.location.href='mailto:kimani@kimaniupshur.com?subject='+encodeURIComponent('ARC Team')+'&body='+encodeURIComponent(body);
-    done.style.display='block';
-  });
-})();
-</script>
+<div class="rt-form">
+<p class="note">Preferred format: Ebook, Audiobook or Paperback (type as many as you like). Language: English, Espa&ntilde;ol, Portugu&ecirc;s do Brasil, or another language.</p>
+<script async data-uid="e39c17b98d" src="https://upshur-unlimited-llc.kit.com/e39c17b98d/index.js"></script>
+<noscript><p class="note">The signup form needs JavaScript. You can also open it directly: <a href="https://upshur-unlimited-llc.kit.com/e39c17b98d">Book Review Team signup form</a>.</p></noscript>
+</div>
 <h2 class="sec">More ways to find our books</h2>
 <p class="desc">You can also request a complimentary copy of <strong>The Eaten Stars</strong> through our giveaway at Voracious Readers Only: <a href="https://dashboard.voraciousreadersonly.com/promo/1d1ce968-dfa6-4f4b-a3a1-fc190a4b8ad2" target="_blank" rel="noopener">The Eaten Stars giveaway at Voracious Readers Only</a>.</p>
 <h2 class="sec">Privacy notice</h2>
-<p class="desc"><strong>What we collect:</strong> your name, email address, preferred format, language, the kinds of books you pick, and, only if you choose to share it, where you usually post reviews.</p>
-<p class="desc"><strong>How it is stored:</strong> your signup reaches Upshur Unlimited LLC as an email and is kept in our Book Review Team register. It is never sold, never shared with third parties and never published.</p>
+<p class="desc"><strong>What we collect:</strong> your first name, email address, preferred formats, languages, the kinds of books you pick, and, only if you choose to share it, where you usually post reviews.</p>
+<p class="desc"><strong>How it is stored:</strong> your signup is kept in Upshur Unlimited LLC&rsquo;s Kit email list (Kit is the email service we use) and in our Book Review Team register. It is never sold, never shared with third parties and never published. Kit sends a confirmation email before you are added, and every email has an unsubscribe link.</p>
 <p class="desc"><strong>How it is used:</strong> only to offer you titles in the categories you picked and to deliver the copies you accept.</p>
 <p class="desc"><strong>Leaving and deletion:</strong> reply &ldquo;no thanks&rdquo; to any review-team email at any time and your details are removed from the register. You may also ask at any time what we hold about you, or ask for it to be deleted.</p>
 <p class="desc">&mdash; Kimani Upshur, M.Ed., Upshur Unlimited LLC</p>
