@@ -1,10 +1,10 @@
 {
  "generated_from": "published title pages on disk (books/, kids/, teens/)",
  "counts": {
-  "unique_published_titles": 1672,
+  "unique_published_titles": 1674,
   "redirect_stubs_excluded": 23,
-  "carousel_entries": 1626,
-  "carousel_with_covers": 1623,
+  "carousel_entries": 1628,
+  "carousel_with_covers": 1625,
   "missing_covers": [
    "/books/info-filtering-made-simple/",
    "/books/info-war-made-simple/"
@@ -800,8 +800,8 @@
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
-    "personal-development",
-    "personal-development"
+    "personal-growth",
+    "personal-growth"
    ],
    "collection": "christian-living"
   },
@@ -1002,8 +1002,8 @@
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
-    "personal-development",
-    "personal-development"
+    "personal-growth",
+    "personal-growth"
    ],
    "collection": "christian-living"
   },
@@ -1220,8 +1220,8 @@
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
-    "personal-development",
-    "personal-development"
+    "personal-growth",
+    "personal-growth"
    ],
    "collection": "christian-living"
   },
@@ -1481,8 +1481,8 @@
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
-    "personal-development",
-    "personal-development"
+    "personal-growth",
+    "personal-growth"
    ],
    "collection": "christian-living"
   },
@@ -1967,8 +1967,8 @@
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
-    "personal-development",
-    "personal-development"
+    "personal-growth",
+    "personal-growth"
    ],
    "collection": "christian-living"
   },
@@ -2137,8 +2137,8 @@
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
-    "personal-development",
-    "personal-development"
+    "personal-growth",
+    "personal-growth"
    ],
    "collection": "christian-living"
   },
@@ -2595,8 +2595,8 @@
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
-    "personal-development",
-    "personal-development",
+    "personal-growth",
+    "personal-growth",
     "cluster-psychology"
    ],
    "collection": "christian-living"
@@ -2648,6 +2648,22 @@
     "christian-living"
    ],
    "collection": "christian-living"
+  },
+  {
+   "slug": "complete-cognition-library",
+   "title": "Complete Cognition Library",
+   "url": "/books/complete-cognition-library/",
+   "section": "books",
+   "cover": "/books/complete-cognition-library/cover.jpg",
+   "has_cover": true,
+   "purchase_links": 1,
+   "purchasable": true,
+   "coming_soon": false,
+   "category_links": [
+    "box-sets",
+    "box-sets"
+   ],
+   "collection": "box-sets"
   },
   {
    "slug": "complexity-made-simple",
@@ -3543,9 +3559,9 @@
    "section": "books",
    "cover": "/books/decision-matrix-made-simple/cover.jpg",
    "has_cover": true,
-   "purchase_links": 0,
-   "purchasable": false,
-   "coming_soon": true,
+   "purchase_links": 3,
+   "purchasable": true,
+   "coming_soon": false,
    "category_links": [
     "personal-growth",
     "personal-growth"
@@ -3880,8 +3896,8 @@
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
-    "personal-development",
-    "personal-development"
+    "personal-growth",
+    "personal-growth"
    ],
    "collection": "christian-living"
   },
@@ -4322,8 +4338,8 @@
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
-    "finance",
-    "finance"
+    "money-finance",
+    "money-finance"
    ],
    "collection": "christian-living"
   },
@@ -4783,8 +4799,8 @@
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
-    "personal-development",
-    "personal-development"
+    "personal-growth",
+    "personal-growth"
    ],
    "collection": "christian-living"
   },
@@ -4925,8 +4941,8 @@
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
-    "personal-development",
-    "personal-development"
+    "personal-growth",
+    "personal-growth"
    ],
    "collection": "faith-doctrine"
   },
@@ -5053,8 +5069,8 @@
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
-    "personal-development",
-    "personal-development"
+    "personal-growth",
+    "personal-growth"
    ],
    "collection": "christian-living"
   },
@@ -5306,8 +5322,8 @@
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
-    "finance",
-    "finance"
+    "money-finance",
+    "money-finance"
    ],
    "collection": "christian-living"
   },
@@ -6464,8 +6480,8 @@
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
-    "personal-development",
-    "personal-development"
+    "personal-growth",
+    "personal-growth"
    ],
    "collection": "christian-living"
   },
@@ -7657,8 +7673,8 @@
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
-    "personal-development",
-    "personal-development"
+    "personal-growth",
+    "personal-growth"
    ],
    "collection": "christian-living"
   },
@@ -7721,8 +7737,8 @@
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
-    "personal-development",
-    "personal-development"
+    "personal-growth",
+    "personal-growth"
    ],
    "collection": "christian-living"
   },
@@ -7980,9 +7996,9 @@
    "section": "books",
    "cover": "/books/made-simple-ten-mental-models/cover.jpg",
    "has_cover": true,
-   "purchase_links": 0,
-   "purchasable": false,
-   "coming_soon": true,
+   "purchase_links": 3,
+   "purchasable": true,
+   "coming_soon": false,
    "category_links": [],
    "collection": "all"
   },
@@ -8136,6 +8152,23 @@
     "business-leadership"
    ],
    "collection": "business-leadership"
+  },
+  {
+   "slug": "marriage-and-relationships-the-complete-box-set",
+   "title": "Marriage and Relationships: A Christian Collection for Couples, Dating, Weddings, and Family Life",
+   "url": "/books/marriage-and-relationships-the-complete-box-set/",
+   "section": "books",
+   "cover": "/books/marriage-and-relationships-the-complete-box-set/cover.jpg",
+   "has_cover": true,
+   "purchase_links": 2,
+   "purchasable": true,
+   "coming_soon": false,
+   "category_links": [
+    "box-sets",
+    "box-sets",
+    "cluster-box-set"
+   ],
+   "collection": "box-sets"
   },
   {
    "slug": "marriage-made-simple",
@@ -8506,9 +8539,9 @@
    "section": "books",
    "cover": "/books/mental-models-vol-2-the-complete-box-set/cover.jpg",
    "has_cover": true,
-   "purchase_links": 0,
-   "purchasable": false,
-   "coming_soon": true,
+   "purchase_links": 2,
+   "purchasable": true,
+   "coming_soon": false,
    "category_links": [],
    "collection": "box-sets"
   },
@@ -8902,8 +8935,8 @@
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
-    "personal-development",
-    "personal-development"
+    "personal-growth",
+    "personal-growth"
    ],
    "collection": "christian-living"
   },
@@ -9438,8 +9471,8 @@
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
-    "technology",
-    "technology"
+    "tech-ai",
+    "tech-ai"
    ],
    "collection": "christian-living"
   },
@@ -9833,8 +9866,8 @@
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
-    "personal-development",
-    "personal-development"
+    "personal-growth",
+    "personal-growth"
    ],
    "collection": "christian-living"
   },
@@ -10051,8 +10084,8 @@
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
-    "personal-development",
-    "personal-development"
+    "personal-growth",
+    "personal-growth"
    ],
    "collection": "christian-living"
   },
@@ -10291,8 +10324,8 @@
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
-    "technology",
-    "technology"
+    "tech-ai",
+    "tech-ai"
    ],
    "collection": "christian-living"
   },
@@ -10484,8 +10517,8 @@
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
-    "personal-development",
-    "personal-development"
+    "personal-growth",
+    "personal-growth"
    ],
    "collection": "christian-living"
   },
@@ -11900,8 +11933,8 @@
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
-    "personal-development",
-    "personal-development"
+    "personal-growth",
+    "personal-growth"
    ],
    "collection": "christian-living"
   },
@@ -12583,8 +12616,8 @@
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
-    "personal-development",
-    "personal-development"
+    "personal-growth",
+    "personal-growth"
    ],
    "collection": "christian-living"
   },
@@ -16981,8 +17014,8 @@
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
-    "technology",
-    "technology"
+    "tech-ai",
+    "tech-ai"
    ],
    "collection": "christian-living"
   },
@@ -17164,8 +17197,8 @@
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
-    "technology",
-    "technology"
+    "tech-ai",
+    "tech-ai"
    ],
    "collection": "christian-living"
   },
@@ -17274,8 +17307,8 @@
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
-    "personal-development",
-    "personal-development"
+    "personal-growth",
+    "personal-growth"
    ],
    "collection": "christian-living"
   },
@@ -17370,8 +17403,8 @@
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
-    "personal-development",
-    "personal-development"
+    "personal-growth",
+    "personal-growth"
    ],
    "collection": "christian-living"
   },
@@ -17664,8 +17697,8 @@
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
-    "personal-development",
-    "personal-development"
+    "personal-growth",
+    "personal-growth"
    ],
    "collection": "christian-living"
   },
@@ -17779,8 +17812,8 @@
    "purchasable": true,
    "coming_soon": false,
    "category_links": [
-    "personal-development",
-    "personal-development"
+    "personal-growth",
+    "personal-growth"
    ],
    "collection": "christian-living"
   },
