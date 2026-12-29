@@ -214,7 +214,7 @@
 (function () {
   try {
     if (document.querySelector('.uu-ticker')) return;
-    var MSG = 'FREE \u2014 365 Days Through the Bible \u00b7 A full year of daily Bible study, free forever \u00b7 Launches January 1, 2027 \u00b7 Download the free reading plan & join the daily email at upshurunlimitedllc.com/reading-plans/';
+    var MSG = 'FREE \u2014 365 Days Through the Bible \u00b7 A full year of daily Bible study, free forever \u00b7 Early access open now \u00b7 Official launch January 1, 2027 \u00b7 Download the free reading plan & join the daily email at upshurunlimitedllc.com/reading-plans/';
     var css = '.uu-ticker{display:block;background:#16283F;color:#F2DFAE;text-decoration:none;'
       + 'font-family:Georgia,"Times New Roman",serif;font-size:.92rem;line-height:1.35;overflow:hidden;'
       + 'border-bottom:2px solid #D4AF63}'
@@ -233,7 +233,7 @@
     var bar = document.createElement('a');
     bar.className = 'uu-ticker';
     bar.href = 'https://upshurunlimitedllc.com/reading-plans/';
-    bar.setAttribute('aria-label', 'Free: 365 Days Through the Bible - a full year of daily Bible study, free forever. Launches January 1, 2027. Download the free reading plan and join the daily email.');
+    bar.setAttribute('aria-label', 'Free: 365 Days Through the Bible - a full year of daily Bible study, free forever. Early access is open now. Official launch January 1, 2027. Download the free reading plan and join the daily email.');
     var track = document.createElement('span');
     track.className = 'uu-ticker-track';
     for (var i = 0; i < 2; i++) {
